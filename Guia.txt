@@ -1,4 +1,4 @@
-LUMINA STUDIO - GUÍA RÁPIDA (versión 0.8.2, 23-12-2026)
+LUMINA STUDIO - GUÍA RÁPIDA (versión 0.8.3, 23-12-2026)
 =========================================================
 
 Programa propio para DISEÑAR, PROGRAMAR y GRABAR pantallas táctiles LVGL 9.3. Placa principal:
@@ -28,7 +28,8 @@ Hecho por Curi. Descargas y versiones nuevas: github.com/Curi6054/lumina-studio
   - Abrir: ícono "Lumina Studio" del escritorio (o Programa\Lumina Studio.exe).
   - Al abrir, elige "Diseñar pantalla", "Programar código" o "Usar la ESP32-CAM", tu placa (botón "Cambiar") y una
     plantilla para empezar.
-  - Los proyectos nuevos se guardan solos en Proyectos\<nombre>. Para elegir otra carpeta: Archivo > Guardar como.
+  - Los proyectos nuevos se guardan solos en Proyectos\<nombre>. El diseño y el código se guardan solos
+    en cada cambio. Para elegir otra carpeta o apagarlo: menú Archivo.
   - Idioma: menú Idioma (español, inglés, portugués y francés).
   - Paneles: arrastra su borde para agrandarlos; doble clic en el borde vuelve al tamaño original.
   - Actualizar: al abrir, Lumina Studio pregunta si quieres buscar actualizaciones (del programa y
@@ -56,8 +57,8 @@ Hecho por Curi. Descargas y versiones nuevas: github.com/Curi6054/lumina-studio
 
 4. PROGRAMA (pestaña "Programa") - el código de la placa en la misma app
 ------------------------------------------------------------------------
-  1. Guarda el proyecto y pulsa "Crear el programa de la placa": se crea la carpeta
-     <nombre>_programa junto al .pantalla, listo para la placa elegida en el proyecto:
+  1. Entra en la pestaña: la carpeta <nombre>_programa se crea sola junto al .pantalla,
+     lista para la placa elegida en el proyecto:
        - Guition JC-ESP32P4: pantalla, táctil y LVGL hechos por Lumina Studio (probada).
        - Otras ESP32 del catálogo: usa el paquete oficial de la placa (BSP), que se baja solo.
        - Raspberry Pi: botón "Exportar interfaz", luego en la Raspberry ./compilar.sh (ver LEEME.md).
@@ -105,7 +106,7 @@ Hecho por Curi. Descargas y versiones nuevas: github.com/Curi6054/lumina-studio
   3. "Conectar la cámara": la imagen se ve en directo por el cable USB, sin Wi-Fi.
   - Foto: guarda lo que se ve. "Foto en alta": 1600 x 1200. "Grabar video": archivo .webm.
   - Más fluido: tamaño 320 x 240 o más compresión. Más detalle: tamaño mayor o menos compresión.
-  - Programarla: pestaña "Programa" > "Crear el programa de la placa". Tu código va en main/app.c;
+  - Programarla: pestaña "Programa" (se prepara sola). Tu código va en main/app.c;
     lo que puedes usar está explicado en main/lumina_cam.h. El video sigue funcionando.
   - El flash se calienta: no lo dejes al máximo mucho rato.
 
@@ -141,4 +142,5 @@ Hecho por Curi. Descargas y versiones nuevas: github.com/Curi6054/lumina-studio
   0.7.0  Varios lenguajes, 28 placas sin pantalla, gráfico serie y respaldo de la placa.
   0.8.0  Cuatro idiomas, paneles ajustables y guardado automático en Proyectos.
   0.8.2  Crear plugins, catálogo de la comunidad y conexión nueva con Claude.
+  0.8.3  Carpetas y guardado automáticos, también para el código.
   Detalle: "Historial de versiones.md".

@@ -1,5 +1,15 @@
 # Historial de versiones
 
+## 0.8.3 (23-12-2026)
+- **Programa sin pasos previos:** al entrar en «Programa», el proyecto se guarda y la carpeta del código se crea sola, junto al proyecto. Ya no hay que crear ni elegir nada, como en Arduino IDE.
+- **Guardado automático** del diseño y del código, un segundo después de cada cambio. Se apaga en Archivo → «Guardado automático».
+- **Exportar código** ya no pregunta dónde: usa una carpeta junto al proyecto.
+- **Las opciones de ubicación están en «Archivo»:** guardar como, abrir la carpeta del proyecto, usar otra carpeta para el programa y exportar en otra carpeta.
+- «Guardar como» ahora copia también el programa, para que cada copia tenga su propio código.
+- Si cambias la placa del proyecto, «Programa» avisa y crea uno para la nueva sin borrar el anterior.
+- Al cerrar ya no se pregunta si guardar, salvo que no se haya podido.
+- En el inicio, un botón lleva a la comunidad de plugins y herramientas.
+
 ## 0.8.2 (23-12-2026)
 - **Crear plugins:** en Herramientas → «Plugins…» puedes convertir tu diseño, tus colores o tu código en un plugin para compartir.
 - **Catálogo de la comunidad:** «Ver catálogo» ya muestra los plugins publicados en github.com/Curi6054/lumina-comunidad y los instala con un botón.

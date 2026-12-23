@@ -117,7 +117,7 @@ Arriba, al centro, cambias entre **Diseño**, **Programa** y **Cámara**. Son pa
 
 Vas a hacer dos pantallas y un botón que pasa de una a la otra. No necesitas una placa.
 
-1. En el inicio elige **Diseñar pantalla**, la plantilla **En blanco** y presiona **Crear y diseñar**. El proyecto se guarda solo en `Proyectos`.
+1. En el inicio elige **Diseñar pantalla**, la plantilla **En blanco** y presiona **Crear y diseñar**. El proyecto se guarda solo en `Proyectos`, y también cada cambio que hagas.
 2. En **Widgets**, arrastra una **Etiqueta** al lienzo. A la derecha, en **Propiedades**, cambia su texto por `Hola`.
 3. Arrastra un **Botón** debajo de la etiqueta y cambia su texto por `Siguiente`.
 4. Arriba a la izquierda abre **Pantallas** y presiona **Nueva pantalla**. Pon ahí otra etiqueta que diga `Segunda pantalla`.
@@ -125,7 +125,7 @@ Vas a hacer dos pantallas y un botón que pasa de una a la otra. No necesitas un
 6. A la derecha abre **Eventos** y presiona **Agregar evento**. Déjalo en **Al hacer clic**.
 7. En **+ Agregar acción…** elige **Cambiar de pantalla** y en **Ir a** elige la segunda pantalla.
 8. Presiona **Play** (o F5) y haz clic en tu botón: cambia de pantalla.
-9. Presiona **Detener** para seguir editando, y **Ctrl+S** para guardar.
+9. Presiona **Detener** para seguir editando. No hace falta guardar: se guarda solo.
 
 Así se ve un botón con su evento:
 
@@ -142,7 +142,7 @@ La forma más simple de empezar es **Python**, porque pruebas el código al inst
 
    ![Elegir placa y lenguaje](imagenes/guia/inicio-programar.png)
 
-3. Presiona **Crear y programar**, y después el botón para crear el programa en Python.
+3. Presiona **Crear y programar**. El programa se abre listo para escribir.
 4. Conecta la placa con el cable USB.
 5. Presiona **Instalar MicroPython**. Se hace una sola vez por placa y **borra el programa que tenga**.
 6. En `main.py` escribe:
@@ -279,7 +279,7 @@ En **Archivo → Ajustes del proyecto** cambias el nombre, la resolución, la pl
 
 ![Pestaña Programa](imagenes/guia/programa.png)
 
-La primera vez, la app te pide crear el programa: elige el lenguaje y presiona el botón. Se crea una carpeta junto a tu proyecto.
+La primera vez que entras, la carpeta del código se crea sola junto a tu proyecto. Escribe y listo: se guarda solo. Para usar otro lenguaje, presiona el primer botón.
 
 | Botón | Qué hace |
 |---|---|
@@ -421,9 +421,19 @@ No dejes el flash al máximo mucho rato, porque se calienta.
 
 ## 10. Guardar, exportar y actualizar
 
-**Guardar.** Los proyectos nuevos se crean solos en `Descargas\Lumina_Studio\Proyectos`. Después usa **Ctrl+S** para guardar tus cambios. Para elegir otra carpeta, ve a **Archivo → Guardar como**.
+**Guardar.** Los proyectos nuevos se crean solos en `Descargas\Lumina_Studio\Proyectos`. Desde la versión 0.8.3, el diseño y el código se guardan solos un segundo después de cada cambio.
 
-**Exportar el código.** Solo hace falta si vas a usar el diseño en un proyecto de ESP-IDF tuyo. Presiona **Exportar código**, elige la carpeta y sigue los pasos que aparecen.
+Si quieres cambiar algo, está en el menú **Archivo**:
+
+| Opción | Para qué sirve |
+|---|---|
+| Guardar como… | Hace una copia del proyecto, con su programa, en otra carpeta |
+| Guardado automático | Lo apaga o lo enciende. Apagado, guardas con **Ctrl+S** |
+| Abrir la carpeta del proyecto | Muestra tus archivos en el Explorador |
+| Usar otra carpeta para el programa… | Trabaja con código que ya tienes en otro lugar |
+| Exportar en otra carpeta… | Elige dónde queda el código C del diseño |
+
+**Exportar el código.** Solo hace falta si vas a usar el diseño en un proyecto de ESP-IDF tuyo. Presiona **Exportar código** y sigue los pasos que aparecen. Queda en una carpeta junto a tu proyecto.
 
 ![Código exportado](imagenes/guia/exportar.png)
 
@@ -465,7 +475,7 @@ No dejes el flash al máximo mucho rato, porque se calienta.
 | La placa no entra en modo de carga | Mantén BOOT, presiona RESET y suelta BOOT. Prueba de nuevo |
 | El monitor muestra símbolos raros | Cambia la velocidad del monitor |
 | Con una fuente tuya, las tildes salen como cuadrados | En **Recursos**, revisa que sus **Rangos** incluyan `0xA0-0xFF`, o usa Montserrat |
-| Una ventana falla | Presiona **Volver al programa** y guarda con Ctrl+S |
+| Una ventana falla | Presiona **Volver al programa**; tu proyecto sigue abierto |
 
 ¿Tu problema no está aquí? [Infórmalo con este formulario](https://github.com/Curi6054/lumina-studio/issues/new?template=1-problema.yml): di qué placa tienes, qué hiciste y qué mensaje apareció. No subas respaldos `.bin` ni claves de Wi-Fi.
 

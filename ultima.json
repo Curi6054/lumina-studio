@@ -1,12 +1,12 @@
 {
-  "version": "0.8.2",
+  "version": "0.8.3",
   "fecha": "2026-12-23",
-  "notas": "- Crear plugins: en Herramientas → «Plugins…» puedes convertir tu diseño, tus colores o tu código en un plugin para compartir.\n- Catálogo de la comunidad: «Ver catálogo» ya muestra los plugins publicados en github.com/Curi6054/lumina-comunidad y los instala con un botón.\n- Conexión con Claude, nueva: con la herramienta «Lumina Studio para Claude» (en la comunidad), Claude ve la app completa, diseña y programa contigo. Funciona solo si la activas, sin internet de por medio entre la herramienta y la app.\n- En Ayuda: informar un problema, foro, y plugins y herramientas de la comunidad.\n- Las plantillas de otras personas se abren sin rutas de carpetas de su PC.",
+  "notas": "- Programa sin pasos previos: al entrar en «Programa», el proyecto se guarda y la carpeta del código se crea sola, junto al proyecto. Ya no hay que crear ni elegir nada, como en Arduino IDE.\n- Guardado automático del diseño y del código, un segundo después de cada cambio. Se apaga en Archivo → «Guardado automático».\n- Exportar código ya no pregunta dónde: usa una carpeta junto al proyecto.\n- Las opciones de ubicación están en «Archivo»: guardar como, abrir la carpeta del proyecto, usar otra carpeta para el programa y exportar en otra carpeta.\n- «Guardar como» ahora copia también el programa, para que cada copia tenga su propio código.\n- Si cambias la placa del proyecto, «Programa» avisa y crea uno para la nueva sin borrar el anterior.\n- Al cerrar ya no se pregunta si guardar, salvo que no se haya podido.\n- En el inicio, un botón lleva a la comunidad de plugins y herramientas.",
   "app": {
-    "archivo": "actualizaciones/Lumina_Studio_0.8.2.actualizacion.gz",
-    "bytes": 12819370,
-    "sha256": "c08c0a5c980f128b95a240d76c2dcf4e86e0776d0c3b158c29f6ad890512354f",
-    "sha256_gz": "4b6ea436f866db3ea464c4453074140c85e4033d0d49b5f94763ec7b32e9d7c4"
+    "archivo": "actualizaciones/Lumina_Studio_0.8.3.actualizacion.gz",
+    "bytes": 12824070,
+    "sha256": "ec94cf526e486c6832fb56d4c320ccc9a074d8ef9a01b5ebbdaac56d78575b18",
+    "sha256_gz": "b0806e5af346dd175d5259e3d75a5bd92323065f14d7796cb3c2483ebfa64f33"
   },
   "base": {
     "sha256": "54f795e5090da66bca087f5aa3cd8ba1ed6f122d5ef5ef35d3282c6054e9ec22",
@@ -26,14 +26,14 @@
   "documentos": [
     {
       "archivo": "Guia.txt",
-      "bytes": 9538,
-      "sha256": "37ecf669813524a2830f9d7ea89fcfc4f556656d63cf5ebb556a1ab1e2ec3378",
+      "bytes": 9621,
+      "sha256": "84db2a2067766e0532de75420d67a5d16ef6ad01025de1ebb00e77999da27f2b",
       "nombre": "LEEME - Lumina Studio.txt"
     },
     {
       "archivo": "CHANGELOG.md",
-      "bytes": 17165,
-      "sha256": "84dd3989d047623c90d9c911d4b8d12338b7d9c5ade8ec9bd9f2a4585380c5e7",
+      "bytes": 18118,
+      "sha256": "1f98c96b90b826203a9b2d58cd856e96b506ea430bef1f647703920ed6a69341",
       "nombre": "Historial de versiones.md"
     }
   ],
