@@ -8,15 +8,18 @@ Programa gratis para Windows que sirve para **diseñar** pantallas táctiles con
 
 | | Liviana | Completa |
 |---|---|---|
-| Descarga | unos 160 MB | unos 3,8 GB |
-| ESP-IDF (para programar placas ESP32) | se descarga cuando lo necesitas | incluido, se instala sin internet |
-| Para quién | casi todos | laboratorios o PC sin internet después de instalar |
-| Estado | **disponible** | en preparación |
+| Descarga | unos 160 MB | unos 2 a 3 GB |
+| ESP-IDF (para programar placas ESP32) | lo instalas desde la app cuando lo necesites | queda instalado de una vez |
+| Para quién | quienes diseñan o usan Arduino y Python | quienes van a programar placas ESP32 |
+| Tiempo aproximado | unos minutos | 15 a 40 minutos |
+| Espacio libre | 1 GB | 15 GB |
 | Instalador | [Instalar_Lumina_Studio_liviana.bat](https://github.com/Curi6054/lumina-studio/raw/main/liviana/Instalar_Lumina_Studio_liviana.bat) | [Instalar_Lumina_Studio_completa.bat](https://github.com/Curi6054/lumina-studio/raw/main/completa/Instalar_Lumina_Studio_completa.bat) |
 
 1. Abre el enlace del instalador. Si se ve como texto, presiona Ctrl+S y guárdalo con el mismo nombre, terminado en `.bat`.
 2. Haz doble clic en el archivo. Windows puede avisar que no conoce al autor, porque el programa no tiene firma digital: «Más información» → «Ejecutar de todas formas».
 3. Se instala en `Descargas\Lumina_Studio` y se abre solo. No pide permisos de administrador.
+
+La versión completa descarga ESP-IDF directamente de Espressif, con su instalador oficial. Windows puede pedir permiso para instalar Git o Python si te faltan.
 
 El instalador revisa que cada archivo llegue completo. Funciona en Windows 10 (1803 o más nuevo) y Windows 11 de 64 bits.
 
@@ -41,7 +44,7 @@ Más ayuda en la [guía](Guia.txt) y en el [historial de versiones](CHANGELOG.md
 | Carpeta | Contenido |
 |---|---|
 | `liviana` | Instalador y archivos de la versión liviana |
-| `completa` | Instalador de la versión completa |
+| `completa` | Instalador de la versión completa, que también instala ESP-IDF |
 | `actualizaciones` | La última versión, que descarga la app |
 
 ## Apoyar

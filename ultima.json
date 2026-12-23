@@ -37,7 +37,16 @@
       "nombre": "Historial de versiones.md"
     }
   ],
-  "completa": null,
+  "completa": {
+    "version": "v6.1.1",
+    "ruta": "C:\\Espressif",
+    "libresGB": 15,
+    "eim": {
+      "archivo": "completa/archivos/eim.exe",
+      "bytes": 23386936,
+      "sha256": "9e64ca9903ff0480cc3a6a121e001012f063e42025c9d02de489a5f6b0a7f65c"
+    }
+  },
   "eim": {
     "archivo": "completa/archivos/eim.exe",
     "bytes": 23386936,

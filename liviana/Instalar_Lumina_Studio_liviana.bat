@@ -47,8 +47,8 @@ try {
   $lista = Join-Path $tmp 'ultima.json'; & curl.exe -fsSL --retry 3 -o $lista ($sitio + 'ultima.json')
   if ($LASTEXITCODE -ne 0) { throw 'No se pudo conectar con GitHub. Revisa tu internet.' }
   $u = [IO.File]::ReadAllText($lista) | ConvertFrom-Json
-  if ($completa -and -not $u.completa) { throw 'La versión completa todavía no está publicada. Usa la liviana: instala lo mismo y descarga ESP-IDF cuando lo necesites.' }
-  if ($completa -and (New-Object IO.DriveInfo ([IO.Path]::GetPathRoot($casa))).AvailableFreeSpace -lt 9GB) { throw 'La versión completa necesita al menos 9 GB libres en el disco.' }
+  if ($completa -and -not $u.completa.version) { throw 'La versión completa no está disponible ahora. Usa la liviana e instala ESP-IDF desde la app.' }
+  if ($completa -and (New-Object IO.DriveInfo ([IO.Path]::GetPathRoot($casa))).AvailableFreeSpace -lt $u.completa.libresGB * 1GB) { throw "La versión completa necesita al menos $($u.completa.libresGB) GB libres en el disco." }
 
   if (-not ((Test-Path -LiteralPath $exe) -and (Test-Path -LiteralPath (Join-Path (Join-Path $prog 'resources') 'app.asar')))) {
     Write-Host '1. Descargando el programa (unos 150 MB)...'
@@ -66,15 +66,24 @@ try {
   Move-Item -Force -LiteralPath $asar -Destination (Join-Path (Join-Path $prog 'resources') 'app.asar')
   foreach ($d in $u.documentos) { Copy-Item -Force -LiteralPath (Traer $d.archivo $d.sha256) -Destination (Join-Path (Join-Path $casa 'Documentacion') $d.nombre) }
 
+  # Completa: además instala ESP-IDF con el instalador oficial de Espressif (EIM), igual que el botón «Instalar ESP-IDF» de la app
+  $falta = ''
   if ($completa) {
-    Write-Host '3. Descargando ESP-IDF para usarlo sin internet (unos 3,6 GB; puede tardar). Si se corta, vuelve a abrir este instalador y sigue donde quedó.'
-    $idf = Join-Path $inst 'esp-idf'; New-Item -ItemType Directory -Force -Path $idf | Out-Null
-    Copy-Item -Force -LiteralPath (Traer $u.completa.eim.archivo $u.completa.eim.sha256) -Destination (Join-Path $idf 'eim.exe')
-    $zst = Join-Path $idf $u.completa.archivo
-    if (-not ((Test-Path -LiteralPath $zst) -and (Huella $zst) -eq $u.completa.sha256)) {
-      $ps = @(); foreach ($p in $u.completa.partes) { $f = Join-Path $tmp $p.archivo; Write-Host "  $($p.archivo)"; Bajar $p.url $f $p.sha256 | Out-Null; $ps += $f }
-      Unir $ps "$zst.parte" $u.completa.sha256; Move-Item -Force -LiteralPath "$zst.parte" -Destination $zst
-    }
+    try {
+      Write-Host "3. Instalando ESP-IDF $($u.completa.version) con el instalador oficial de Espressif."
+      Write-Host '   Descarga unos 2-3 GB y puede tardar entre 15 y 40 minutos. No cierres esta ventana.'
+      Write-Host '   Si Windows pide permiso para instalar Git o Python, acéptalo.'
+      $herr = Join-Path (Join-Path $env:APPDATA 'Lumina Studio') 'herramientas'; New-Item -ItemType Directory -Force -Path $herr | Out-Null
+      $eim = Join-Path $herr 'eim.exe'
+      if (-not (Test-Path -LiteralPath $eim)) { Copy-Item -LiteralPath (Traer $u.completa.eim.archivo $u.completa.eim.sha256) -Destination $eim }
+      $env:PYTHONIOENCODING = 'utf-8'
+      function IdfListo { $ErrorActionPreference = 'Continue'; ((& $eim run 'idf.py --version' $u.completa.version 2>$null) -join ' ') -match 'v\d' }
+      if (IdfListo) { Write-Host '   ESP-IDF ya estaba instalado.' }
+      else {
+        & $eim install -i $u.completa.version -t all -p $u.completa.ruta -a true --cleanup true | Out-Host
+        if (-not (IdfListo)) { throw 'la instalación no terminó' }
+      }
+    } catch { $falta = $_.Exception.Message }
   }
   if ($env:OS -eq 'Windows_NT' -and -not $env:LUMINA_DESTINO) {
     $w = New-Object -ComObject WScript.Shell
@@ -85,5 +94,6 @@ try {
   }
   Remove-Item -LiteralPath $tmp -Recurse -Force -ErrorAction SilentlyContinue
   Write-Host ''; Write-Host "  Listo: Lumina Studio $($u.version) quedó instalado." -ForegroundColor Green
-  if ($completa) { Write-Host '  Para programar placas ESP32: pestaña Programa, botón «Instalar ESP-IDF». No necesita internet.' }
+  if ($falta) { Write-Host "  Falta ESP-IDF ($falta). Abre este instalador otra vez, o en la app usa Programa > Instalar ESP-IDF." -ForegroundColor Yellow }
+  elseif ($completa) { Write-Host '  ESP-IDF también quedó instalado: ya puedes programar placas ESP32.' -ForegroundColor Green }
 } catch { Write-Host ''; Write-Host "  No se pudo instalar: $($_.Exception.Message)" -ForegroundColor Red }
