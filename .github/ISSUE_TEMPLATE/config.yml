@@ -1,11 +1,11 @@
 blank_issues_enabled: false
 contact_links:
   - name: 💬 Dar tu opinión o hacer una pregunta
-    url: https://github.com/Curi6054/lumina-studio/discussions
+    url: https://github.com/Curi6054/panelglint/discussions
     about: El foro de la comunidad. Opina, pregunta o muestra lo que hiciste.
   - name: 📖 Guía paso a paso
-    url: https://github.com/Curi6054/lumina-studio/blob/main/GUIA.md
+    url: https://github.com/Curi6054/panelglint/blob/main/GUIA.md
     about: Cómo instalar y usar cada herramienta.
   - name: ⬆️ Actualizar una versión antigua
-    url: https://github.com/Curi6054/lumina-studio/blob/main/ACTUALIZAR.md
+    url: https://github.com/Curi6054/panelglint/blob/main/ACTUALIZAR.md
     about: Si tu versión es anterior a la 0.7.2.

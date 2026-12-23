@@ -28,8 +28,8 @@ body:
   - type: input
     id: version
     attributes:
-      label: Versión de Lumina Studio
-      description: Está en Ayuda → Acerca de Lumina Studio.
+      label: Versión de PanelGlint
+      description: Está en Ayuda → Acerca de PanelGlint.
       placeholder: "0.8.1"
     validations:
       required: true

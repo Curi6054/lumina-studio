@@ -1,39 +1,39 @@
 {
-  "version": "0.8.3",
+  "version": "0.9.0",
   "fecha": "2026-12-23",
-  "notas": "- Programa sin pasos previos: al entrar en «Programa», el proyecto se guarda y la carpeta del código se crea sola, junto al proyecto. Ya no hay que crear ni elegir nada, como en Arduino IDE.\n- Guardado automático del diseño y del código, un segundo después de cada cambio. Se apaga en Archivo → «Guardado automático».\n- Exportar código ya no pregunta dónde: usa una carpeta junto al proyecto.\n- Las opciones de ubicación están en «Archivo»: guardar como, abrir la carpeta del proyecto, usar otra carpeta para el programa y exportar en otra carpeta.\n- «Guardar como» ahora copia también el programa, para que cada copia tenga su propio código.\n- Si cambias la placa del proyecto, «Programa» avisa y crea uno para la nueva sin borrar el anterior.\n- Al cerrar ya no se pregunta si guardar, salvo que no se haya podido.\n- En el inicio, un botón lleva a la comunidad de plugins y herramientas.",
+  "notas": "- Nombre nuevo: Lumina Studio ahora se llama PanelGlint. Es el mismo programa. Tus proyectos, plugins, preferencias y carpetas siguen donde estaban.\n- Corregido: tildes y ñ en los textos que cambian las acciones. Salían como cuadrados en la placa.\n- Corregido: una sola ventana del programa. Al abrir otro proyecto desde Windows se usa la ventana que ya está abierta. Antes, dos ventanas podían borrarse los cambios una a la otra.\n- Mucha menos memoria en los proyectos con imágenes, y los cambios se aplican al instante.\n- Versiones anteriores: el programa guarda copias del diseño mientras trabajas. Están en Archivo → «Versiones anteriores…».\n- La tecla Escape cierra las ventanas en Diseño, y Supr ya no borra objetos cuando hay una ventana abierta.\n- Si un proyecto está dañado, el programa explica qué pasa.\n- El código generado ya no falla con nombres especiales, y avisa cuando un nombre no sirve.\n- ESP-IDF ya no aparece como «no instalado» si lo revisas mientras compilas.\n- Nuevo aviso de licencias de terceros en Ayuda → «Acerca de PanelGlint».\n- Mejoras para lectores de pantalla y textos que faltaba traducir.",
   "app": {
-    "archivo": "actualizaciones/Lumina_Studio_0.8.3.actualizacion.gz",
-    "bytes": 12824070,
-    "sha256": "ec94cf526e486c6832fb56d4c320ccc9a074d8ef9a01b5ebbdaac56d78575b18",
-    "sha256_gz": "b0806e5af346dd175d5259e3d75a5bd92323065f14d7796cb3c2483ebfa64f33"
+    "archivo": "actualizaciones/PanelGlint_0.9.0.actualizacion.gz",
+    "bytes": 13864894,
+    "sha256": "e39b047c0814144b2b2617c4bc3db8d945858797e596e5e2c74e79a4081a8bdc",
+    "sha256_gz": "6aaa89fd057ba87ad19ef8ee50a473e9e9265e4777ae48649503d4ff6f56874f"
   },
   "base": {
-    "sha256": "54f795e5090da66bca087f5aa3cd8ba1ed6f122d5ef5ef35d3282c6054e9ec22",
+    "sha256": "c84d0b9cada96335ff02d155d821df1acffc705b1387894e8ba5b6f40216e0d4",
     "partes": [
       {
         "archivo": "liviana/archivos/programa.zip.001",
         "bytes": 83886080,
-        "sha256": "e10bac6d52b266d0f94e4c98e389797e1e8b68b81304fa6418d4a30a92d5c98d"
+        "sha256": "3e26701416ccf376a0f4bf664bc13be0d189170df308cd6d4abc65b713bf1fd4"
       },
       {
         "archivo": "liviana/archivos/programa.zip.002",
-        "bytes": 74034287,
-        "sha256": "b10333036401e9e06b60c66501184d4cbfe11e8803819f54c178088ba0d219d0"
+        "bytes": 69576706,
+        "sha256": "0135e56243457353a4ea93b211703086db436bdf0b842bb887260e8332328334"
       }
     ]
   },
   "documentos": [
     {
       "archivo": "Guia.txt",
-      "bytes": 9621,
-      "sha256": "84db2a2067766e0532de75420d67a5d16ef6ad01025de1ebb00e77999da27f2b",
-      "nombre": "LEEME - Lumina Studio.txt"
+      "bytes": 9561,
+      "sha256": "6b10641adf09c9267b5c87a89a05bb843e20247e9965a4939330e790c87f88ac",
+      "nombre": "LEEME - PanelGlint.txt"
     },
     {
       "archivo": "CHANGELOG.md",
-      "bytes": 18118,
-      "sha256": "1f98c96b90b826203a9b2d58cd856e96b506ea430bef1f647703920ed6a69341",
+      "bytes": 19309,
+      "sha256": "c42d3ed73cadb140da72077ed45106934f0619692fd544014c3b203f161d3183",
       "nombre": "Historial de versiones.md"
     }
   ],

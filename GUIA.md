@@ -1,6 +1,6 @@
-# Guía de Lumina Studio
+# Guía de PanelGlint
 
-Esta guía explica cómo instalar Lumina Studio, para qué sirve cada herramienta y cómo usarla. No necesitas experiencia previa.
+Esta guía explica cómo instalar PanelGlint, para qué sirve cada herramienta y cómo usarla. No necesitas experiencia previa.
 
 **¿Prefieres verlo?** Aquí está el [video explicativo](https://youtu.be/6e7w3Sx9y-g), de menos de 4 minutos.
 
@@ -45,24 +45,24 @@ Las dos traen el mismo programa. La completa además instala **ESP-IDF**, las he
 ### Pasos
 
 1. Abre la página del instalador que elegiste:
-   - [Instalador de la versión liviana](https://github.com/Curi6054/lumina-studio/blob/main/liviana/Instalar_Lumina_Studio_liviana.bat)
-   - [Instalador de la versión completa](https://github.com/Curi6054/lumina-studio/blob/main/completa/Instalar_Lumina_Studio_completa.bat)
+   - [Instalador de la versión liviana](https://github.com/Curi6054/panelglint/blob/main/liviana/Instalar_PanelGlint_liviana.bat)
+   - [Instalador de la versión completa](https://github.com/Curi6054/panelglint/blob/main/completa/Instalar_PanelGlint_completa.bat)
 2. Arriba a la derecha del código, presiona el botón de la flecha hacia abajo (**Download raw file**). Se descarga un archivo terminado en `.bat`.
 3. Haz doble clic en el archivo descargado.
 4. Si Windows muestra «Windows protegió su PC», presiona **Más información** y luego **Ejecutar de todas formas**. Aparece porque el programa no tiene firma digital. Descárgalo solo desde esta página.
 5. Se abre una ventana negra que muestra el avance. **No la cierres.** Si Windows pide permiso para instalar Git o Python (solo en la completa), acéptalo.
-6. Cuando diga «Listo», Lumina Studio se abre solo y queda un ícono en el escritorio.
+6. Cuando diga «Listo», PanelGlint se abre solo y queda un ícono en el escritorio.
 
-No pide permisos de administrador para instalar el programa. Todo queda en `Descargas\Lumina_Studio`:
+No pide permisos de administrador para instalar el programa. Todo queda en `Descargas\PanelGlint`:
 
 | Carpeta | Qué hay |
 |---|---|
-| `Programa` | Lumina Studio |
+| `Programa` | PanelGlint |
 | `Proyectos` | Tus proyectos. **Es la carpeta que debes respaldar** |
 | `Documentacion` | Guía rápida e historial de versiones |
 | `Instalador` | Archivos de actualización |
 
-> No muevas ni borres la carpeta `Lumina_Studio`: el programa funciona desde ahí.
+> No muevas ni borres la carpeta `PanelGlint`: el programa funciona desde ahí.
 
 **Si se corta internet**, abre otra vez el mismo instalador. Revisa lo que ya descargó y sigue con lo que falta.
 
@@ -373,11 +373,11 @@ En **Herramientas → Plugins** agregas fragmentos, plantillas, bibliotecas reco
 
 ![Plugins](imagenes/guia/plugins.png)
 
-Desde la versión 0.8.2, **Ver catálogo** muestra los plugins de la [comunidad](https://github.com/Curi6054/lumina-comunidad) y los instala con un botón. También puedes crear los tuyos desde esa misma ventana: [cómo crear y compartir un plugin](https://github.com/Curi6054/lumina-comunidad/blob/main/CREAR_PLUGINS.md).
+Desde la versión 0.8.2, **Ver catálogo** muestra los plugins de la [comunidad](https://github.com/Curi6054/panelglint-comunidad) y los instala con un botón. También puedes crear los tuyos desde esa misma ventana: [cómo crear y compartir un plugin](https://github.com/Curi6054/panelglint-comunidad/blob/main/CREAR_PLUGINS.md).
 
 ### Conexión con Claude
 
-Con la herramienta gratuita [Lumina Studio para Claude](https://github.com/Curi6054/lumina-comunidad/tree/main/herramientas/lumina-para-claude), Claude puede ver la app, diseñar pantallas y escribir el programa contigo. Funciona solo cuando la activas en **Herramientas → Activar conexión con Claude**.
+Con la herramienta gratuita [PanelGlint para Claude](https://github.com/Curi6054/panelglint-comunidad/tree/main/herramientas/panelglint-para-claude), Claude puede ver la app, diseñar pantallas y escribir el programa contigo. Funciona solo cuando la activas en **Herramientas → Activar conexión con Claude**.
 
 ---
 
@@ -421,7 +421,7 @@ No dejes el flash al máximo mucho rato, porque se calienta.
 
 ## 10. Guardar, exportar y actualizar
 
-**Guardar.** Los proyectos nuevos se crean solos en `Descargas\Lumina_Studio\Proyectos`. Desde la versión 0.8.3, el diseño y el código se guardan solos un segundo después de cada cambio.
+**Guardar.** Los proyectos nuevos se crean solos en `Descargas\PanelGlint\Proyectos` (o en `Descargas\Lumina_Studio\Proyectos` si lo instalaste antes de la 0.9.0). Desde la versión 0.8.3, el diseño y el código se guardan solos un segundo después de cada cambio.
 
 Si quieres cambiar algo, está en el menú **Archivo**:
 
@@ -439,7 +439,7 @@ Si quieres cambiar algo, está en el menú **Archivo**:
 
 **Actualizar.** Ve a **Ayuda → Buscar actualizaciones**. La app descarga la versión nueva y se reinicia sola. Tus proyectos no se tocan. Si tu versión es anterior a la 0.7.2, sigue [esta guía](ACTUALIZAR.md).
 
-**Desinstalar.** Copia antes tu carpeta `Proyectos` a otro lugar. Después cierra el programa y borra `Descargas\Lumina_Studio` y el ícono del escritorio. ESP-IDF queda aparte, en `C:\Espressif`.
+**Desinstalar.** Copia antes tu carpeta `Proyectos` a otro lugar. Después cierra el programa y borra `Descargas\PanelGlint` y el ícono del escritorio. ESP-IDF queda aparte, en `C:\Espressif`.
 
 ---
 
@@ -467,7 +467,7 @@ Si quieres cambiar algo, está en el menú **Archivo**:
 
 | Problema | Qué hacer |
 |---|---|
-| El instalador dice que Lumina Studio está abierto | Ciérralo y vuelve a abrir el instalador |
+| El instalador dice que PanelGlint está abierto | Ciérralo y vuelve a abrir el instalador |
 | «No se pudo conectar con GitHub» | Revisa tu internet. En algunas redes de trabajo o estudio está bloqueado |
 | El instalador completo terminó, pero falta ESP-IDF | Abre otra vez el mismo instalador, o usa **Programa → Instalar ESP-IDF** |
 | No aparece la placa | Prueba otro cable USB que sea de datos y otro puerto. Si sigue igual, instala el controlador de su adaptador, normalmente CH340 o CP210x |
@@ -477,8 +477,8 @@ Si quieres cambiar algo, está en el menú **Archivo**:
 | Con una fuente tuya, las tildes salen como cuadrados | En **Recursos**, revisa que sus **Rangos** incluyan `0xA0-0xFF`, o usa Montserrat |
 | Una ventana falla | Presiona **Volver al programa**; tu proyecto sigue abierto |
 
-¿Tu problema no está aquí? [Infórmalo con este formulario](https://github.com/Curi6054/lumina-studio/issues/new?template=1-problema.yml): di qué placa tienes, qué hiciste y qué mensaje apareció. No subas respaldos `.bin` ni claves de Wi-Fi.
+¿Tu problema no está aquí? [Infórmalo con este formulario](https://github.com/Curi6054/panelglint/issues/new?template=1-problema.yml): di qué placa tienes, qué hiciste y qué mensaje apareció. No subas respaldos `.bin` ni claves de Wi-Fi.
 
 ---
 
-¿Te sirvió Lumina Studio? Puedes [apoyar a Curi en Ko-fi](https://ko-fi.com/curi6054). Es voluntario: el programa es gratis.
+¿Te sirvió PanelGlint? Puedes [apoyar a Curi en Ko-fi](https://ko-fi.com/curi6054). Es voluntario: el programa es gratis.

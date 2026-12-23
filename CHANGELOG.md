@@ -1,5 +1,18 @@
 # Historial de versiones
 
+## 0.9.0 (23-12-2026)
+- **Nombre nuevo: Lumina Studio ahora se llama PanelGlint.** Es el mismo programa. Tus proyectos, plugins, preferencias y carpetas siguen donde estaban.
+- **Corregido: tildes y ñ en los textos que cambian las acciones.** Salían como cuadrados en la placa.
+- **Corregido: una sola ventana del programa.** Al abrir otro proyecto desde Windows se usa la ventana que ya está abierta. Antes, dos ventanas podían borrarse los cambios una a la otra.
+- **Mucha menos memoria** en los proyectos con imágenes, y los cambios se aplican al instante.
+- **Versiones anteriores:** el programa guarda copias del diseño mientras trabajas. Están en Archivo → «Versiones anteriores…».
+- La tecla Escape cierra las ventanas en Diseño, y Supr ya no borra objetos cuando hay una ventana abierta.
+- Si un proyecto está dañado, el programa explica qué pasa.
+- El código generado ya no falla con nombres especiales, y avisa cuando un nombre no sirve.
+- ESP-IDF ya no aparece como «no instalado» si lo revisas mientras compilas.
+- Nuevo aviso de licencias de terceros en Ayuda → «Acerca de PanelGlint».
+- Mejoras para lectores de pantalla y textos que faltaba traducir.
+
 ## 0.8.3 (23-12-2026)
 - **Programa sin pasos previos:** al entrar en «Programa», el proyecto se guarda y la carpeta del código se crea sola, junto al proyecto. Ya no hay que crear ni elegir nada, como en Arduino IDE.
 - **Guardado automático** del diseño y del código, un segundo después de cada cambio. Se apaga en Archivo → «Guardado automático».

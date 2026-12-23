@@ -1,19 +1,22 @@
 @echo off
 chcp 65001 >nul
-title Instalar Lumina Studio (completa)
+title Instalar PanelGlint (liviana)
 set "LUMINA_BAT=%~f0"
 powershell -NoProfile -ExecutionPolicy Bypass -Command "$t=[IO.File]::ReadAllText($env:LUMINA_BAT,[Text.Encoding]::UTF8); & ([ScriptBlock]::Create($t.Substring($t.LastIndexOf('#INICIO#'))))"
 echo.
 pause
 exit /b
 #INICIO#
-# Instalador de Lumina Studio, por Curi. Descarga todo de github.com/Curi6054/lumina-studio,
-# revisa que cada archivo llegue bien (sha256) e instala en Descargas\Lumina_Studio. No pide permisos de administrador.
+# Instalador de PanelGlint, por Curi. Descarga todo de github.com/Curi6054/panelglint,
+# revisa que cada archivo llegue bien (sha256) e instala en Descargas\PanelGlint. No pide permisos de administrador.
 $ErrorActionPreference = 'Stop'; $ProgressPreference = 'SilentlyContinue'
-$completa = $true
-$sitio = if ($env:LUMINA_SITIO) { $env:LUMINA_SITIO } else { 'https://raw.githubusercontent.com/Curi6054/lumina-studio/main/' }
+$completa = $false
+$sitio = if ($env:LUMINA_SITIO) { $env:LUMINA_SITIO } else { 'https://raw.githubusercontent.com/Curi6054/panelglint/main/' }
 $aqui = Split-Path -Parent (Split-Path -Parent $env:LUMINA_BAT)
-$casa = if ($env:LUMINA_DESTINO) { $env:LUMINA_DESTINO } else { Join-Path (Join-Path $env:USERPROFILE 'Downloads') 'Lumina_Studio' }
+$casa = if ($env:LUMINA_DESTINO) { $env:LUMINA_DESTINO } else {
+  $bajadas = Join-Path $env:USERPROFILE 'Downloads'; $antes = Join-Path $bajadas 'Lumina_Studio'   # su nombre anterior
+  if ((Test-Path -LiteralPath (Join-Path $antes 'Programa')) -and -not (Test-Path -LiteralPath (Join-Path $bajadas 'PanelGlint'))) { $antes } else { Join-Path $bajadas 'PanelGlint' }
+}
 $tmp = Join-Path $casa '_descarga'
 
 function Huella($f) { (Get-FileHash -LiteralPath $f -Algorithm SHA256).Hash.ToLower() }
@@ -40,9 +43,10 @@ function Unir($partes, $destino, $sha) {
 }
 
 try {
-  Write-Host ''; Write-Host "  LUMINA STUDIO - instalación completa"; Write-Host "  Carpeta: $casa"; Write-Host ''
-  $prog = Join-Path $casa 'Programa'; $inst = Join-Path $casa 'Instalador'; $exe = Join-Path $prog 'Lumina Studio.exe'
-  if (Get-Process -Name 'Lumina Studio' -ErrorAction SilentlyContinue) { throw 'Lumina Studio está abierto. Ciérralo y vuelve a abrir este instalador.' }
+  Write-Host ''; Write-Host "  PANELGLINT - instalación liviana"; Write-Host "  Carpeta: $casa"; Write-Host ''
+  $prog = Join-Path $casa 'Programa'; $inst = Join-Path $casa 'Instalador'; $exe = Join-Path $prog 'PanelGlint.exe'; $exeAntes = Join-Path $prog 'Lumina Studio.exe'
+  if ((Test-Path -LiteralPath $exeAntes) -and -not (Test-Path -LiteralPath $exe)) { $exe = $exeAntes }
+  if (Get-Process -Name 'PanelGlint', 'Lumina Studio' -ErrorAction SilentlyContinue) { throw 'PanelGlint está abierto. Ciérralo y vuelve a abrir este instalador.' }
   foreach ($d in $casa, $tmp, $prog, $inst, (Join-Path $inst 'actualizaciones'), (Join-Path $casa 'Proyectos'), (Join-Path $casa 'Documentacion')) { New-Item -ItemType Directory -Force -Path $d | Out-Null }
   $lista = Join-Path $tmp 'ultima.json'; & curl.exe -fsSL --retry 3 -o $lista ($sitio + 'ultima.json')
   if ($LASTEXITCODE -ne 0) { throw 'No se pudo conectar con GitHub. Revisa tu internet.' }
@@ -73,7 +77,7 @@ try {
       Write-Host "3. Instalando ESP-IDF $($u.completa.version) con el instalador oficial de Espressif."
       Write-Host '   Descarga unos 2-3 GB y puede tardar entre 15 y 40 minutos. No cierres esta ventana.'
       Write-Host '   Si Windows pide permiso para instalar Git o Python, acéptalo.'
-      $herr = Join-Path (Join-Path $env:APPDATA 'Lumina Studio') 'herramientas'; New-Item -ItemType Directory -Force -Path $herr | Out-Null
+      $herr = Join-Path $(if (Test-Path -LiteralPath (Join-Path $env:APPDATA 'Lumina Studio')) { Join-Path $env:APPDATA 'Lumina Studio' } else { Join-Path $env:APPDATA 'PanelGlint' }) 'herramientas'; New-Item -ItemType Directory -Force -Path $herr | Out-Null
       $eim = Join-Path $herr 'eim.exe'
       if (-not (Test-Path -LiteralPath $eim)) { Copy-Item -LiteralPath (Traer $u.completa.eim.archivo $u.completa.eim.sha256) -Destination $eim }
       $env:PYTHONIOENCODING = 'utf-8'
@@ -87,13 +91,13 @@ try {
   }
   if ($env:OS -eq 'Windows_NT' -and -not $env:LUMINA_DESTINO) {
     $w = New-Object -ComObject WScript.Shell
-    foreach ($l in (Join-Path ([Environment]::GetFolderPath('Desktop')) 'Lumina Studio.lnk'), (Join-Path $casa 'Lumina Studio.lnk')) {
+    foreach ($l in (Join-Path ([Environment]::GetFolderPath('Desktop')) 'PanelGlint.lnk'), (Join-Path $casa 'PanelGlint.lnk')) {
       $a = $w.CreateShortcut($l); $a.TargetPath = $exe; $a.WorkingDirectory = $prog; $a.IconLocation = "$exe,0"; $a.Save()
     }
     Start-Process -FilePath $exe
   }
   Remove-Item -LiteralPath $tmp -Recurse -Force -ErrorAction SilentlyContinue
-  Write-Host ''; Write-Host "  Listo: Lumina Studio $($u.version) quedó instalado." -ForegroundColor Green
+  Write-Host ''; Write-Host "  Listo: PanelGlint $($u.version) quedó instalado." -ForegroundColor Green
   if ($falta) { Write-Host "  Falta ESP-IDF ($falta). Abre este instalador otra vez, o en la app usa Programa > Instalar ESP-IDF." -ForegroundColor Yellow }
   elseif ($completa) { Write-Host '  ESP-IDF también quedó instalado: ya puedes programar placas ESP32.' -ForegroundColor Green }
 } catch { Write-Host ''; Write-Host "  No se pudo instalar: $($_.Exception.Message)" -ForegroundColor Red }

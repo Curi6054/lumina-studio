@@ -1,14 +1,14 @@
-# Lumina Studio
+# PanelGlint
 
 Programa gratis para Windows que sirve para **diseñar** pantallas táctiles con LVGL, **programar** la placa y **grabarla**, todo en el mismo lugar. Hecho por Curi.
 
-![Editor de Lumina Studio con un panel de máquina](imagenes/editor.png)
+![Editor de PanelGlint con un panel de máquina](imagenes/editor.png)
 
-[![Crea tu plugin o herramienta y compártelo: entrar a la comunidad](imagenes/comunidad.png)](https://github.com/Curi6054/lumina-comunidad)
+[![Crea tu plugin o herramienta y compártelo: entrar a la comunidad](imagenes/comunidad.png)](https://github.com/Curi6054/panelglint-comunidad)
 
 ## Video
 
-[![Ver el video de Lumina Studio en YouTube](imagenes/video.jpg)](https://youtu.be/6e7w3Sx9y-g)
+[![Ver el video de PanelGlint en YouTube](imagenes/video.jpg)](https://youtu.be/6e7w3Sx9y-g)
 
 Todo el programa explicado en menos de 4 minutos: [verlo en YouTube](https://youtu.be/6e7w3Sx9y-g).
 
@@ -16,7 +16,7 @@ Todo el programa explicado en menos de 4 minutos: [verlo en YouTube](https://you
 
 **[Comunidad](#comunidad):** informa un problema, propón una idea o da tu opinión.
 
-**[Plugins y herramientas](https://github.com/Curi6054/lumina-comunidad):** descarga los de la comunidad o conecta Lumina Studio con Claude. También puedes hacer los tuyos: mira [qué puedes crear](https://github.com/Curi6054/lumina-comunidad/blob/main/QUE_PUEDES_CREAR.md).
+**[Plugins y herramientas](https://github.com/Curi6054/panelglint-comunidad):** descarga los de la comunidad o conecta PanelGlint con Claude. También puedes hacer los tuyos: mira [qué puedes crear](https://github.com/Curi6054/panelglint-comunidad/blob/main/QUE_PUEDES_CREAR.md).
 
 ## Descargar
 
@@ -27,11 +27,11 @@ Todo el programa explicado en menos de 4 minutos: [verlo en YouTube](https://you
 | Para quién | quienes diseñan o usan Arduino y Python | quienes van a programar placas ESP32 |
 | Tiempo aproximado | unos minutos | 15 a 40 minutos |
 | Espacio libre | 1 GB | 15 GB |
-| Instalador | [Instalar_Lumina_Studio_liviana.bat](https://github.com/Curi6054/lumina-studio/blob/main/liviana/Instalar_Lumina_Studio_liviana.bat) | [Instalar_Lumina_Studio_completa.bat](https://github.com/Curi6054/lumina-studio/blob/main/completa/Instalar_Lumina_Studio_completa.bat) |
+| Instalador | [Instalar_PanelGlint_liviana.bat](https://github.com/Curi6054/panelglint/blob/main/liviana/Instalar_PanelGlint_liviana.bat) | [Instalar_PanelGlint_completa.bat](https://github.com/Curi6054/panelglint/blob/main/completa/Instalar_PanelGlint_completa.bat) |
 
 1. Abre el enlace del instalador y presiona el botón de la flecha hacia abajo (**Download raw file**), arriba a la derecha del código.
 2. Haz doble clic en el archivo. Windows puede avisar que no conoce al autor, porque el programa no tiene firma digital: «Más información» → «Ejecutar de todas formas».
-3. Se instala en `Descargas\Lumina_Studio` y se abre solo. No pide permisos de administrador.
+3. Se instala en `Descargas\PanelGlint` y se abre solo. No pide permisos de administrador.
 
 La versión completa descarga ESP-IDF directamente de Espressif, con su instalador oficial. Windows puede pedir permiso para instalar Git o Python si te faltan.
 
@@ -83,16 +83,16 @@ Tu opinión ayuda a decidir qué se arregla y qué se agrega. Elige según lo qu
 
 | Quiero… | Entra aquí |
 |---|---|
-| 🐞 **Informar un problema** | [Abrir el formulario](https://github.com/Curi6054/lumina-studio/issues/new?template=1-problema.yml) |
-| 💡 **Proponer una idea** | [Abrir el formulario](https://github.com/Curi6054/lumina-studio/issues/new?template=2-idea.yml) |
-| 💬 **Dar mi opinión, preguntar o mostrar mi proyecto** | [Entrar al foro](https://github.com/Curi6054/lumina-studio/discussions) |
-| 🔎 **Ver si alguien ya lo informó** | [Lista de problemas e ideas](https://github.com/Curi6054/lumina-studio/issues) |
+| 🐞 **Informar un problema** | [Abrir el formulario](https://github.com/Curi6054/panelglint/issues/new?template=1-problema.yml) |
+| 💡 **Proponer una idea** | [Abrir el formulario](https://github.com/Curi6054/panelglint/issues/new?template=2-idea.yml) |
+| 💬 **Dar mi opinión, preguntar o mostrar mi proyecto** | [Entrar al foro](https://github.com/Curi6054/panelglint/discussions) |
+| 🔎 **Ver si alguien ya lo informó** | [Lista de problemas e ideas](https://github.com/Curi6054/panelglint/issues) |
 
 Necesitas una cuenta de GitHub, que es [gratis](https://github.com/signup). Todo lo que escribas es público: no pongas contraseñas, claves de Wi-Fi ni datos personales, y no subas respaldos `.bin` de tu placa.
 
 ## Apoyar
 
-Lumina Studio es gratis. Si te sirve, puedes dejarle una propina a Curi:
+PanelGlint es gratis. Si te sirve, puedes dejarle una propina a Curi:
 
 **[☕ Apoyar en Ko-fi](https://ko-fi.com/curi6054)**
 
@@ -100,6 +100,6 @@ La propina es voluntaria: el programa funciona igual para todos. También ayudas
 
 ## Licencia
 
-**Gratis para usar, todos los derechos reservados.** Copyright © 2026 Curi. Tus diseños y el código que genera el programa son tuyos, incluso para vender. No se puede vender Lumina Studio, publicar versiones modificadas ni usar su código o su nombre en otro programa sin permiso. El texto completo está en [LICENSE](LICENSE); las versiones anteriores a la 0.8.0 conservan la licencia MIT.
+**Gratis para usar, todos los derechos reservados.** Copyright © 2026 Curi. Tus diseños y el código que genera el programa son tuyos, incluso para vender. No se puede vender PanelGlint, publicar versiones modificadas ni usar su código o su nombre en otro programa sin permiso. El texto completo está en [LICENSE](LICENSE); las versiones anteriores a la 0.8.0 conservan la licencia MIT.
 
 LVGL, ESP-IDF, Electron, Arduino CLI, MicroPython y los demás proyectos que usa son independientes y tienen su propia licencia.

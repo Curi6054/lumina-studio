@@ -1,45 +1,45 @@
-LUMINA STUDIO - GUÍA RÁPIDA (versión 0.8.3, 23-12-2026)
+PANELGLINT - GUÍA RÁPIDA (versión 0.8.3, 23-12-2026)
 =========================================================
 
 Programa propio para DISEÑAR, PROGRAMAR y GRABAR pantallas táctiles LVGL 9.3. Placa principal:
 Guition JC-ESP32P4-M3-DEV (pantalla de 4,3", 800x480, chip ESP32-P4 v1.3).
 Desde la 0.5.0 también prepara proyectos para 62 placas (familia ESP32, ESP8266, Arduino, Raspberry Pi, Pico, STM32 y más).
 Antes se llamaba "Pantalla Editor". Gratis para usar. Todos los derechos reservados para Curi (no se puede vender).
-Guía completa con imágenes: github.com/Curi6054/lumina-studio/blob/main/GUIA.md
-Hecho por Curi. Descargas y versiones nuevas: github.com/Curi6054/lumina-studio
+Guía completa con imágenes: github.com/Curi6054/panelglint/blob/main/GUIA.md
+Hecho por Curi. Descargas y versiones nuevas: github.com/Curi6054/panelglint
 
 
-1. QUÉ HAY EN ESTA CARPETA (Descargas\Lumina_Studio)
+1. QUÉ HAY EN ESTA CARPETA (Descargas\PanelGlint)
 -----------------------------------------------------
-  Lumina Studio (acceso directo)   Abre el programa.
-  Programa\          El programa instalado ("Lumina Studio.exe").
-  Instalador\        instalar_lumina_studio.bat + Lumina_Studio_0.4.0_Windows.zip (el programa
+  PanelGlint (acceso directo)   Abre el programa.
+  Programa\          El programa instalado ("PanelGlint.exe").
+  Instalador\        instalar_panelglint.bat + PanelGlint_0.4.0_Windows.zip (el programa
                      completo) + crear_accesos.vbs + la carpeta "actualizaciones".
   Instalador\actualizaciones\
-                     Aquí van las versiones nuevas: Lumina_Studio_X.Y.Z.actualizacion y su nota .txt.
+                     Aquí van las versiones nuevas: PanelGlint_X.Y.Z.actualizacion y su nota .txt.
   Proyectos\         Tus proyectos .pantalla, el código exportado y el programa de la placa
                      de cada proyecto (carpeta <nombre>_programa).
-  Codigo_fuente\     Copia del código de Lumina Studio (lo mismo que está en GitHub).
+  Codigo_fuente\     Copia del código de PanelGlint (lo mismo que está en GitHub).
   Documentacion\     Esta guía, el historial de versiones, el plan de trabajo y notas técnicas.
 
 
 2. ABRIR, ACTUALIZAR E INSTALAR
 -------------------------------
-  - Abrir: ícono "Lumina Studio" del escritorio (o Programa\Lumina Studio.exe).
+  - Abrir: ícono "PanelGlint" del escritorio (o Programa\PanelGlint.exe).
   - Al abrir, elige "Diseñar pantalla", "Programar código" o "Usar la ESP32-CAM", tu placa (botón "Cambiar") y una
     plantilla para empezar.
   - Los proyectos nuevos se guardan solos en Proyectos\<nombre>. El diseño y el código se guardan solos
     en cada cambio. Para elegir otra carpeta o apagarlo: menú Archivo.
   - Idioma: menú Idioma (español, inglés, portugués y francés).
   - Paneles: arrastra su borde para agrandarlos; doble clic en el borde vuelve al tamaño original.
-  - Actualizar: al abrir, Lumina Studio pregunta si quieres buscar actualizaciones (del programa y
+  - Actualizar: al abrir, PanelGlint pregunta si quieres buscar actualizaciones (del programa y
     de ESP-IDF). Las del programa se descargan de GitHub (unos 13 MB) al pulsar Actualizar y se
     reinicia solo. También en Ayuda. Sin internet: deja el archivo
-    Lumina_Studio_X.Y.Z.actualizacion en Instalador\actualizaciones.
-  - Compartir: Programa > Herramientas > "Liviano y completo" arma en Lumina_Studio\Para_compartir
+    PanelGlint_X.Y.Z.actualizacion en Instalador\actualizaciones.
+  - Compartir: Programa > Herramientas > "Liviano y completo" arma en PanelGlint\Para_compartir
     el paquete liviano (~170 MB, ESP-IDF se baja al usarlo) y el completo (~4 GB, con ESP-IDF para
     instalar sin internet). "LEEME - Cuál compartir.txt" explica cuál usar.
-  - Instalar de nuevo (o en otro PC): doble clic en Instalador\instalar_lumina_studio.bat.
+  - Instalar de nuevo (o en otro PC): doble clic en Instalador\instalar_panelglint.bat.
   - Si el ícono del escritorio deja de abrir: doble clic en Instalador\crear_accesos.vbs.
 
 
@@ -59,7 +59,7 @@ Hecho por Curi. Descargas y versiones nuevas: github.com/Curi6054/lumina-studio
 ------------------------------------------------------------------------
   1. Entra en la pestaña: la carpeta <nombre>_programa se crea sola junto al .pantalla,
      lista para la placa elegida en el proyecto:
-       - Guition JC-ESP32P4: pantalla, táctil y LVGL hechos por Lumina Studio (probada).
+       - Guition JC-ESP32P4: pantalla, táctil y LVGL hechos por PanelGlint (probada).
        - Otras ESP32 del catálogo: usa el paquete oficial de la placa (BSP), que se baja solo.
        - Raspberry Pi: botón "Exportar interfaz", luego en la Raspberry ./compilar.sh (ver LEEME.md).
        - Arduino: se compila y graba desde la app, igual que las demás.
@@ -122,11 +122,11 @@ Hecho por Curi. Descargas y versiones nuevas: github.com/Curi6054/lumina-studio
 
 8. CONEXIÓN CON CLAUDE (Herramientas > Activar conexión con Claude)
 -------------------------------------------------------------------
-  Con la herramienta "Lumina Studio para Claude", Claude ve la app completa, diseña, programa
+  Con la herramienta "PanelGlint para Claude", Claude ve la app completa, diseña, programa
   y revisa contigo, sin el código fuente. Se descarga gratis desde:
   https://github.com/Curi6054/lumina-comunidad
   Funciona solo mientras la conexión está activada. Usa archivos en la carpeta
-  Lumina_Studio\Puente: no abre puertos.
+  PanelGlint\Puente: no abre puertos.
   Abajo en la barra de estado aparece "Claude conectado" mientras está activa.
 
 
@@ -134,7 +134,7 @@ Hecho por Curi. Descargas y versiones nuevas: github.com/Curi6054/lumina-studio
 ------------
   0.1.0  Primera versión probada en la placa.   0.2.0  Editor completo.
   0.3.0  LVGL real, En vivo por USB y actualizaciones.   0.3.1  Todo en una carpeta.
-  0.4.0  Lumina Studio: programar, compilar y grabar en la misma app, bibliotecas, plugins,
+  0.4.0  PanelGlint: programar, compilar y grabar en la misma app, bibliotecas, plugins,
          tildes sin cuadrados, En vivo sin trabarse y borrar objetos.
   0.5.0  Elegir Diseñar/Programar al abrir, 33 placas, Raspberry Pi y Arduino, plantillas,
          paletas, íconos, 7 widgets y estilos nuevos, aviso de actualizaciones, instalador completo.
