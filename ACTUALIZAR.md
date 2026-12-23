@@ -1,12 +1,12 @@
 # Actualizar una versión antigua
 
-Esta guía es para quienes ya tienen Lumina Studio instalado, por ejemplo la versión 0.5.4 que se compartió en un `.zip`. **Solo necesitas descargar un archivo de 53 MB.** Tus proyectos no se tocan.
+Esta guía es para quienes ya tienen Lumina Studio instalado, por ejemplo la versión 0.5.4 que se compartió en un `.zip`. **Solo necesitas descargar un archivo de 51 MB.** Tus proyectos no se tocan.
 
 ## Qué descargar y qué no
 
 | | |
 |---|---|
-| ✅ **Descarga solo esto** | **[Lumina_Studio_0.8.1.actualizacion](https://github.com/Curi6054/lumina-studio/raw/main/actualizaciones/Lumina_Studio_0.8.1.actualizacion)** (53 MB) |
+| ✅ **Descarga solo esto** | **[Lumina_Studio_0.8.1.actualizacion](https://github.com/Curi6054/lumina-studio/raw/main/actualizaciones/Lumina_Studio_0.8.1.actualizacion)** (51 MB) |
 | ❌ No hace falta | El instalador liviano ni el completo |
 | ❌ No hace falta | Volver a instalar ESP-IDF |
 | ❌ No hace falta | Desinstalar el programa ni mover tus proyectos |
