@@ -461,7 +461,7 @@ No dejes el flash al máximo mucho rato, porque se calienta.
 | Con una fuente tuya, las tildes salen como cuadrados | En **Recursos**, revisa que sus **Rangos** incluyan `0xA0-0xFF`, o usa Montserrat |
 | Una ventana falla | Presiona **Volver al programa** y guarda con Ctrl+S |
 
-¿Tu problema no está aquí? Cuéntalo en [Issues](https://github.com/Curi6054/lumina-studio/issues): di qué placa tienes, qué hiciste y qué mensaje apareció. No subas respaldos `.bin` ni claves de Wi-Fi.
+¿Tu problema no está aquí? [Infórmalo con este formulario](https://github.com/Curi6054/lumina-studio/issues/new?template=1-problema.yml): di qué placa tienes, qué hiciste y qué mensaje apareció. No subas respaldos `.bin` ni claves de Wi-Fi.
 
 ---
 

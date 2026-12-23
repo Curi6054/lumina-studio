@@ -1,0 +1,21 @@
+name: 💡 Proponer una idea
+description: Una función nueva, una placa que falta o algo que se pueda mejorar
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: ¿Qué te gustaría que tuviera Lumina Studio?
+    validations:
+      required: true
+  - type: textarea
+    id: para-que
+    attributes:
+      label: ¿Para qué te serviría?
+      description: Contar tu proyecto ayuda a entender la idea.
+  - type: textarea
+    id: ejemplo
+    attributes:
+      label: Imágenes o ejemplos
+      description: Opcional. Es público, así que no pongas datos personales.

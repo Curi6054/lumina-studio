@@ -1,0 +1,66 @@
+name: 🐞 Informar un problema
+description: Algo no funciona, se cierra o se ve mal
+title: "[Problema] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ¡Gracias por avisar! Con estos datos es mucho más fácil encontrar la falla.
+        **Todo lo que escribas aquí es público:** no pongas contraseñas, claves de Wi-Fi ni datos personales, y revisa que no salgan en las imágenes.
+  - type: textarea
+    id: que-paso
+    attributes:
+      label: ¿Qué pasó?
+      description: Cuéntalo con tus palabras. Si apareció un mensaje de error, cópialo.
+      placeholder: "Ejemplo: al presionar «Compilar y grabar» aparece un error y no se graba la placa."
+    validations:
+      required: true
+  - type: textarea
+    id: pasos
+    attributes:
+      label: ¿Qué hiciste antes de que pasara?
+      description: Los pasos, en orden, para poder repetirlo.
+      placeholder: |
+        1. Abrí un proyecto con la plantilla «Termostato»
+        2. Entré a la pestaña Programa
+        3. Presioné «Compilar y grabar»
+  - type: input
+    id: version
+    attributes:
+      label: Versión de Lumina Studio
+      description: Está en Ayuda → Acerca de Lumina Studio.
+      placeholder: "0.8.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: parte
+    attributes:
+      label: ¿En qué parte?
+      options:
+        - Instalar o actualizar
+        - Diseño
+        - Programa (escribir código, compilar o grabar)
+        - En vivo en la placa
+        - Cámara (ESP32-CAM)
+        - Otra o no sé
+    validations:
+      required: true
+  - type: input
+    id: placa
+    attributes:
+      label: Placa que usas
+      placeholder: "Ejemplo: Guition JC-ESP32P4-M3-DEV, Arduino UNO, ninguna"
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Versión de Windows
+      options:
+        - Windows 11
+        - Windows 10
+        - No sé
+  - type: textarea
+    id: imagenes
+    attributes:
+      label: Imágenes o texto de la salida
+      description: Arrastra aquí una captura de pantalla, o pega lo que dice el cuadro «Salida».

@@ -58,4 +58,4 @@ Si algo falla, borra el `app.asar` nuevo y devuélvele su nombre al anterior: qu
 
 **Tu programa se llama «Pantalla Editor».** Es de antes de la 0.4.0. En ese caso sí conviene usar el [instalador liviano](README.md#descargar). Tus proyectos `.pantalla` siguen sirviendo.
 
-¿Otro problema? Cuéntalo en [Issues](https://github.com/Curi6054/lumina-studio/issues).
+¿Otro problema? [Infórmalo con este formulario](https://github.com/Curi6054/lumina-studio/issues/new?template=1-problema.yml).

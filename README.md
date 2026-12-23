@@ -12,6 +12,8 @@ Todo el programa explicado en menos de 4 minutos: [verlo en YouTube](https://you
 
 **[Guía paso a paso](GUIA.md):** cómo instalarlo, para qué sirve cada herramienta y cómo usarla.
 
+**[Comunidad](#comunidad):** informa un problema, propón una idea o da tu opinión.
+
 ## Descargar
 
 | | Liviana | Completa |
@@ -45,7 +47,7 @@ En **Ayuda → Buscar actualizaciones**. Desde la 0.7.2 la app descarga la versi
 - **ESP32-CAM:** video en vivo por USB, fotos y grabación.
 - **Idiomas:** español, inglés, portugués y francés.
 
-La placa probada a fondo es la Guition JC-ESP32P4-M3-DEV. Otras placas y lenguajes todavía se están probando: si algo falla, cuéntalo en [Issues](https://github.com/Curi6054/lumina-studio/issues).
+La placa probada a fondo es la Guition JC-ESP32P4-M3-DEV. Otras placas y lenguajes todavía se están probando: si algo falla, cuéntalo en la [comunidad](#comunidad).
 
 Más ayuda en la [guía paso a paso](GUIA.md) y en el [historial de versiones](CHANGELOG.md).
 
@@ -71,13 +73,26 @@ Más ayuda en la [guía paso a paso](GUIA.md) y en el [historial de versiones](C
 | `completa` | Instalador de la versión completa, que también instala ESP-IDF |
 | `actualizaciones` | La última versión, que descarga la app |
 
+## Comunidad
+
+Tu opinión ayuda a decidir qué se arregla y qué se agrega. Elige según lo que quieras contar:
+
+| Quiero… | Entra aquí |
+|---|---|
+| 🐞 **Informar un problema** | [Abrir el formulario](https://github.com/Curi6054/lumina-studio/issues/new?template=1-problema.yml) |
+| 💡 **Proponer una idea** | [Abrir el formulario](https://github.com/Curi6054/lumina-studio/issues/new?template=2-idea.yml) |
+| 💬 **Dar mi opinión, preguntar o mostrar mi proyecto** | [Entrar al foro](https://github.com/Curi6054/lumina-studio/discussions) |
+| 🔎 **Ver si alguien ya lo informó** | [Lista de problemas e ideas](https://github.com/Curi6054/lumina-studio/issues) |
+
+Necesitas una cuenta de GitHub, que es [gratis](https://github.com/signup). Todo lo que escribas es público: no pongas contraseñas, claves de Wi-Fi ni datos personales, y no subas respaldos `.bin` de tu placa.
+
 ## Apoyar
 
 Lumina Studio es gratis. Si te sirve, puedes dejarle una propina a Curi:
 
 **[☕ Apoyar en Ko-fi](https://ko-fi.com/curi6054)**
 
-La propina es voluntaria: el programa funciona igual para todos. También ayudas compartiendo esta página, dejando una estrella ⭐ arriba a la derecha o contando en [Issues](https://github.com/Curi6054/lumina-studio/issues) qué placa probaste y cómo te fue.
+La propina es voluntaria: el programa funciona igual para todos. También ayudas compartiendo esta página, dejando una estrella ⭐ arriba a la derecha o contando en la [comunidad](#comunidad) qué placa probaste y cómo te fue.
 
 ## Licencia
 
