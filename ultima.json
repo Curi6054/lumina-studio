@@ -4,9 +4,9 @@
   "notas": "- Idiomas: español, inglés, portugués y francés, en el menú «Idioma» y en la pantalla de inicio. Los comentarios del código generado siguen en español.\n- Paneles ajustables: arrastra el borde de los paneles de Diseño, Programa y Cámara para cambiar su tamaño; queda guardado. Doble clic en el borde: tamaño original.\n- Guardado automático de proyectos nuevos: cada proyecto se crea en su propia carpeta dentro de «Proyectos», sin preguntar. «Guardar como» sigue dejando elegir otra carpeta, y ya no pierde el programa de la placa al cambiar de lugar.\n- Corregido: el panel izquierdo cortaba los botones y los campos cuando el contenido era más ancho.\n- Corregido: los textos largos de los menús se montaban unos sobre otros.\n- Corregido: «Archivo nuevo» en Programa no hacía nada.\n- Licencia nueva: Lumina Studio sigue siendo gratis, con todos los derechos reservados para su autor. Tus diseños y el código que genera son tuyos.\n- «Apoyar el proyecto» en el menú Ayuda.",
   "app": {
     "archivo": "actualizaciones/Lumina_Studio_0.8.0.actualizacion.gz",
-    "bytes": 12811603,
-    "sha256": "9e75adcae5a102eea63cd175df8555523190f0a9f56923adf1df17f983726f70",
-    "sha256_gz": "adfca9a3213e58a0d62fbb716e30c159f881e7ab67d430f2320885894f6b0a1d"
+    "bytes": 12811611,
+    "sha256": "7ddfcf572a07dcd58f4dcdae20a01ef57ec19031d386b30ef885136b4cd84f3c",
+    "sha256_gz": "d2386a3c02eb8ea00fc5d920028b0160007365f49b5a5806203a0a73239f7e39"
   },
   "base": {
     "sha256": "54f795e5090da66bca087f5aa3cd8ba1ed6f122d5ef5ef35d3282c6054e9ec22",
