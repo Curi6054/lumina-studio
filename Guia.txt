@@ -1,10 +1,11 @@
-LUMINA STUDIO - GUÍA RÁPIDA (versión 0.8.0, 23-12-2026)
+LUMINA STUDIO - GUÍA RÁPIDA (versión 0.8.1, 23-12-2026)
 =========================================================
 
 Programa propio para DISEÑAR, PROGRAMAR y GRABAR pantallas táctiles LVGL 9.3. Placa principal:
 Guition JC-ESP32P4-M3-DEV (pantalla de 4,3", 800x480, chip ESP32-P4 v1.3).
 Desde la 0.5.0 también prepara proyectos para 62 placas (familia ESP32, ESP8266, Arduino, Raspberry Pi, Pico, STM32 y más).
 Antes se llamaba "Pantalla Editor". Gratis para usar. Todos los derechos reservados para Curi (no se puede vender).
+Guía completa con imágenes: github.com/Curi6054/lumina-studio/blob/main/GUIA.md
 Hecho por Curi. Descargas y versiones nuevas: github.com/Curi6054/lumina-studio
 
 

@@ -4,6 +4,8 @@ Programa gratis para Windows que sirve para **diseñar** pantallas táctiles con
 
 ![Editor de Lumina Studio con un panel de máquina](imagenes/editor.png)
 
+**[Guía paso a paso](GUIA.md):** cómo instalarlo, para qué sirve cada herramienta y cómo usarla.
+
 ## Descargar
 
 | | Liviana | Completa |
@@ -13,9 +15,9 @@ Programa gratis para Windows que sirve para **diseñar** pantallas táctiles con
 | Para quién | quienes diseñan o usan Arduino y Python | quienes van a programar placas ESP32 |
 | Tiempo aproximado | unos minutos | 15 a 40 minutos |
 | Espacio libre | 1 GB | 15 GB |
-| Instalador | [Instalar_Lumina_Studio_liviana.bat](https://github.com/Curi6054/lumina-studio/raw/main/liviana/Instalar_Lumina_Studio_liviana.bat) | [Instalar_Lumina_Studio_completa.bat](https://github.com/Curi6054/lumina-studio/raw/main/completa/Instalar_Lumina_Studio_completa.bat) |
+| Instalador | [Instalar_Lumina_Studio_liviana.bat](https://github.com/Curi6054/lumina-studio/blob/main/liviana/Instalar_Lumina_Studio_liviana.bat) | [Instalar_Lumina_Studio_completa.bat](https://github.com/Curi6054/lumina-studio/blob/main/completa/Instalar_Lumina_Studio_completa.bat) |
 
-1. Abre el enlace del instalador. Si se ve como texto, presiona Ctrl+S y guárdalo con el mismo nombre, terminado en `.bat`.
+1. Abre el enlace del instalador y presiona el botón de la flecha hacia abajo (**Download raw file**), arriba a la derecha del código.
 2. Haz doble clic en el archivo. Windows puede avisar que no conoce al autor, porque el programa no tiene firma digital: «Más información» → «Ejecutar de todas formas».
 3. Se instala en `Descargas\Lumina_Studio` y se abre solo. No pide permisos de administrador.
 
@@ -37,7 +39,21 @@ En **Ayuda → Buscar actualizaciones**. Desde la 0.7.2 la app descarga la versi
 
 La placa probada a fondo es la Guition JC-ESP32P4-M3-DEV. Otras placas y lenguajes todavía se están probando: si algo falla, cuéntalo en [Issues](https://github.com/Curi6054/lumina-studio/issues).
 
-Más ayuda en la [guía](Guia.txt) y en el [historial de versiones](CHANGELOG.md).
+Más ayuda en la [guía paso a paso](GUIA.md) y en el [historial de versiones](CHANGELOG.md).
+
+## Plantillas incluidas
+
+| Panel de máquina | Termostato |
+|---|---|
+| ![Panel de máquina](imagenes/plantillas/maquina.png) | ![Termostato](imagenes/plantillas/termostato.png) |
+
+| Reloj y clima | Ajustes |
+|---|---|
+| ![Reloj y clima](imagenes/plantillas/reloj.png) | ![Ajustes](imagenes/plantillas/ajustes.png) |
+
+| Inicio de sesión | Alarmas |
+|---|---|
+| ![Inicio de sesión](imagenes/plantillas/acceso.png) | ![Alarmas](imagenes/plantillas/maquina-2.png) |
 
 ## Carpetas
 

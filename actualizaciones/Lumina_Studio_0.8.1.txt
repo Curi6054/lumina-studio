@@ -1,0 +1,3 @@
+- Corregido: abrir la biblioteca de íconos dejaba el programa en blanco, y agregar un ícono no funcionaba.
+- Si una ventana falla, ahora aparece un aviso para volver al programa sin perder el proyecto.
+- Guía paso a paso con imágenes, en Ayuda → «Guía de uso».

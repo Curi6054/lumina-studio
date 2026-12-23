@@ -1,0 +1,462 @@
+# Guía de Lumina Studio
+
+Esta guía explica cómo instalar Lumina Studio, para qué sirve cada herramienta y cómo usarla. No necesitas experiencia previa.
+
+**¿Tienes poco tiempo?** Haz la [instalación](#1-instalar), después [tu primera pantalla](#3-tu-primera-pantalla) y, si tienes una placa, [tu primer programa](#4-tu-primer-programa).
+
+## Contenido
+
+1. [Instalar](#1-instalar)
+2. [Conocer el programa](#2-conocer-el-programa)
+3. [Tu primera pantalla](#3-tu-primera-pantalla)
+4. [Tu primer programa](#4-tu-primer-programa)
+5. [Plantillas](#5-plantillas)
+6. [Herramientas de Diseño](#6-herramientas-de-diseño)
+7. [Herramientas de Programa](#7-herramientas-de-programa)
+8. [Ver el diseño en la placa: En vivo](#8-ver-el-diseño-en-la-placa-en-vivo)
+9. [Cámara ESP32-CAM](#9-cámara-esp32-cam)
+10. [Guardar, exportar y actualizar](#10-guardar-exportar-y-actualizar)
+11. [Atajos de teclado](#11-atajos-de-teclado)
+12. [Problemas comunes](#12-problemas-comunes)
+
+---
+
+## 1. Instalar
+
+### Qué necesitas
+
+- Windows 10 (versión 1803 o más nueva) o Windows 11, de 64 bits.
+- Internet durante la instalación.
+- Para programar una placa: un cable USB **de datos**. Algunos cables solo cargan y el PC no ve la placa.
+
+### Elige una versión
+
+| | Liviana | Completa |
+|---|---|---|
+| Para quién | Quieres diseñar, o usar Arduino o Python | Vas a programar placas ESP32 en C o C++ |
+| Descarga | unos 160 MB | unos 2 a 3 GB |
+| Tiempo aproximado | unos minutos | 15 a 40 minutos |
+| Espacio libre | 1 GB | 15 GB |
+
+Las dos traen el mismo programa. La completa además instala **ESP-IDF**, las herramientas oficiales de Espressif para las placas ESP32. Si dudas, elige la liviana: puedes instalar ESP-IDF después, desde el mismo programa.
+
+### Pasos
+
+1. Abre la página del instalador que elegiste:
+   - [Instalador de la versión liviana](https://github.com/Curi6054/lumina-studio/blob/main/liviana/Instalar_Lumina_Studio_liviana.bat)
+   - [Instalador de la versión completa](https://github.com/Curi6054/lumina-studio/blob/main/completa/Instalar_Lumina_Studio_completa.bat)
+2. Arriba a la derecha del código, presiona el botón de la flecha hacia abajo (**Download raw file**). Se descarga un archivo terminado en `.bat`.
+3. Haz doble clic en el archivo descargado.
+4. Si Windows muestra «Windows protegió su PC», presiona **Más información** y luego **Ejecutar de todas formas**. Aparece porque el programa no tiene firma digital. Descárgalo solo desde esta página.
+5. Se abre una ventana negra que muestra el avance. **No la cierres.** Si Windows pide permiso para instalar Git o Python (solo en la completa), acéptalo.
+6. Cuando diga «Listo», Lumina Studio se abre solo y queda un ícono en el escritorio.
+
+No pide permisos de administrador para instalar el programa. Todo queda en `Descargas\Lumina_Studio`:
+
+| Carpeta | Qué hay |
+|---|---|
+| `Programa` | Lumina Studio |
+| `Proyectos` | Tus proyectos. **Es la carpeta que debes respaldar** |
+| `Documentacion` | Guía rápida e historial de versiones |
+| `Instalador` | Archivos de actualización |
+
+> No muevas ni borres la carpeta `Lumina_Studio`: el programa funciona desde ahí.
+
+**Si se corta internet**, abre otra vez el mismo instalador. Revisa lo que ya descargó y sigue con lo que falta.
+
+---
+
+## 2. Conocer el programa
+
+Al abrirlo aparece la pantalla de inicio. Se usa en tres pasos.
+
+![Pantalla de inicio](imagenes/guia/inicio.png)
+
+1. **¿Qué quieres hacer?**
+   - **Diseñar pantalla:** armas lo que se verá en una pantalla táctil.
+   - **Programar código:** escribes el programa de una placa, con o sin pantalla.
+   - **Usar la ESP32-CAM:** ves la cámara en directo por USB.
+2. **Placa o pantalla:** presiona **Cambiar** y elige la tuya entre 62.
+3. **Empezar con:** elige una plantilla, o el lenguaje si vas a programar.
+
+A la derecha quedan tus **proyectos recientes**. El idioma se cambia arriba, al centro, o en el menú **Idioma**: español, inglés, portugués o francés.
+
+### Elegir la placa
+
+![Catálogo de placas](imagenes/guia/elegir-placa.png)
+
+Busca por nombre, fabricante o resolución. Cada placa tiene una etiqueta:
+
+- **Probada:** compilada y probada en la placa real.
+- **Paquete oficial:** la pantalla y el táctil los configura el paquete del fabricante, que se descarga al compilar.
+- **Comunidad:** el paquete lo mantiene la comunidad.
+
+Si la tuya no está, usa **Otra placa** para programar, o una pantalla **Genérica** con su misma resolución para diseñar.
+
+### Las tres pestañas
+
+Arriba, al centro, cambias entre **Diseño**, **Programa** y **Cámara**. Son partes del mismo proyecto.
+
+![Editor](imagenes/editor.png)
+
+| Zona | Para qué sirve |
+|---|---|
+| Izquierda, arriba | Objetos, pantallas, imágenes, fuentes y colores del proyecto |
+| Izquierda, abajo | **Widgets**: los objetos que puedes agregar |
+| Centro | El **lienzo**: tu pantalla, tal como se verá en la placa |
+| Derecha | El **Inspector**: cambia el objeto que tengas seleccionado |
+| Abajo | Medidas, zoom y dónde está guardado el proyecto |
+
+**¿Un panel te queda chico?** Arrastra su borde. Con doble clic en el borde vuelve al tamaño original.
+
+---
+
+## 3. Tu primera pantalla
+
+Vas a hacer dos pantallas y un botón que pasa de una a la otra. No necesitas una placa.
+
+1. En el inicio elige **Diseñar pantalla**, la plantilla **En blanco** y presiona **Crear y diseñar**. El proyecto se guarda solo en `Proyectos`.
+2. En **Widgets**, arrastra una **Etiqueta** al lienzo. A la derecha, en **Propiedades**, cambia su texto por `Hola`.
+3. Arrastra un **Botón** debajo de la etiqueta y cambia su texto por `Siguiente`.
+4. Arriba a la izquierda abre **Pantallas** y presiona **Nueva pantalla**. Pon ahí otra etiqueta que diga `Segunda pantalla`.
+5. En **Pantallas**, vuelve a la primera y haz clic en el botón.
+6. A la derecha abre **Eventos** y presiona **Agregar evento**. Déjalo en **Al hacer clic**.
+7. En **+ Agregar acción…** elige **Cambiar de pantalla** y en **Ir a** elige la segunda pantalla.
+8. Presiona **Play** (o F5) y haz clic en tu botón: cambia de pantalla.
+9. Presiona **Detener** para seguir editando, y **Ctrl+S** para guardar.
+
+Así se ve un botón con su evento:
+
+![Evento de un botón](imagenes/guia/inspector-eventos.png)
+
+---
+
+## 4. Tu primer programa
+
+La forma más simple de empezar es **Python**, porque pruebas el código al instante. Necesitas una placa ESP32, ESP8266 o Raspberry Pi Pico.
+
+1. En el inicio elige **Programar código**.
+2. Presiona **Cambiar** y elige tu placa. En **Lenguaje** elige **Python**.
+
+   ![Elegir placa y lenguaje](imagenes/guia/inicio-programar.png)
+
+3. Presiona **Crear y programar**, y después el botón para crear el programa en Python.
+4. Conecta la placa con el cable USB.
+5. Presiona **Instalar MicroPython**. Se hace una sola vez por placa y **borra el programa que tenga**.
+6. En `main.py` escribe:
+
+   ```python
+   import time
+
+   for i in range(20):
+       print("contador:", i)
+       time.sleep(0.5)
+   ```
+
+7. Presiona **Ejecutar**. Abajo, en **Salida**, aparece lo que imprime la placa.
+8. Si te gusta el resultado, presiona **Guardar en la placa**: desde ahora el programa parte solo al encenderla.
+
+Con **Gráfico**, los números que imprime la placa se dibujan en directo:
+
+![Programa en Python con gráfico](imagenes/guia/python-grafico.png)
+
+---
+
+## 5. Plantillas
+
+Son pantallas listas para partir. Las eliges en el inicio y puedes cambiar todo.
+
+**Panel de máquina:** velocidad, nivel, botones de partir y detener, producción y una segunda pantalla con las alarmas.
+
+| Principal | Alarmas |
+|---|---|
+| ![Panel de máquina](imagenes/plantillas/maquina.png) | ![Alarmas](imagenes/plantillas/maquina-2.png) |
+
+**Termostato y Reloj con clima:**
+
+| Termostato | Reloj y clima |
+|---|---|
+| ![Termostato](imagenes/plantillas/termostato.png) | ![Reloj y clima](imagenes/plantillas/reloj.png) |
+
+**Ajustes e Inicio de sesión:**
+
+| Ajustes | Inicio de sesión |
+|---|---|
+| ![Ajustes](imagenes/plantillas/ajustes.png) | ![Inicio de sesión](imagenes/plantillas/acceso.png) |
+
+Los valores son de ejemplo. Para mostrar datos reales, como la temperatura de un sensor, se cambian desde tu programa ([ver cómo](#cambiar-la-pantalla-desde-tu-código)).
+
+---
+
+## 6. Herramientas de Diseño
+
+### Widgets
+
+Arrástralos al lienzo, o haz doble clic para ponerlos al centro.
+
+| Grupo | Widgets |
+|---|---|
+| Básicos | Etiqueta, Botón, Panel, Contenedor, Pestañas, Imagen, Área de texto, Línea |
+| Controles | Interruptor, Casilla, Deslizador, Desplegable, Rodillo, Selector numérico, Teclado, Botón con imagen, Arco, Botonera |
+| Indicadores | Barra, Gráfico, LED, Indicador de carga, Medidor |
+| Datos | Lista, Tabla, Código QR, Calendario |
+
+Si sueltas un objeto encima de un **Panel**, un **Contenedor** o un **Botón**, queda adentro y se mueve con él.
+
+### Jerarquía
+
+Es la lista de todos los objetos de la pantalla. Úsala para seleccionar algo que está tapado. Al pasar el mouse por un objeto aparecen botones para **ocultarlo**, **bloquearlo** (para no moverlo sin querer) o **borrarlo**.
+
+### Pantallas
+
+![Panel Pantallas](imagenes/guia/panel-pantallas.png)
+
+Aquí agregas, duplicas o borras pantallas. La casita marca la **pantalla inicial**, la que aparece al encender la placa. También puedes excluir una pantalla del código exportado.
+
+### Recursos: imágenes, íconos y fuentes
+
+![Panel Recursos](imagenes/guia/panel-recursos.png)
+
+- **PNG o JPG:** agrega tus imágenes, de hasta 1 megapíxel. Después pon un widget **Imagen** y elígela en el Inspector.
+- **Íconos:** más de 2.000 íconos gratis. Elige tamaño, color y grosor, y haz clic en el que quieras. Se busca en español o en inglés.
+
+  ![Biblioteca de íconos](imagenes/guia/iconos.png)
+
+- **Fuentes:** agrega Montserrat o tu propio archivo TTF u OTF, con el tamaño que necesites. Marca **Fuente de todo el proyecto** para usarla en todos los textos.
+
+### Colores
+
+![Panel Colores](imagenes/guia/panel-colores.png)
+
+- **Paletas listas:** ocho combinaciones que pintan todo el proyecto con un clic, con tema oscuro y claro.
+- **Colores del proyecto:** un color que usas en muchos objetos. Si lo cambias aquí, cambia en todos.
+- **Temas:** cada color puede tener un valor distinto por tema, por ejemplo claro y oscuro.
+
+### Inspector
+
+Tiene tres pestañas y siempre muestra el objeto seleccionado.
+
+**Propiedades:** nombre, posición, tamaño y los datos propios de cada objeto, como el mínimo y el máximo de un medidor. El **nombre** importa: es el que usarás en tu código, con `ui_` adelante.
+
+![Propiedades](imagenes/guia/diseno-seleccion.png)
+
+**Estilo:** colores, bordes, sombras, texto y espacios.
+
+![Estilo](imagenes/guia/inspector-estilo.png)
+
+- **Parte:** qué trozo del objeto cambias. Por ejemplo, el fondo o la aguja de un medidor.
+- **Estado:** cuándo se aplica. Con **Presionado** cambias cómo se ve un botón mientras lo tocan.
+- **Estilos listos:** doce diseños para aplicar con un clic.
+
+**Eventos:** lo que pasa cuando alguien toca o cambia el objeto. Eliges **cuándo** (al hacer clic, al cambiar el valor, al cargar la pantalla…) y **qué hace**: cambiar de pantalla, mostrar u ocultar, poner un valor en una etiqueta, reproducir una animación, cambiar el tema o llamar a una función tuya.
+
+### Animaciones
+
+![Animaciones](imagenes/guia/animaciones.png)
+
+1. Selecciona un objeto y presiona **Animaciones** en la barra.
+2. Presiona **Nueva animación** y elige qué cambia: opacidad, posición, tamaño, escala o rotación.
+3. Pon cuánto **dura** y, si quieres, una **espera** antes de partir.
+4. Presiona **Probar**.
+5. Para que ocurra en la placa, agrega a un evento la acción **Reproducir una animación**.
+
+### Play y LVGL real
+
+- **Play** (F5) prueba la pantalla: los botones y eventos funcionan como en la placa.
+- **LVGL real** dibuja la vista con la misma biblioteca que usa la placa. Conviene dejarlo encendido.
+
+### Ajustes del proyecto
+
+En **Archivo → Ajustes del proyecto** cambias el nombre, la resolución, la placa y el tema.
+
+![Ajustes del proyecto](imagenes/guia/ajustes-proyecto.png)
+
+---
+
+## 7. Herramientas de Programa
+
+![Pestaña Programa](imagenes/guia/programa.png)
+
+La primera vez, la app te pide crear el programa: elige el lenguaje y presiona el botón. Se crea una carpeta junto a tu proyecto.
+
+| Botón | Qué hace |
+|---|---|
+| Lenguaje (primer botón) | Cambia de lenguaje. Cada uno tiene su carpeta y no pierdes nada al cambiar |
+| **Compilar** (Ctrl+R) | Revisa y prepara el programa, sin tocar la placa |
+| **Grabar en la placa** | Pasa a la placa lo último que compilaste |
+| **Compilar y grabar** (Ctrl+U) | Hace las dos cosas |
+| **Monitor** | Muestra lo que imprime la placa y te deja escribirle |
+| **Bibliotecas** | Agrega código de otras personas: sensores, Wi-Fi, pantallas… |
+| **Fragmentos** | Inserta trozos de código listos |
+| **Placa** | Identifica, respalda, restaura o borra la placa |
+| **ESP-IDF** | Instala las herramientas para ESP32 y muestra si están listas |
+
+Si hay un error, aparece en rojo en **Salida**. Haz clic en él y te lleva a la línea.
+
+> **Grabar reemplaza el programa que tenga la placa.** Si quieres conservarlo, haz antes un respaldo con el botón **Placa**.
+
+### Qué lenguaje elegir
+
+![Lenguajes](imagenes/guia/lenguajes.png)
+
+| Lenguaje | Cuándo conviene | Instalación |
+|---|---|---|
+| Python (MicroPython) | Estás aprendiendo o quieres probar rápido | Automática |
+| C++ de Arduino | Ya conoces Arduino o usas una placa Arduino | Automática |
+| C o C++ | Quieres mostrar en la placa la pantalla que diseñaste | Automática |
+| PlatformIO, Rust o Go | Ya trabajas con ellos | Aparte: el botón **Comandos** dice de dónde |
+| Otro lenguaje | Tienes tus propias herramientas | Escribes tú los comandos |
+
+La app muestra solo los que sirven para tu placa. La etiqueta **Usa tu diseño** indica cuáles muestran la pantalla que dibujaste.
+
+### Instalar ESP-IDF
+
+Hace falta solo para C y C++ en placas ESP32. La versión completa ya lo trae instalado.
+
+1. Presiona **Instalar ESP-IDF**, arriba a la derecha.
+2. Presiona otra vez **Instalar ESP-IDF** en la ventana y acepta.
+3. Espera entre 15 y 40 minutos. Se hace una sola vez.
+
+![Herramientas de compilación](imagenes/guia/herramientas.png)
+
+### Cambiar la pantalla desde tu código
+
+En C, tu código va en `main/app.c`. Ya trae dos funciones:
+
+- `app_inicio()` corre una vez, al encender.
+- `app_bucle()` corre cada 100 milisegundos.
+
+Para cambiar algo de la pantalla, usa el nombre del objeto con `ui_` adelante, entre `lumina_bloquear()` y `lumina_soltar()`:
+
+```c
+lumina_bloquear();
+lv_label_set_text(ui_Etiqueta1, "Hola");
+lumina_soltar();
+```
+
+El diseño se exporta solo cada vez que compilas.
+
+### Bibliotecas y fragmentos
+
+**Bibliotecas:** escribe lo que buscas, por ejemplo `dht22`, y presiona **Agregar**. En C se descargan la próxima vez que compilas.
+
+![Bibliotecas](imagenes/guia/bibliotecas.png)
+
+**Fragmentos:** pon el cursor donde quieres el código, elige un fragmento y presiona **Insertar**. Lee su descripción, porque algunos reemplazan una función completa.
+
+![Fragmentos](imagenes/guia/fragmentos.png)
+
+### Monitor y gráfico
+
+1. Conecta la placa y presiona **Monitor**.
+2. Si ves símbolos raros, cambia la **velocidad**: debe ser la misma de `Serial.begin()` en tu programa.
+3. Presiona **Gráfico** para dibujar los números. Funciona si tu programa imprime así: `temperatura:21.5,humedad:40`.
+4. En el gráfico puedes pausar, ocultar una serie o guardar los datos en un archivo CSV para Excel.
+
+### Respaldar una placa
+
+Sirve para ESP32 y ESP8266.
+
+![Herramientas de la placa](imagenes/guia/placa.png)
+
+1. Presiona **Placa** y luego **Respaldar**.
+2. Espera sin desconectar el cable. Con 16 MB tarda unos 4 minutos.
+3. Guarda el archivo `.bin` en un lugar seguro: puede contener la clave de tu Wi-Fi, así que no lo compartas.
+
+Para volver atrás usa **Restaurar un respaldo** y elige ese archivo. **Borrar todo** deja la placa vacía y no se puede deshacer.
+
+### Plugins
+
+En **Herramientas → Plugins** agregas fragmentos, plantillas, bibliotecas recomendadas y paletas hechas por otras personas. Solo traen datos: no ejecutan programas en tu PC.
+
+![Plugins](imagenes/guia/plugins.png)
+
+---
+
+## 8. Ver el diseño en la placa: En vivo
+
+**En vivo** muestra tu diseño en la placa mientras lo editas, sin compilar. Por ahora funciona solo con la placa **Guition JC-ESP32P4**. Con otras placas usa **Compilar y grabar**.
+
+![En vivo](imagenes/guia/en-vivo.png)
+
+1. Conecta la placa y presiona **En vivo**.
+2. La primera vez, presiona **Cargar visor en la placa**. **Reemplaza el programa que tenga**, así que respáldala antes si te importa.
+3. Presiona **Conectar la placa** y edita: cada cambio aparece en la placa.
+4. Con **Guardar en la placa**, el diseño queda fijo aunque desconectes el PC.
+
+Las funciones que escribes en C no corren en vivo.
+
+---
+
+## 9. Cámara ESP32-CAM
+
+![Pestaña Cámara](imagenes/guia/camara-inicio.png)
+
+1. En el inicio elige **Usar la ESP32-CAM** y presiona **Abrir la cámara**.
+2. Encaja la cámara en su base USB y conéctala al PC.
+3. La primera vez, presiona **Cargar firmware de cámara**. Reemplaza el programa que tenga.
+4. Presiona **Conectar la cámara**. El video viaja por el cable, sin Wi-Fi ni internet.
+
+| Botón | Qué hace |
+|---|---|
+| **Foto** | Guarda lo que ves |
+| **Foto en alta** | Toma una foto a 1600 × 1200 |
+| **Grabar video** | Graba hasta que presiones **Detener** |
+
+- **¿Se ve lento?** Baja el tamaño a 320 × 240 o sube la compresión.
+- **¿No entra en modo de carga?** Mantén presionado IO0, presiona RST y suelta IO0.
+- **¿No aparece la imagen?** Desconecta el USB, abre el seguro negro del conector, mete bien el cable plano y cierra el seguro.
+
+No dejes el flash al máximo mucho rato, porque se calienta.
+
+---
+
+## 10. Guardar, exportar y actualizar
+
+**Guardar.** Los proyectos nuevos se crean solos en `Descargas\Lumina_Studio\Proyectos`. Después usa **Ctrl+S** para guardar tus cambios. Para elegir otra carpeta, ve a **Archivo → Guardar como**.
+
+**Exportar el código.** Solo hace falta si vas a usar el diseño en un proyecto de ESP-IDF tuyo. Presiona **Exportar código**, elige la carpeta y sigue los pasos que aparecen.
+
+![Código exportado](imagenes/guia/exportar.png)
+
+**Actualizar.** Ve a **Ayuda → Buscar actualizaciones**. La app descarga la versión nueva y se reinicia sola. Tus proyectos no se tocan.
+
+**Desinstalar.** Copia antes tu carpeta `Proyectos` a otro lugar. Después cierra el programa y borra `Descargas\Lumina_Studio` y el ícono del escritorio. ESP-IDF queda aparte, en `C:\Espressif`.
+
+---
+
+## 11. Atajos de teclado
+
+| Atajo | Qué hace |
+|---|---|
+| Ctrl+S / Ctrl+Shift+S | Guardar / Guardar como |
+| Ctrl+O | Abrir |
+| Ctrl+Z / Ctrl+Y | Deshacer / rehacer |
+| Ctrl+C / Ctrl+V / Ctrl+D | Copiar / pegar / duplicar |
+| Supr | Borrar lo seleccionado |
+| Flechas | Mover 1 píxel (con Shift, 10) |
+| Alt al arrastrar | Mover sin que se pegue a las guías |
+| Ctrl + rueda | Acercar o alejar |
+| Rueda del medio, o Alt + arrastrar | Desplazar el lienzo |
+| F5 | Play |
+| Ctrl+E | Exportar código |
+| Ctrl+R / Ctrl+U | En Programa: compilar o ejecutar / grabar |
+| Ctrl+F / Ctrl+Shift+F | En Programa: buscar en el archivo / en todos |
+
+---
+
+## 12. Problemas comunes
+
+| Problema | Qué hacer |
+|---|---|
+| El instalador dice que Lumina Studio está abierto | Ciérralo y vuelve a abrir el instalador |
+| «No se pudo conectar con GitHub» | Revisa tu internet. En algunas redes de trabajo o estudio está bloqueado |
+| El instalador completo terminó, pero falta ESP-IDF | Abre otra vez el mismo instalador, o usa **Programa → Instalar ESP-IDF** |
+| No aparece la placa | Prueba otro cable USB que sea de datos y otro puerto. Si sigue igual, instala el controlador de su adaptador, normalmente CH340 o CP210x |
+| El puerto está ocupado | Cierra Arduino IDE u otro programa que use la placa |
+| La placa no entra en modo de carga | Mantén BOOT, presiona RESET y suelta BOOT. Prueba de nuevo |
+| El monitor muestra símbolos raros | Cambia la velocidad del monitor |
+| Con una fuente tuya, las tildes salen como cuadrados | En **Recursos**, revisa que sus **Rangos** incluyan `0xA0-0xFF`, o usa Montserrat |
+| Una ventana falla | Presiona **Volver al programa** y guarda con Ctrl+S |
+
+¿Tu problema no está aquí? Cuéntalo en [Issues](https://github.com/Curi6054/lumina-studio/issues): di qué placa tienes, qué hiciste y qué mensaje apareció. No subas respaldos `.bin` ni claves de Wi-Fi.

@@ -1,5 +1,10 @@
 # Historial de versiones
 
+## 0.8.1 (23-12-2026)
+- Corregido: abrir la biblioteca de íconos dejaba el programa en blanco, y agregar un ícono no funcionaba.
+- Si una ventana falla, ahora aparece un aviso para volver al programa sin perder el proyecto.
+- **Guía paso a paso** con imágenes, en Ayuda → «Guía de uso».
+
 ## 0.8.0 (23-12-2026)
 - **Idiomas:** español, inglés, portugués y francés, en el menú «Idioma» y en la pantalla de inicio. Los comentarios del código generado siguen en español.
 - **Paneles ajustables:** arrastra el borde de los paneles de Diseño, Programa y Cámara para cambiar su tamaño; queda guardado. Doble clic en el borde: tamaño original.
