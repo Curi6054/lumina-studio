@@ -1,0 +1,135 @@
+LUMINA STUDIO - GUÍA RÁPIDA (versión 0.7.2, 23-12-2026)
+=========================================================
+
+Programa propio para DISEÑAR, PROGRAMAR y GRABAR pantallas táctiles LVGL 9.3. Placa principal:
+Guition JC-ESP32P4-M3-DEV (pantalla de 4,3", 800x480, chip ESP32-P4 v1.3).
+Desde la 0.5.0 también prepara proyectos para 62 placas (familia ESP32, ESP8266, Arduino, Raspberry Pi, Pico, STM32 y más).
+Antes se llamaba "Pantalla Editor". Uso personal y gratis, no es para vender. Licencia MIT.
+Hecho por Curi. Descargas y versiones nuevas: github.com/Curi6054/lumina-studio
+
+
+1. QUÉ HAY EN ESTA CARPETA (Descargas\Lumina_Studio)
+-----------------------------------------------------
+  Lumina Studio (acceso directo)   Abre el programa.
+  Programa\          El programa instalado ("Lumina Studio.exe").
+  Instalador\        instalar_lumina_studio.bat + Lumina_Studio_0.4.0_Windows.zip (el programa
+                     completo) + crear_accesos.vbs + la carpeta "actualizaciones".
+  Instalador\actualizaciones\
+                     Aquí van las versiones nuevas: Lumina_Studio_X.Y.Z.actualizacion y su nota .txt.
+  Proyectos\         Tus proyectos .pantalla, el código exportado y el programa de la placa
+                     de cada proyecto (carpeta <nombre>_programa).
+  Codigo_fuente\     Copia del código de Lumina Studio (lo mismo que está en GitHub).
+  Documentacion\     Esta guía, el historial de versiones, el plan de trabajo y notas técnicas.
+
+
+2. ABRIR, ACTUALIZAR E INSTALAR
+-------------------------------
+  - Abrir: ícono "Lumina Studio" del escritorio (o Programa\Lumina Studio.exe).
+  - Al abrir, elige "Diseñar pantalla", "Programar código" o "Usar la ESP32-CAM", tu placa (botón "Cambiar") y una
+    plantilla para empezar.
+  - Actualizar: al abrir, Lumina Studio pregunta si quieres buscar actualizaciones (del programa y
+    de ESP-IDF). Las del programa se descargan de GitHub (unos 13 MB) al pulsar Actualizar y se
+    reinicia solo. También en Ayuda. Sin internet: deja el archivo
+    Lumina_Studio_X.Y.Z.actualizacion en Instalador\actualizaciones.
+  - Compartir: Programa > Herramientas > "Liviano y completo" arma en Lumina_Studio\Para_compartir
+    el paquete liviano (~170 MB, ESP-IDF se baja al usarlo) y el completo (~4 GB, con ESP-IDF para
+    instalar sin internet). "LEEME - Cuál compartir.txt" explica cuál usar.
+  - Instalar de nuevo (o en otro PC): doble clic en Instalador\instalar_lumina_studio.bat.
+  - Si el ícono del escritorio deja de abrir: doble clic en Instalador\crear_accesos.vbs.
+
+
+3. DISEÑO (pestaña "Diseño")
+----------------------------
+  - Plantillas: Panel de máquina, Termostato, Reloj y clima, Ajustes, Inicio de sesión.
+  - 27 widgets (nuevos: Medidor, Lista, Tabla, Código QR, Botonera, Calendario, Línea), Inspector (Propiedades, Estilo, Eventos), imágenes, fuentes, colores y temas,
+    animaciones, guías con imán, "LVGL real" (vista dibujada por LVGL 9.3) y Play (F5).
+  - Borrar: tecla Supr o el basurero del Inspector o de la Jerarquía.
+  - Tildes, ñ, ¿¡, « », —, … y € ya no salen como cuadrados: se agregan solos a Montserrat.
+  - Estilo: degradado, sombra, contorno, espaciados, subrayado; 12 estilos listos y copiar/pegar.
+  - Colores: 8 paletas listas con tema oscuro y claro.
+  - Íconos: botón junto a cada texto (íconos de LVGL) y "Íconos" en Imágenes (2.000 íconos gratis).
+
+
+4. PROGRAMA (pestaña "Programa") - el código de la placa en la misma app
+------------------------------------------------------------------------
+  1. Guarda el proyecto y pulsa "Crear el programa de la placa": se crea la carpeta
+     <nombre>_programa junto al .pantalla, listo para la placa elegida en el proyecto:
+       - Guition JC-ESP32P4: pantalla, táctil y LVGL hechos por Lumina Studio (probada).
+       - Otras ESP32 del catálogo: usa el paquete oficial de la placa (BSP), que se baja solo.
+       - Raspberry Pi: botón "Exportar interfaz", luego en la Raspberry ./compilar.sh (ver LEEME.md).
+       - Arduino: se compila y graba desde la app, igual que las demás.
+  2. La primera vez: "Instalar ESP-IDF" (arriba a la derecha). Descarga unos 2-3 GB del sitio
+     oficial de Espressif y tarda 15-40 minutos. Se hace una sola vez.
+  3. Escribe tu código en main/app.c:
+       app_inicio()  -> una vez al arrancar
+       app_bucle()   -> cada 100 ms
+     Para cambiar la pantalla desde tu código: lumina_bloquear(); ... lumina_soltar();
+     Las funciones de los eventos del diseño van en components/ui/ui_events.c.
+  4. "Compilar y grabar": exporta la interfaz, compila y graba la placa por USB.
+     Si hay errores, haz clic en la línea roja de la Salida y te lleva al lugar exacto.
+  5. "Monitor": muestra lo que imprime la placa (ESP_LOGI, printf).
+  - Bibliotecas: busca y agrega bibliotecas gratuitas del registro de Espressif (sensores, LED,
+    MQTT, Wi-Fi...). Se descargan solas al compilar.
+  - Fragmentos: inserta código listo (botón, LED, guardar datos, cambiar pantalla...).
+
+  - Lenguaje: el primer botón cambia entre C, C++, Arduino, Python, Rust, Go, PlatformIO u otro.
+    Cada uno tiene su carpeta. "Usa tu diseño" indica cuáles muestran la pantalla que dibujaste.
+  - Python: "Instalar MicroPython" (una vez), "Ejecutar" para probar y "Guardar en la placa".
+  - Rust, Go y PlatformIO se instalan aparte: el botón "Comandos" dice de dónde.
+  - Atajos: Ctrl+R compila (o ejecuta), Ctrl+U graba, Ctrl+Shift+F busca en todos los archivos.
+  - Gráfico: dibuja los números que imprime la placa, por ejemplo temperatura:21.5,humedad:40
+  - Placa: identificar, RESPALDAR toda la memoria, restaurar un .bin y borrar (ESP32 y ESP8266).
+    Consejo: respalda la placa antes de grabar otra cosa.
+
+
+5. EN VIVO (ver el diseño en la placa sin compilar)
+---------------------------------------------------
+  1. Conecta la placa por USB. 2. "En vivo" > la primera vez "Cargar visor en la placa".
+  3. "Conectar la placa". El registro muestra cada paso; "Cancelar" si tarda.
+  4. Cada cambio se ve en la placa en menos de un segundo. "Guardar en la placa" lo deja fijo.
+  Para usar Monitor o Grabar, En vivo se desconecta solo.
+
+  OJO: cargar el visor o grabar un programa REEMPLAZA lo que tenga la placa y borra el Wi-Fi guardado.
+  Si te importa lo que tiene, respáldalo antes (Programa > Placa).
+
+
+6. CÁMARA ESP32-CAM (pestaña "Cámara")
+---------------------------------------
+  1. Encaja la ESP32-CAM en su base USB (ESP32-CAM-MB) y conéctala al computador.
+  2. La primera vez: "Cargar firmware de cámara". Reemplaza el programa que tenga la ESP32-CAM.
+     Si no entra en modo de carga: mantén presionado IO0, presiona RST y suelta IO0.
+  3. "Conectar la cámara": la imagen se ve en directo por el cable USB, sin Wi-Fi.
+  - Foto: guarda lo que se ve. "Foto en alta": 1600 x 1200. "Grabar video": archivo .webm.
+  - Más fluido: tamaño 320 x 240 o más compresión. Más detalle: tamaño mayor o menos compresión.
+  - Programarla: pestaña "Programa" > "Crear el programa de la placa". Tu código va en main/app.c;
+    lo que puedes usar está explicado en main/lumina_cam.h. El video sigue funcionando.
+  - El flash se calienta: no lo dejes al máximo mucho rato.
+
+
+7. PLUGINS (Herramientas > Plugins)
+-----------------------------------
+  Archivos .lumina-plugin gratuitos con plantillas de proyecto, fragmentos de código,
+  bibliotecas recomendadas y paletas de colores. Solo traen datos: no ejecutan programas.
+  Se instalan desde un archivo, un enlace https:// o un catálogo de la comunidad.
+  Viene incluido "Ejemplos de Lumina".
+
+
+8. CONEXIÓN CON CLAUDE (Herramientas > Activar conexión con Claude)
+-------------------------------------------------------------------
+  Claude puede revisar y manejar Lumina Studio sin tomar el control de la pantalla: lee el
+  estado, los errores y capturas de la ventana, y pide acciones (botones, compilar, En vivo...)
+  con archivos en la carpeta Lumina_Studio\Puente. No usa internet ni abre puertos.
+  Abajo en la barra de estado aparece "Claude conectado" mientras está activa.
+
+
+9. VERSIONES
+------------
+  0.1.0  Primera versión probada en la placa.   0.2.0  Editor completo.
+  0.3.0  LVGL real, En vivo por USB y actualizaciones.   0.3.1  Todo en una carpeta.
+  0.4.0  Lumina Studio: programar, compilar y grabar en la misma app, bibliotecas, plugins,
+         tildes sin cuadrados, En vivo sin trabarse y borrar objetos.
+  0.5.0  Elegir Diseñar/Programar al abrir, 33 placas, Raspberry Pi y Arduino, plantillas,
+         paletas, íconos, 7 widgets y estilos nuevos, aviso de actualizaciones, instalador completo.
+  0.6.0  ESP32-CAM: cámara en directo por USB, fotos, video y programación.
+  0.7.0  Varios lenguajes, 28 placas sin pantalla, gráfico serie y respaldo de la placa.
+  Detalle: "Historial de versiones.md".

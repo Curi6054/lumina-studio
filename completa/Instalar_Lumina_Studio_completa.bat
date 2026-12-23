@@ -1,0 +1,89 @@
+@echo off
+chcp 65001 >nul
+title Instalar Lumina Studio (completa)
+set "LUMINA_BAT=%~f0"
+powershell -NoProfile -ExecutionPolicy Bypass -Command "$t=[IO.File]::ReadAllText($env:LUMINA_BAT,[Text.Encoding]::UTF8); & ([ScriptBlock]::Create($t.Substring($t.LastIndexOf('#INICIO#'))))"
+echo.
+pause
+exit /b
+#INICIO#
+# Instalador de Lumina Studio, por Curi (licencia MIT). Descarga todo de github.com/Curi6054/lumina-studio,
+# revisa que cada archivo llegue bien (sha256) e instala en Descargas\Lumina_Studio. No pide permisos de administrador.
+$ErrorActionPreference = 'Stop'; $ProgressPreference = 'SilentlyContinue'
+$completa = $true
+$sitio = if ($env:LUMINA_SITIO) { $env:LUMINA_SITIO } else { 'https://raw.githubusercontent.com/Curi6054/lumina-studio/main/' }
+$aqui = Split-Path -Parent (Split-Path -Parent $env:LUMINA_BAT)
+$casa = if ($env:LUMINA_DESTINO) { $env:LUMINA_DESTINO } else { Join-Path (Join-Path $env:USERPROFILE 'Downloads') 'Lumina_Studio' }
+$tmp = Join-Path $casa '_descarga'
+
+function Huella($f) { (Get-FileHash -LiteralPath $f -Algorithm SHA256).Hash.ToLower() }
+function Bajar($url, $f, $sha) {
+  if ((Test-Path -LiteralPath $f) -and (Huella $f) -eq $sha) { return }
+  for ($i = 1; $i -le 3; $i++) {
+    & curl.exe -fL --retry 3 -C - -# -o $f $url
+    if ((Test-Path -LiteralPath $f) -and (Huella $f) -eq $sha) { return }
+    Remove-Item -LiteralPath $f -Force -ErrorAction SilentlyContinue
+  }
+  throw "No se pudo descargar bien $(Split-Path -Leaf $f). Revisa tu internet y vuelve a abrir este instalador."
+}
+# Si bajaste la carpeta completa de GitHub, usa los archivos que ya están; si no, los descarga
+function Traer($ruta, $sha) {
+  $local = Join-Path $aqui $ruta
+  if ((Test-Path -LiteralPath $local) -and (Huella $local) -eq $sha) { return $local }
+  $f = Join-Path $tmp (Split-Path -Leaf $ruta); Write-Host "  $(Split-Path -Leaf $ruta)"
+  Bajar ($sitio + $ruta) $f $sha | Out-Null; return $f
+}
+function Unir($partes, $destino, $sha) {
+  $s = [IO.File]::Create($destino)
+  try { foreach ($p in $partes) { $e = [IO.File]::OpenRead($p); try { $e.CopyTo($s, 4194304) } finally { $e.Dispose() } } } finally { $s.Dispose() }
+  if ((Huella $destino) -ne $sha) { throw "El archivo $(Split-Path -Leaf $destino) quedó dañado al unirlo. Vuelve a abrir este instalador." }
+}
+
+try {
+  Write-Host ''; Write-Host "  LUMINA STUDIO - instalación completa"; Write-Host "  Carpeta: $casa"; Write-Host ''
+  $prog = Join-Path $casa 'Programa'; $inst = Join-Path $casa 'Instalador'; $exe = Join-Path $prog 'Lumina Studio.exe'
+  if (Get-Process -Name 'Lumina Studio' -ErrorAction SilentlyContinue) { throw 'Lumina Studio está abierto. Ciérralo y vuelve a abrir este instalador.' }
+  foreach ($d in $casa, $tmp, $prog, $inst, (Join-Path $inst 'actualizaciones'), (Join-Path $casa 'Proyectos'), (Join-Path $casa 'Documentacion')) { New-Item -ItemType Directory -Force -Path $d | Out-Null }
+  $lista = Join-Path $tmp 'ultima.json'; & curl.exe -fsSL --retry 3 -o $lista ($sitio + 'ultima.json')
+  if ($LASTEXITCODE -ne 0) { throw 'No se pudo conectar con GitHub. Revisa tu internet.' }
+  $u = [IO.File]::ReadAllText($lista) | ConvertFrom-Json
+  if ($completa -and -not $u.completa) { throw 'La versión completa todavía no está publicada. Usa la liviana: instala lo mismo y descarga ESP-IDF cuando lo necesites.' }
+  if ($completa -and (New-Object IO.DriveInfo ([IO.Path]::GetPathRoot($casa))).AvailableFreeSpace -lt 9GB) { throw 'La versión completa necesita al menos 9 GB libres en el disco.' }
+
+  if (-not ((Test-Path -LiteralPath $exe) -and (Test-Path -LiteralPath (Join-Path (Join-Path $prog 'resources') 'app.asar')))) {
+    Write-Host '1. Descargando el programa (unos 150 MB)...'
+    $partes = @($u.base.partes | ForEach-Object { Traer $_.archivo $_.sha256 })
+    $zip = Join-Path $tmp 'programa.zip'; Unir $partes $zip $u.base.sha256
+    Write-Host '   Instalando...'; Expand-Archive -Force -LiteralPath $zip -DestinationPath $prog
+  } else { Write-Host '1. El programa ya estaba instalado: solo se actualiza.' }
+
+  Write-Host "2. Poniendo la versión $($u.version)..."
+  $gz = Traer $u.app.archivo $u.app.sha256_gz
+  $asar = Join-Path $tmp 'app.asar'
+  $e = [IO.File]::OpenRead($gz); $s = [IO.File]::Create($asar); $g = New-Object IO.Compression.GZipStream($e, [IO.Compression.CompressionMode]::Decompress)
+  try { $g.CopyTo($s) } finally { $g.Dispose(); $s.Dispose(); $e.Dispose() }
+  if ((Huella $asar) -ne $u.app.sha256) { throw 'La actualización quedó dañada. Vuelve a abrir este instalador.' }
+  Move-Item -Force -LiteralPath $asar -Destination (Join-Path (Join-Path $prog 'resources') 'app.asar')
+  foreach ($d in $u.documentos) { Copy-Item -Force -LiteralPath (Traer $d.archivo $d.sha256) -Destination (Join-Path (Join-Path $casa 'Documentacion') $d.nombre) }
+
+  if ($completa) {
+    Write-Host '3. Descargando ESP-IDF para usarlo sin internet (unos 3,6 GB; puede tardar). Si se corta, vuelve a abrir este instalador y sigue donde quedó.'
+    $idf = Join-Path $inst 'esp-idf'; New-Item -ItemType Directory -Force -Path $idf | Out-Null
+    Copy-Item -Force -LiteralPath (Traer $u.completa.eim.archivo $u.completa.eim.sha256) -Destination (Join-Path $idf 'eim.exe')
+    $zst = Join-Path $idf $u.completa.archivo
+    if (-not ((Test-Path -LiteralPath $zst) -and (Huella $zst) -eq $u.completa.sha256)) {
+      $ps = @(); foreach ($p in $u.completa.partes) { $f = Join-Path $tmp $p.archivo; Write-Host "  $($p.archivo)"; Bajar $p.url $f $p.sha256 | Out-Null; $ps += $f }
+      Unir $ps "$zst.parte" $u.completa.sha256; Move-Item -Force -LiteralPath "$zst.parte" -Destination $zst
+    }
+  }
+  if ($env:OS -eq 'Windows_NT' -and -not $env:LUMINA_DESTINO) {
+    $w = New-Object -ComObject WScript.Shell
+    foreach ($l in (Join-Path ([Environment]::GetFolderPath('Desktop')) 'Lumina Studio.lnk'), (Join-Path $casa 'Lumina Studio.lnk')) {
+      $a = $w.CreateShortcut($l); $a.TargetPath = $exe; $a.WorkingDirectory = $prog; $a.IconLocation = "$exe,0"; $a.Save()
+    }
+    Start-Process -FilePath $exe
+  }
+  Remove-Item -LiteralPath $tmp -Recurse -Force -ErrorAction SilentlyContinue
+  Write-Host ''; Write-Host "  Listo: Lumina Studio $($u.version) quedó instalado." -ForegroundColor Green
+  if ($completa) { Write-Host '  Para programar placas ESP32: pestaña Programa, botón «Instalar ESP-IDF». No necesita internet.' }
+} catch { Write-Host ''; Write-Host "  No se pudo instalar: $($_.Exception.Message)" -ForegroundColor Red }

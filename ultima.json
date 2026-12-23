@@ -1,0 +1,46 @@
+{
+  "version": "0.7.2",
+  "fecha": "2026-12-23",
+  "notas": "- Actualizaciones por internet: «Buscar actualizaciones» revisa github.com/Curi6054/lumina-studio, descarga la versión nueva (unos 13 MB), comprueba que llegó completa y la instala. Sin internet sigue sirviendo la carpeta «actualizaciones».\n- Descargas públicas: versión liviana y versión completa, cada una con su instalador.\n- En Programa → Herramientas, «Partes para GitHub» divide ESP-IDF en archivos de menos de 2 GB para publicar la versión completa.\n- Los paquetes para compartir llevan solo la guía y el historial, sin las notas de trabajo.\n- El autor ahora aparece como Curi.",
+  "app": {
+    "archivo": "actualizaciones/Lumina_Studio_0.7.2.actualizacion.gz",
+    "bytes": 12755556,
+    "sha256": "053066be78f0ee23cb0b7c057d65e57be33614b873538ddcb498d389e9addc32",
+    "sha256_gz": "cad3147c17729c158445d1362bb1570d45ed0d2d721717bc36e760ddca38b48b"
+  },
+  "base": {
+    "sha256": "54f795e5090da66bca087f5aa3cd8ba1ed6f122d5ef5ef35d3282c6054e9ec22",
+    "partes": [
+      {
+        "archivo": "liviana/archivos/programa.zip.001",
+        "bytes": 83886080,
+        "sha256": "e10bac6d52b266d0f94e4c98e389797e1e8b68b81304fa6418d4a30a92d5c98d"
+      },
+      {
+        "archivo": "liviana/archivos/programa.zip.002",
+        "bytes": 74034287,
+        "sha256": "b10333036401e9e06b60c66501184d4cbfe11e8803819f54c178088ba0d219d0"
+      }
+    ]
+  },
+  "documentos": [
+    {
+      "archivo": "Guia.txt",
+      "bytes": 8828,
+      "sha256": "16360ee1abf4f3a8bdab72d1804e08f1c43104d94b8f364b4c298c07cd6a4b3b",
+      "nombre": "LEEME - Lumina Studio.txt"
+    },
+    {
+      "archivo": "CHANGELOG.md",
+      "bytes": 15113,
+      "sha256": "daa4177496bbf147aabf11486026c166fef7c45412ff01f578fdcbac48fe4380",
+      "nombre": "Historial de versiones.md"
+    }
+  ],
+  "completa": null,
+  "eim": {
+    "archivo": "completa/archivos/eim.exe",
+    "bytes": 23386936,
+    "sha256": "9e64ca9903ff0480cc3a6a121e001012f063e42025c9d02de489a5f6b0a7f65c"
+  }
+}

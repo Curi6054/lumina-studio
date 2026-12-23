@@ -1,2 +1,48 @@
-# lumina-studio
-Programa gratis para Windows: diseña pantallas LVGL y programa placas ESP32, Arduino y más. Descargas y actualizaciones.
+# Lumina Studio
+
+Programa gratis para Windows que sirve para **diseñar** pantallas táctiles con LVGL, **programar** la placa y **grabarla**, todo en el mismo lugar. Hecho por Curi.
+
+![Editor de Lumina Studio con un panel de máquina](imagenes/editor.png)
+
+## Descargar
+
+| | Liviana | Completa |
+|---|---|---|
+| Descarga | unos 160 MB | unos 3,8 GB |
+| ESP-IDF (para programar placas ESP32) | se descarga cuando lo necesitas | incluido, se instala sin internet |
+| Para quién | casi todos | laboratorios o PC sin internet después de instalar |
+| Estado | **disponible** | en preparación |
+| Instalador | [Instalar_Lumina_Studio_liviana.bat](https://github.com/Curi6054/lumina-studio/raw/main/liviana/Instalar_Lumina_Studio_liviana.bat) | [Instalar_Lumina_Studio_completa.bat](https://github.com/Curi6054/lumina-studio/raw/main/completa/Instalar_Lumina_Studio_completa.bat) |
+
+1. Abre el enlace del instalador. Si se ve como texto, presiona Ctrl+S y guárdalo con el mismo nombre, terminado en `.bat`.
+2. Haz doble clic en el archivo. Windows puede avisar que no conoce al autor, porque el programa no tiene firma digital: «Más información» → «Ejecutar de todas formas».
+3. Se instala en `Descargas\Lumina_Studio` y se abre solo. No pide permisos de administrador.
+
+El instalador revisa que cada archivo llegue completo. Funciona en Windows 10 (1803 o más nuevo) y Windows 11 de 64 bits.
+
+## Actualizar
+
+En **Ayuda → Buscar actualizaciones**. Desde la 0.7.2 la app descarga la versión nueva de aquí (unos 13 MB) y se reinicia sola; tus proyectos no se tocan. Si tienes una versión anterior, cierra Lumina Studio y abre el instalador liviano: actualiza el programa sin borrar nada.
+
+## Qué hace
+
+- **Diseño:** botones, gráficos, medidores, animaciones, temas, íconos y fuentes con tildes, con vista previa dibujada por LVGL 9.3.
+- **Programa:** C, C++, Arduino, Python (MicroPython), Rust, Go (TinyGo) y PlatformIO; compilar, grabar y monitor serie con gráfico.
+- **62 placas y pantallas:** ESP32, ESP8266, Arduino, Raspberry Pi, Pico, STM32, Teensy y micro:bit.
+- **ESP32-CAM:** video en vivo por USB, fotos y grabación.
+
+La placa probada a fondo es la Guition JC-ESP32P4-M3-DEV. Otras placas y lenguajes todavía se están probando: si algo falla, cuéntalo en [Issues](https://github.com/Curi6054/lumina-studio/issues).
+
+Más ayuda en la [guía](Guia.txt) y en el [historial de versiones](CHANGELOG.md).
+
+## Carpetas
+
+| Carpeta | Contenido |
+|---|---|
+| `liviana` | Instalador y archivos de la versión liviana |
+| `completa` | Instalador de la versión completa |
+| `actualizaciones` | La última versión, que descarga la app |
+
+## Licencia
+
+MIT. LVGL, ESP-IDF, Electron, Arduino CLI, MicroPython y los demás proyectos que usa son independientes y tienen su propia licencia.

@@ -1,0 +1,5 @@
+- Actualizaciones por internet: «Buscar actualizaciones» revisa github.com/Curi6054/lumina-studio, descarga la versión nueva (unos 13 MB), comprueba que llegó completa y la instala. Sin internet sigue sirviendo la carpeta «actualizaciones».
+- Descargas públicas: versión liviana y versión completa, cada una con su instalador.
+- En Programa → Herramientas, «Partes para GitHub» divide ESP-IDF en archivos de menos de 2 GB para publicar la versión completa.
+- Los paquetes para compartir llevan solo la guía y el historial, sin las notas de trabajo.
+- El autor ahora aparece como Curi.
