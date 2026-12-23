@@ -10,10 +10,9 @@ Programa gratis para Windows que sirve para **diseñar** pantallas táctiles con
 
 ## Video
 
-[![Ver el video de PanelGlint en YouTube](imagenes/video-panelglint.jpg)](https://youtu.be/LXooNRnbaD0)
+[![Ver el video de PanelGlint en YouTube](imagenes/video-panelglint.jpg)](https://youtu.be/xMyPIOxsbZk)
 
-- [Presentación de PanelGlint](https://youtu.be/LXooNRnbaD0): 1 minuto, sin sonido.
-- [Todo el programa explicado](https://youtu.be/6e7w3Sx9y-g): menos de 4 minutos. Todavía aparece con su nombre anterior, Lumina Studio.
+**[Todas las funciones, explicadas](https://youtu.be/xMyPIOxsbZk):** 5 minutos, con capítulos y subtítulos en pantalla. También hay una [presentación de 1 minuto](https://youtu.be/LXooNRnbaD0), sin sonido.
 
 **[Guía paso a paso](GUIA.md):** cómo instalarlo, para qué sirve cada herramienta y cómo usarla.
 
