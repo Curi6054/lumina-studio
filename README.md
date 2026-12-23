@@ -4,6 +4,12 @@ Programa gratis para Windows que sirve para **diseñar** pantallas táctiles con
 
 ![Editor de Lumina Studio con un panel de máquina](imagenes/editor.png)
 
+## Video
+
+[![Ver el video de Lumina Studio en YouTube](imagenes/video.jpg)](https://youtu.be/6e7w3Sx9y-g)
+
+Todo el programa explicado en menos de 4 minutos: [verlo en YouTube](https://youtu.be/6e7w3Sx9y-g).
+
 **[Guía paso a paso](GUIA.md):** cómo instalarlo, para qué sirve cada herramienta y cómo usarla.
 
 ## Descargar
