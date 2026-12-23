@@ -65,7 +65,11 @@ Más ayuda en la [guía paso a paso](GUIA.md) y en el [historial de versiones](C
 
 ## Apoyar
 
-Lumina Studio es gratis. Si te sirve, puedes ayudar compartiendo este enlace, dejando una estrella ⭐ arriba a la derecha o contando en [Issues](https://github.com/Curi6054/lumina-studio/issues) qué placa probaste y cómo te fue.
+Lumina Studio es gratis. Si te sirve, puedes dejarle una propina a Curi:
+
+**[☕ Apoyar en Ko-fi](https://ko-fi.com/curi6054)**
+
+La propina es voluntaria: el programa funciona igual para todos. También ayudas compartiendo esta página, dejando una estrella ⭐ arriba a la derecha o contando en [Issues](https://github.com/Curi6054/lumina-studio/issues) qué placa probaste y cómo te fue.
 
 ## Licencia
 

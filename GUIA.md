@@ -460,3 +460,7 @@ No dejes el flash al máximo mucho rato, porque se calienta.
 | Una ventana falla | Presiona **Volver al programa** y guarda con Ctrl+S |
 
 ¿Tu problema no está aquí? Cuéntalo en [Issues](https://github.com/Curi6054/lumina-studio/issues): di qué placa tienes, qué hiciste y qué mensaje apareció. No subas respaldos `.bin` ni claves de Wi-Fi.
+
+---
+
+¿Te sirvió Lumina Studio? Puedes [apoyar a Curi en Ko-fi](https://ko-fi.com/curi6054). Es voluntario: el programa es gratis.
