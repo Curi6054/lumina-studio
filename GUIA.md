@@ -421,7 +421,7 @@ No dejes el flash al máximo mucho rato, porque se calienta.
 
 ![Código exportado](imagenes/guia/exportar.png)
 
-**Actualizar.** Ve a **Ayuda → Buscar actualizaciones**. La app descarga la versión nueva y se reinicia sola. Tus proyectos no se tocan.
+**Actualizar.** Ve a **Ayuda → Buscar actualizaciones**. La app descarga la versión nueva y se reinicia sola. Tus proyectos no se tocan. Si tu versión es anterior a la 0.7.2, sigue [esta guía](ACTUALIZAR.md).
 
 **Desinstalar.** Copia antes tu carpeta `Proyectos` a otro lugar. Después cierra el programa y borra `Descargas\Lumina_Studio` y el ícono del escritorio. ESP-IDF queda aparte, en `C:\Espressif`.
 

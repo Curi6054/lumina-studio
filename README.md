@@ -33,7 +33,9 @@ El instalador revisa que cada archivo llegue completo. Funciona en Windows 10 (1
 
 ## Actualizar
 
-En **Ayuda → Buscar actualizaciones**. Desde la 0.7.2 la app descarga la versión nueva de aquí (unos 13 MB) y se reinicia sola; tus proyectos no se tocan. Si tienes una versión anterior, cierra Lumina Studio y abre el instalador liviano: actualiza el programa sin borrar nada.
+En **Ayuda → Buscar actualizaciones**. Desde la 0.7.2 la app descarga la versión nueva de aquí (unos 13 MB) y se reinicia sola; tus proyectos no se tocan.
+
+**¿Tienes una versión anterior a la 0.7.2?** Sigue la guía para [actualizar una versión antigua](ACTUALIZAR.md): es un solo archivo y no hace falta el instalador.
 
 ## Qué hace
 
