@@ -14,6 +14,12 @@ Programa gratis para Windows que sirve para **diseñar** pantallas táctiles con
 
 **[Todas las funciones, explicadas](https://youtu.be/xMyPIOxsbZk):** 5 minutos, con capítulos y subtítulos en pantalla. También hay una [presentación de 1 minuto](https://youtu.be/LXooNRnbaD0), sin sonido.
 
+### En una placa real
+
+[![PanelGlint en vivo en una placa ESP32-P4](imagenes/placa-real.jpg)](https://youtu.be/CP1JpSF5cAY)
+
+Cada cambio que haces en el PC aparece en la placa por el cable USB, sin compilar: [verlo funcionando](https://youtu.be/CP1JpSF5cAY) (36 segundos). La placa del video es la Guition JC-ESP32P4-M3-DEV, la única con «En vivo» por ahora.
+
 **[Guía paso a paso](GUIA.md):** cómo instalarlo, para qué sirve cada herramienta y cómo usarla.
 
 **[Comunidad](#comunidad):** informa un problema, propón una idea o da tu opinión.
