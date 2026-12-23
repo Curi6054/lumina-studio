@@ -30,6 +30,7 @@ En **Ayuda → Buscar actualizaciones**. Desde la 0.7.2 la app descarga la versi
 - **Programa:** C, C++, Arduino, Python (MicroPython), Rust, Go (TinyGo) y PlatformIO; compilar, grabar y monitor serie con gráfico.
 - **62 placas y pantallas:** ESP32, ESP8266, Arduino, Raspberry Pi, Pico, STM32, Teensy y micro:bit.
 - **ESP32-CAM:** video en vivo por USB, fotos y grabación.
+- **Idiomas:** español, inglés, portugués y francés.
 
 La placa probada a fondo es la Guition JC-ESP32P4-M3-DEV. Otras placas y lenguajes todavía se están probando: si algo falla, cuéntalo en [Issues](https://github.com/Curi6054/lumina-studio/issues).
 
@@ -43,6 +44,12 @@ Más ayuda en la [guía](Guia.txt) y en el [historial de versiones](CHANGELOG.md
 | `completa` | Instalador de la versión completa |
 | `actualizaciones` | La última versión, que descarga la app |
 
+## Apoyar
+
+Lumina Studio es gratis. Si te sirve, puedes ayudar compartiendo este enlace, dejando una estrella ⭐ arriba a la derecha o contando en [Issues](https://github.com/Curi6054/lumina-studio/issues) qué placa probaste y cómo te fue.
+
 ## Licencia
 
-MIT. LVGL, ESP-IDF, Electron, Arduino CLI, MicroPython y los demás proyectos que usa son independientes y tienen su propia licencia.
+**Gratis para usar, todos los derechos reservados.** Copyright © 2026 Curi. Tus diseños y el código que genera el programa son tuyos, incluso para vender. No se puede vender Lumina Studio, publicar versiones modificadas ni usar su código o su nombre en otro programa sin permiso. El texto completo está en [LICENSE](LICENSE); las versiones anteriores a la 0.8.0 conservan la licencia MIT.
+
+LVGL, ESP-IDF, Electron, Arduino CLI, MicroPython y los demás proyectos que usa son independientes y tienen su propia licencia.

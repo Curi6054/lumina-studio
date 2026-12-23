@@ -1,21 +1,23 @@
-MIT License
+LUMINA STUDIO: LICENCIA DE USO GRATUITO
+Copyright (c) 2026 Curi (github.com/Curi6054). Todos los derechos reservados.
 
-Copyright (c) 2026 Curi
+1. Puedes descargar, instalar y usar Lumina Studio gratis, en los computadores que quieras,
+   para uso personal, de estudio o de trabajo.
+2. Lo que haces con el programa es tuyo: tus diseños, tus proyectos y el código que Lumina
+   Studio genera o crea para tus placas (incluidas las plantillas que copia en tus proyectos).
+   Puedes usarlo, publicarlo y venderlo sin pagar ni pedir permiso.
+3. Puedes compartir el enlace oficial (https://github.com/Curi6054/lumina-studio) o copias
+   completas y sin cambios, siempre gratis y con esta licencia.
+4. Sin permiso escrito del autor no puedes vender Lumina Studio, cobrar por entregarlo,
+   publicar versiones modificadas, usar su código en otro programa, ni usar su nombre o su
+   logo como si fueran tuyos.
+5. Los componentes de otros autores que incluye o descarga (Electron, React, LVGL, ESP-IDF,
+   esptool-js, Lucide, Montserrat y otros) conservan sus propias licencias, y esta licencia
+   no limita los derechos que esas licencias te dan.
+6. Las propinas son voluntarias: no compran el programa, soporte ni funciones.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+EL PROGRAMA SE ENTREGA «TAL CUAL», SIN GARANTÍAS DE NINGÚN TIPO, EXPRESAS O IMPLÍCITAS. EN LA
+MEDIDA EN QUE LA LEY LO PERMITA, EL AUTOR NO RESPONDE POR DAÑOS, PÉRDIDA DE DATOS O FALLAS DE
+EQUIPOS DERIVADOS DE SU USO.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Las versiones publicadas antes de la 0.8.0 se entregaron con licencia MIT y la conservan.

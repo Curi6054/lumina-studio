@@ -1,12 +1,12 @@
 {
-  "version": "0.7.2",
+  "version": "0.8.0",
   "fecha": "2026-12-23",
-  "notas": "- Actualizaciones por internet: «Buscar actualizaciones» revisa github.com/Curi6054/lumina-studio, descarga la versión nueva (unos 13 MB), comprueba que llegó completa y la instala. Sin internet sigue sirviendo la carpeta «actualizaciones».\n- Descargas públicas: versión liviana y versión completa, cada una con su instalador.\n- En Programa → Herramientas, «Partes para GitHub» divide ESP-IDF en archivos de menos de 2 GB para publicar la versión completa.\n- Los paquetes para compartir llevan solo la guía y el historial, sin las notas de trabajo.\n- El autor ahora aparece como Curi.",
+  "notas": "- Idiomas: español, inglés, portugués y francés, en el menú «Idioma» y en la pantalla de inicio. Los comentarios del código generado siguen en español.\n- Paneles ajustables: arrastra el borde de los paneles de Diseño, Programa y Cámara para cambiar su tamaño; queda guardado. Doble clic en el borde: tamaño original.\n- Guardado automático de proyectos nuevos: cada proyecto se crea en su propia carpeta dentro de «Proyectos», sin preguntar. «Guardar como» sigue dejando elegir otra carpeta, y ya no pierde el programa de la placa al cambiar de lugar.\n- Corregido: el panel izquierdo cortaba los botones y los campos cuando el contenido era más ancho.\n- Corregido: los textos largos de los menús se montaban unos sobre otros.\n- Corregido: «Archivo nuevo» en Programa no hacía nada.\n- Licencia nueva: Lumina Studio sigue siendo gratis, con todos los derechos reservados para su autor. Tus diseños y el código que genera son tuyos.\n- «Apoyar el proyecto» en el menú Ayuda.",
   "app": {
-    "archivo": "actualizaciones/Lumina_Studio_0.7.2.actualizacion.gz",
-    "bytes": 12755556,
-    "sha256": "053066be78f0ee23cb0b7c057d65e57be33614b873538ddcb498d389e9addc32",
-    "sha256_gz": "cad3147c17729c158445d1362bb1570d45ed0d2d721717bc36e760ddca38b48b"
+    "archivo": "actualizaciones/Lumina_Studio_0.8.0.actualizacion.gz",
+    "bytes": 12811603,
+    "sha256": "9e75adcae5a102eea63cd175df8555523190f0a9f56923adf1df17f983726f70",
+    "sha256_gz": "adfca9a3213e58a0d62fbb716e30c159f881e7ab67d430f2320885894f6b0a1d"
   },
   "base": {
     "sha256": "54f795e5090da66bca087f5aa3cd8ba1ed6f122d5ef5ef35d3282c6054e9ec22",
@@ -26,14 +26,14 @@
   "documentos": [
     {
       "archivo": "Guia.txt",
-      "bytes": 8828,
-      "sha256": "16360ee1abf4f3a8bdab72d1804e08f1c43104d94b8f364b4c298c07cd6a4b3b",
+      "bytes": 9217,
+      "sha256": "92c39770c1040065a959e4da927a2092a294bf2c187bf41b7ad304cf58a8381a",
       "nombre": "LEEME - Lumina Studio.txt"
     },
     {
       "archivo": "CHANGELOG.md",
-      "bytes": 15113,
-      "sha256": "daa4177496bbf147aabf11486026c166fef7c45412ff01f578fdcbac48fe4380",
+      "bytes": 16150,
+      "sha256": "5c221f6be9a2cf0f2b1f86917b7ba1e7b429155ae00ce266aa65b00878d5e548",
       "nombre": "Historial de versiones.md"
     }
   ],

@@ -7,7 +7,7 @@ echo.
 pause
 exit /b
 #INICIO#
-# Instalador de Lumina Studio, por Curi (licencia MIT). Descarga todo de github.com/Curi6054/lumina-studio,
+# Instalador de Lumina Studio, por Curi. Descarga todo de github.com/Curi6054/lumina-studio,
 # revisa que cada archivo llegue bien (sha256) e instala en Descargas\Lumina_Studio. No pide permisos de administrador.
 $ErrorActionPreference = 'Stop'; $ProgressPreference = 'SilentlyContinue'
 $completa = $false

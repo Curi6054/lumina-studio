@@ -1,5 +1,15 @@
 # Historial de versiones
 
+## 0.8.0 (23-12-2026)
+- **Idiomas:** español, inglés, portugués y francés, en el menú «Idioma» y en la pantalla de inicio. Los comentarios del código generado siguen en español.
+- **Paneles ajustables:** arrastra el borde de los paneles de Diseño, Programa y Cámara para cambiar su tamaño; queda guardado. Doble clic en el borde: tamaño original.
+- **Guardado automático de proyectos nuevos:** cada proyecto se crea en su propia carpeta dentro de «Proyectos», sin preguntar. «Guardar como» sigue dejando elegir otra carpeta, y ya no pierde el programa de la placa al cambiar de lugar.
+- Corregido: el panel izquierdo cortaba los botones y los campos cuando el contenido era más ancho.
+- Corregido: los textos largos de los menús se montaban unos sobre otros.
+- Corregido: «Archivo nuevo» en Programa no hacía nada.
+- **Licencia nueva:** Lumina Studio sigue siendo gratis, con todos los derechos reservados para su autor. Tus diseños y el código que genera son tuyos.
+- «Apoyar el proyecto» en el menú Ayuda.
+
 ## 0.7.2 (23-12-2026)
 - **Actualizaciones por internet:** «Buscar actualizaciones» revisa github.com/Curi6054/lumina-studio, descarga la versión nueva (unos 13 MB), comprueba que llegó completa y la instala. Sin internet sigue sirviendo la carpeta «actualizaciones».
 - **Descargas públicas:** versión liviana y versión completa, cada una con su instalador.

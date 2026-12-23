@@ -1,10 +1,10 @@
-LUMINA STUDIO - GUÍA RÁPIDA (versión 0.7.2, 23-12-2026)
+LUMINA STUDIO - GUÍA RÁPIDA (versión 0.8.0, 23-12-2026)
 =========================================================
 
 Programa propio para DISEÑAR, PROGRAMAR y GRABAR pantallas táctiles LVGL 9.3. Placa principal:
 Guition JC-ESP32P4-M3-DEV (pantalla de 4,3", 800x480, chip ESP32-P4 v1.3).
 Desde la 0.5.0 también prepara proyectos para 62 placas (familia ESP32, ESP8266, Arduino, Raspberry Pi, Pico, STM32 y más).
-Antes se llamaba "Pantalla Editor". Uso personal y gratis, no es para vender. Licencia MIT.
+Antes se llamaba "Pantalla Editor". Gratis para usar. Todos los derechos reservados para Curi (no se puede vender).
 Hecho por Curi. Descargas y versiones nuevas: github.com/Curi6054/lumina-studio
 
 
@@ -27,6 +27,9 @@ Hecho por Curi. Descargas y versiones nuevas: github.com/Curi6054/lumina-studio
   - Abrir: ícono "Lumina Studio" del escritorio (o Programa\Lumina Studio.exe).
   - Al abrir, elige "Diseñar pantalla", "Programar código" o "Usar la ESP32-CAM", tu placa (botón "Cambiar") y una
     plantilla para empezar.
+  - Los proyectos nuevos se guardan solos en Proyectos\<nombre>. Para elegir otra carpeta: Archivo > Guardar como.
+  - Idioma: menú Idioma (español, inglés, portugués y francés).
+  - Paneles: arrastra su borde para agrandarlos; doble clic en el borde vuelve al tamaño original.
   - Actualizar: al abrir, Lumina Studio pregunta si quieres buscar actualizaciones (del programa y
     de ESP-IDF). Las del programa se descargan de GitHub (unos 13 MB) al pulsar Actualizar y se
     reinicia solo. También en Ayuda. Sin internet: deja el archivo
@@ -132,4 +135,5 @@ Hecho por Curi. Descargas y versiones nuevas: github.com/Curi6054/lumina-studio
          paletas, íconos, 7 widgets y estilos nuevos, aviso de actualizaciones, instalador completo.
   0.6.0  ESP32-CAM: cámara en directo por USB, fotos, video y programación.
   0.7.0  Varios lenguajes, 28 placas sin pantalla, gráfico serie y respaldo de la placa.
+  0.8.0  Cuatro idiomas, paneles ajustables y guardado automático en Proyectos.
   Detalle: "Historial de versiones.md".
