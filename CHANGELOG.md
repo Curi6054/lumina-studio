@@ -1,5 +1,9 @@
 # Historial de versiones
 
+## 0.9.1 (23-12-2026)
+- La pantalla de espera de «En vivo» en la placa ESP32-P4 ahora dice PanelGlint. Si ya cargaste el visor, sigue funcionando igual; para ver el nombre nuevo, usa En vivo → «Cargar visor en la placa».
+- **Video explicativo nuevo**, con todas las funciones: está en la guía de uso.
+
 ## 0.9.0 (23-12-2026)
 - **Nombre nuevo: Lumina Studio ahora se llama PanelGlint.** Es el mismo programa. Tus proyectos, plugins, preferencias y carpetas siguen donde estaban.
 - **Corregido: tildes y ñ en los textos que cambian las acciones.** Salían como cuadrados en la placa.

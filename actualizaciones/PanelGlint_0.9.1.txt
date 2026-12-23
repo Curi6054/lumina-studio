@@ -1,0 +1,2 @@
+- La pantalla de espera de «En vivo» en la placa ESP32-P4 ahora dice PanelGlint. Si ya cargaste el visor, sigue funcionando igual; para ver el nombre nuevo, usa En vivo → «Cargar visor en la placa».
+- Video explicativo nuevo, con todas las funciones: está en la guía de uso.

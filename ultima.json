@@ -1,25 +1,25 @@
 {
-  "version": "0.9.0",
+  "version": "0.9.1",
   "fecha": "2026-12-23",
-  "notas": "- Nombre nuevo: Lumina Studio ahora se llama PanelGlint. Es el mismo programa. Tus proyectos, plugins, preferencias y carpetas siguen donde estaban.\n- Corregido: tildes y ñ en los textos que cambian las acciones. Salían como cuadrados en la placa.\n- Corregido: una sola ventana del programa. Al abrir otro proyecto desde Windows se usa la ventana que ya está abierta. Antes, dos ventanas podían borrarse los cambios una a la otra.\n- Mucha menos memoria en los proyectos con imágenes, y los cambios se aplican al instante.\n- Versiones anteriores: el programa guarda copias del diseño mientras trabajas. Están en Archivo → «Versiones anteriores…».\n- La tecla Escape cierra las ventanas en Diseño, y Supr ya no borra objetos cuando hay una ventana abierta.\n- Si un proyecto está dañado, el programa explica qué pasa.\n- El código generado ya no falla con nombres especiales, y avisa cuando un nombre no sirve.\n- ESP-IDF ya no aparece como «no instalado» si lo revisas mientras compilas.\n- Nuevo aviso de licencias de terceros en Ayuda → «Acerca de PanelGlint».\n- Mejoras para lectores de pantalla y textos que faltaba traducir.",
+  "notas": "- La pantalla de espera de «En vivo» en la placa ESP32-P4 ahora dice PanelGlint. Si ya cargaste el visor, sigue funcionando igual; para ver el nombre nuevo, usa En vivo → «Cargar visor en la placa».\n- Video explicativo nuevo, con todas las funciones: está en la guía de uso.",
   "app": {
-    "archivo": "actualizaciones/PanelGlint_0.9.0.actualizacion.gz",
-    "bytes": 13864894,
-    "sha256": "e39b047c0814144b2b2617c4bc3db8d945858797e596e5e2c74e79a4081a8bdc",
-    "sha256_gz": "6aaa89fd057ba87ad19ef8ee50a473e9e9265e4777ae48649503d4ff6f56874f"
+    "archivo": "actualizaciones/PanelGlint_0.9.1.actualizacion.gz",
+    "bytes": 13864890,
+    "sha256": "f8468e10d22f1b9a07af50e6da63293c9e7904de7fffa287824a9875322830e2",
+    "sha256_gz": "48652987537c61d0f76a7655d170891da16e625490ef837103529001ef996e48"
   },
   "base": {
-    "sha256": "c84d0b9cada96335ff02d155d821df1acffc705b1387894e8ba5b6f40216e0d4",
+    "sha256": "632e5749a807481a6ab8c784701bae6d2d68e7c80d5c4da056cfff8d62eefb6e",
     "partes": [
       {
         "archivo": "liviana/archivos/programa.zip.001",
         "bytes": 83886080,
-        "sha256": "3e26701416ccf376a0f4bf664bc13be0d189170df308cd6d4abc65b713bf1fd4"
+        "sha256": "eafbdc803437dd6181ad550576ebb9bec56300a94c4fe35c6ae581096c658195"
       },
       {
         "archivo": "liviana/archivos/programa.zip.002",
-        "bytes": 69576706,
-        "sha256": "0135e56243457353a4ea93b211703086db436bdf0b842bb887260e8332328334"
+        "bytes": 69576707,
+        "sha256": "5c9a02c721f63db3d20a223ad1d84b35b00a7635e060f89378c3d89351bee3b3"
       }
     ]
   },
@@ -32,8 +32,8 @@
     },
     {
       "archivo": "CHANGELOG.md",
-      "bytes": 19309,
-      "sha256": "c42d3ed73cadb140da72077ed45106934f0619692fd544014c3b203f161d3183",
+      "bytes": 19619,
+      "sha256": "1900b933801a351cfaad6c57fb8c99807c355795979d4b64d5595c80963de9ff",
       "nombre": "Historial de versiones.md"
     }
   ],
