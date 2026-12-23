@@ -1,5 +1,12 @@
 # Historial de versiones
 
+## 0.9.2 (23-12-2026)
+- **Cargar en la placa es más seguro:** si la placa no entra en modo de carga, el programa la reinicia y lo intenta de nuevo, hasta tres veces. Sirve para el visor, para «Grabar» y para identificar, respaldar o borrar la placa.
+- **Placas Waveshare ESP32-P4 de 4,3", 5" y 7" (7B) y ESP32-S3 4.3C:** ahora se usa la versión de LVGL que pide cada una.
+- **Corregido: en algunas placas Waveshare tu código podía dibujar sin esperar su turno.** Los programas que ya creaste se corrigen solos al compilar.
+- Los paquetes de placa quedan en la serie revisada, para que un cambio del fabricante no rompa tu programa.
+- Corregido el nombre del instalador en un mensaje.
+
 ## 0.9.1 (23-12-2026)
 - La pantalla de espera de «En vivo» en la placa ESP32-P4 ahora dice PanelGlint. Si ya cargaste el visor, sigue funcionando igual; para ver el nombre nuevo, usa En vivo → «Cargar visor en la placa».
 - **Video explicativo nuevo**, con todas las funciones: está en la guía de uso.

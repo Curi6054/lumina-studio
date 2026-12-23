@@ -1,12 +1,12 @@
 {
-  "version": "0.9.1",
+  "version": "0.9.2",
   "fecha": "2026-12-23",
-  "notas": "- La pantalla de espera de «En vivo» en la placa ESP32-P4 ahora dice PanelGlint. Si ya cargaste el visor, sigue funcionando igual; para ver el nombre nuevo, usa En vivo → «Cargar visor en la placa».\n- Video explicativo nuevo, con todas las funciones: está en la guía de uso.",
+  "notas": "- Cargar en la placa es más seguro: si la placa no entra en modo de carga, el programa la reinicia y lo intenta de nuevo, hasta tres veces. Sirve para el visor, para «Grabar» y para identificar, respaldar o borrar la placa.\n- Placas Waveshare ESP32-P4 de 4,3\", 5\" y 7\" (7B) y ESP32-S3 4.3C: ahora se usa la versión de LVGL que pide cada una.\n- Corregido: en algunas placas Waveshare tu código podía dibujar sin esperar su turno. Los programas que ya creaste se corrigen solos al compilar.\n- Los paquetes de placa quedan en la serie revisada, para que un cambio del fabricante no rompa tu programa.\n- Corregido el nombre del instalador en un mensaje.",
   "app": {
-    "archivo": "actualizaciones/PanelGlint_0.9.1.actualizacion.gz",
-    "bytes": 13864890,
-    "sha256": "f8468e10d22f1b9a07af50e6da63293c9e7904de7fffa287824a9875322830e2",
-    "sha256_gz": "48652987537c61d0f76a7655d170891da16e625490ef837103529001ef996e48"
+    "archivo": "actualizaciones/PanelGlint_0.9.2.actualizacion.gz",
+    "bytes": 13864398,
+    "sha256": "d12863ee912582af5a284eb8af0e58c24c0282e2ac7b97237dc5a937d0b43ddc",
+    "sha256_gz": "7bc323922184a11ff9589023b966a9f89691f94dbe171b6f15e53122e5f680da"
   },
   "base": {
     "sha256": "632e5749a807481a6ab8c784701bae6d2d68e7c80d5c4da056cfff8d62eefb6e",
@@ -32,8 +32,8 @@
     },
     {
       "archivo": "CHANGELOG.md",
-      "bytes": 19619,
-      "sha256": "1900b933801a351cfaad6c57fb8c99807c355795979d4b64d5595c80963de9ff",
+      "bytes": 20310,
+      "sha256": "1402df56be0b3a9d4b1f1cd526b1c979e2d417f0ef542eb48c4bee6f357ba89b",
       "nombre": "Historial de versiones.md"
     }
   ],
