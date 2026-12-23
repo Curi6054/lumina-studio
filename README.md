@@ -4,6 +4,8 @@ Programa gratis para Windows que sirve para **diseñar** pantallas táctiles con
 
 ![Editor de Lumina Studio con un panel de máquina](imagenes/editor.png)
 
+[![Crea tu plugin o herramienta y compártelo: entrar a la comunidad](imagenes/comunidad.png)](https://github.com/Curi6054/lumina-comunidad)
+
 ## Video
 
 [![Ver el video de Lumina Studio en YouTube](imagenes/video.jpg)](https://youtu.be/6e7w3Sx9y-g)
@@ -14,7 +16,7 @@ Todo el programa explicado en menos de 4 minutos: [verlo en YouTube](https://you
 
 **[Comunidad](#comunidad):** informa un problema, propón una idea o da tu opinión.
 
-**[Plugins y herramientas](https://github.com/Curi6054/lumina-comunidad):** descarga los de la comunidad, comparte los tuyos o conecta Lumina Studio con Claude.
+**[Plugins y herramientas](https://github.com/Curi6054/lumina-comunidad):** descarga los de la comunidad o conecta Lumina Studio con Claude. También puedes hacer los tuyos: mira [qué puedes crear](https://github.com/Curi6054/lumina-comunidad/blob/main/QUE_PUEDES_CREAR.md).
 
 ## Descargar
 
