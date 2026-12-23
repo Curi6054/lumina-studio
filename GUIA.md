@@ -2,7 +2,7 @@
 
 Esta guía explica cómo instalar PanelGlint, para qué sirve cada herramienta y cómo usarla. No necesitas experiencia previa.
 
-**¿Prefieres verlo?** Aquí está el [video explicativo](https://youtu.be/6e7w3Sx9y-g), de menos de 4 minutos.
+**¿Prefieres verlo?** Aquí está el [video explicativo](https://youtu.be/6e7w3Sx9y-g), de menos de 4 minutos. En él aparece con su nombre anterior, Lumina Studio.
 
 **¿Tienes poco tiempo?** Haz la [instalación](#1-instalar), después [tu primera pantalla](#3-tu-primera-pantalla) y, si tienes una placa, [tu primer programa](#4-tu-primer-programa).
 

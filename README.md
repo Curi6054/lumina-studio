@@ -2,15 +2,18 @@
 
 Programa gratis para Windows que sirve para **diseñar** pantallas táctiles con LVGL, **programar** la placa y **grabarla**, todo en el mismo lugar. Hecho por Curi.
 
+> Antes se llamaba **Lumina Studio**. Es el mismo programa: si ya lo tienes, entra a **Ayuda → Buscar actualizaciones**. Tus proyectos no se tocan.
+
 ![Editor de PanelGlint con un panel de máquina](imagenes/editor.png)
 
 [![Crea tu plugin o herramienta y compártelo: entrar a la comunidad](imagenes/comunidad.png)](https://github.com/Curi6054/panelglint-comunidad)
 
 ## Video
 
-[![Ver el video de PanelGlint en YouTube](imagenes/video.jpg)](https://youtu.be/6e7w3Sx9y-g)
+[![Ver el video de PanelGlint en YouTube](imagenes/video-panelglint.jpg)](https://youtu.be/LXooNRnbaD0)
 
-Todo el programa explicado en menos de 4 minutos: [verlo en YouTube](https://youtu.be/6e7w3Sx9y-g).
+- [Presentación de PanelGlint](https://youtu.be/LXooNRnbaD0): 1 minuto, sin sonido.
+- [Todo el programa explicado](https://youtu.be/6e7w3Sx9y-g): menos de 4 minutos. Todavía aparece con su nombre anterior, Lumina Studio.
 
 **[Guía paso a paso](GUIA.md):** cómo instalarlo, para qué sirve cada herramienta y cómo usarla.
 
