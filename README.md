@@ -14,6 +14,8 @@ Todo el programa explicado en menos de 4 minutos: [verlo en YouTube](https://you
 
 **[Comunidad](#comunidad):** informa un problema, propón una idea o da tu opinión.
 
+**[Plugins y herramientas](https://github.com/Curi6054/lumina-comunidad):** descarga los de la comunidad, comparte los tuyos o conecta Lumina Studio con Claude.
+
 ## Descargar
 
 | | Liviana | Completa |

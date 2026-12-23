@@ -1,4 +1,4 @@
-LUMINA STUDIO - GUÍA RÁPIDA (versión 0.8.1, 23-12-2026)
+LUMINA STUDIO - GUÍA RÁPIDA (versión 0.8.2, 23-12-2026)
 =========================================================
 
 Programa propio para DISEÑAR, PROGRAMAR y GRABAR pantallas táctiles LVGL 9.3. Placa principal:
@@ -115,14 +115,17 @@ Hecho por Curi. Descargas y versiones nuevas: github.com/Curi6054/lumina-studio
   Archivos .lumina-plugin gratuitos con plantillas de proyecto, fragmentos de código,
   bibliotecas recomendadas y paletas de colores. Solo traen datos: no ejecutan programas.
   Se instalan desde un archivo, un enlace https:// o un catálogo de la comunidad.
-  Viene incluido "Ejemplos de Lumina".
+  Viene incluido "Ejemplos de Lumina". También puedes crear los tuyos y compartirlos en
+  https://github.com/Curi6054/lumina-comunidad
 
 
 8. CONEXIÓN CON CLAUDE (Herramientas > Activar conexión con Claude)
 -------------------------------------------------------------------
-  Claude puede revisar y manejar Lumina Studio sin tomar el control de la pantalla: lee el
-  estado, los errores y capturas de la ventana, y pide acciones (botones, compilar, En vivo...)
-  con archivos en la carpeta Lumina_Studio\Puente. No usa internet ni abre puertos.
+  Con la herramienta "Lumina Studio para Claude", Claude ve la app completa, diseña, programa
+  y revisa contigo, sin el código fuente. Se descarga gratis desde:
+  https://github.com/Curi6054/lumina-comunidad
+  Funciona solo mientras la conexión está activada. Usa archivos en la carpeta
+  Lumina_Studio\Puente: no abre puertos.
   Abajo en la barra de estado aparece "Claude conectado" mientras está activa.
 
 
@@ -137,4 +140,5 @@ Hecho por Curi. Descargas y versiones nuevas: github.com/Curi6054/lumina-studio
   0.6.0  ESP32-CAM: cámara en directo por USB, fotos, video y programación.
   0.7.0  Varios lenguajes, 28 placas sin pantalla, gráfico serie y respaldo de la placa.
   0.8.0  Cuatro idiomas, paneles ajustables y guardado automático en Proyectos.
+  0.8.2  Crear plugins, catálogo de la comunidad y conexión nueva con Claude.
   Detalle: "Historial de versiones.md".

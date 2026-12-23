@@ -373,6 +373,12 @@ En **Herramientas → Plugins** agregas fragmentos, plantillas, bibliotecas reco
 
 ![Plugins](imagenes/guia/plugins.png)
 
+Desde la versión 0.8.2, **Ver catálogo** muestra los plugins de la [comunidad](https://github.com/Curi6054/lumina-comunidad) y los instala con un botón. También puedes crear los tuyos desde esa misma ventana: [cómo crear y compartir un plugin](https://github.com/Curi6054/lumina-comunidad/blob/main/CREAR_PLUGINS.md).
+
+### Conexión con Claude
+
+Con la herramienta gratuita [Lumina Studio para Claude](https://github.com/Curi6054/lumina-comunidad/tree/main/herramientas/lumina-para-claude), Claude puede ver la app, diseñar pantallas y escribir el programa contigo. Funciona solo cuando la activas en **Herramientas → Activar conexión con Claude**.
+
 ---
 
 ## 8. Ver el diseño en la placa: En vivo

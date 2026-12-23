@@ -1,12 +1,12 @@
 {
-  "version": "0.8.1",
+  "version": "0.8.2",
   "fecha": "2026-12-23",
-  "notas": "- Corregido: abrir la biblioteca de íconos dejaba el programa en blanco, y agregar un ícono no funcionaba.\n- Si una ventana falla, ahora aparece un aviso para volver al programa sin perder el proyecto.\n- Guía paso a paso con imágenes, en Ayuda → «Guía de uso».",
+  "notas": "- Crear plugins: en Herramientas → «Plugins…» puedes convertir tu diseño, tus colores o tu código en un plugin para compartir.\n- Catálogo de la comunidad: «Ver catálogo» ya muestra los plugins publicados en github.com/Curi6054/lumina-comunidad y los instala con un botón.\n- Conexión con Claude, nueva: con la herramienta «Lumina Studio para Claude» (en la comunidad), Claude ve la app completa, diseña y programa contigo. Funciona solo si la activas, sin internet de por medio entre la herramienta y la app.\n- En Ayuda: informar un problema, foro, y plugins y herramientas de la comunidad.\n- Las plantillas de otras personas se abren sin rutas de carpetas de su PC.",
   "app": {
-    "archivo": "actualizaciones/Lumina_Studio_0.8.1.actualizacion.gz",
-    "bytes": 12809234,
-    "sha256": "274def7a06f780ba630ac992edc32b6b343bcb6ceda43af48df8130aebcffd58",
-    "sha256_gz": "4374edd9f814c78c11419a1baebc5c6b8951306c3ffe990c3f8e034547f89e5a"
+    "archivo": "actualizaciones/Lumina_Studio_0.8.2.actualizacion.gz",
+    "bytes": 12819370,
+    "sha256": "c08c0a5c980f128b95a240d76c2dcf4e86e0776d0c3b158c29f6ad890512354f",
+    "sha256_gz": "4b6ea436f866db3ea464c4453074140c85e4033d0d49b5f94763ec7b32e9d7c4"
   },
   "base": {
     "sha256": "54f795e5090da66bca087f5aa3cd8ba1ed6f122d5ef5ef35d3282c6054e9ec22",
@@ -26,14 +26,14 @@
   "documentos": [
     {
       "archivo": "Guia.txt",
-      "bytes": 9299,
-      "sha256": "58e280ad187f36d1e0e7ccf1141b5125efec4c0985a46610f99d1c9b7f66dd0f",
+      "bytes": 9538,
+      "sha256": "37ecf669813524a2830f9d7ea89fcfc4f556656d63cf5ebb556a1ab1e2ec3378",
       "nombre": "LEEME - Lumina Studio.txt"
     },
     {
       "archivo": "CHANGELOG.md",
-      "bytes": 16447,
-      "sha256": "5fe8e5b4a81f05ba8dc8c24fe06356d027b637a4a8a18a8d9e35c85cd098622e",
+      "bytes": 17165,
+      "sha256": "84dd3989d047623c90d9c911d4b8d12338b7d9c5ade8ec9bd9f2a4585380c5e7",
       "nombre": "Historial de versiones.md"
     }
   ],

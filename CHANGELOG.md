@@ -1,5 +1,12 @@
 # Historial de versiones
 
+## 0.8.2 (23-12-2026)
+- **Crear plugins:** en Herramientas → «Plugins…» puedes convertir tu diseño, tus colores o tu código en un plugin para compartir.
+- **Catálogo de la comunidad:** «Ver catálogo» ya muestra los plugins publicados en github.com/Curi6054/lumina-comunidad y los instala con un botón.
+- **Conexión con Claude, nueva:** con la herramienta «Lumina Studio para Claude» (en la comunidad), Claude ve la app completa, diseña y programa contigo. Funciona solo si la activas, sin internet de por medio entre la herramienta y la app.
+- En Ayuda: informar un problema, foro, y plugins y herramientas de la comunidad.
+- Las plantillas de otras personas se abren sin rutas de carpetas de su PC.
+
 ## 0.8.1 (23-12-2026)
 - Corregido: abrir la biblioteca de íconos dejaba el programa en blanco, y agregar un ícono no funcionaba.
 - Si una ventana falla, ahora aparece un aviso para volver al programa sin perder el proyecto.
