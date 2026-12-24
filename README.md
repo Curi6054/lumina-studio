@@ -27,6 +27,17 @@
 | <a href="GUIA.md#panel-en-el-pc-para-placas-sin-pantalla"><img src="imagenes/pagina/tarjeta-panel.webp" alt="¿Sin pantalla? Mira los datos de la placa en el computador y mándale órdenes por USB" width="100%"></a> | <a href="GUIA.md#2-conocer-el-programa"><img src="imagenes/pagina/tarjeta-placas.webp" alt="67 placas y pantallas: ESP32, Arduino, Raspberry Pi, Pico, STM32, Teensy y micro:bit" width="100%"></a> |
 | <a href="GUIA.md#9-cámara-esp32-cam"><img src="imagenes/pagina/tarjeta-camara.png" alt="Cámara por USB: video en directo, fotos y grabación con ESP32-CAM, Freenove WROVER, ESP-EYE y M5Stack Camera" width="100%"></a> | <a href="GUIA.md#8-ver-el-diseño-en-la-placa-en-vivo"><img src="imagenes/pagina/tarjeta-vivo.webp" alt="Cambios en vivo: edita en el PC y míralo al instante en una placa ESP32-P4 real" width="100%"></a> |
 
+### Nuevo en la 0.13.0
+
+| | |
+|---|---|
+| [![Panel con los datos de sensores reales](imagenes/guia/sensores-panel.png)](GUIA.md#sensores-y-módulos) | [![Simulador en 3D](imagenes/guia/simulador-3d.jpg)](GUIA.md#simulador-prueba-tu-circuito-sin-quemar-nada) |
+| **[Sensores y módulos](GUIA.md#sensores-y-módulos).** Marcas tus piezas y PanelGlint elige los pines, muestra los cables y arma el programa. | **[Simulador en 2D y 3D](GUIA.md#simulador-prueba-tu-circuito-sin-quemar-nada).** Prueba el circuito antes de conectar nada. |
+| [![Pantalla OLED real](imagenes/guia/oled-real.jpg)](GUIA.md#pantallas-pequeñas-lcd-de-texto-y-oled) | [![Tablero en Node-RED](imagenes/guia/node-red.png)](GUIA.md#tu-panel-en-node-red) |
+| **[Pantallas LCD y OLED](GUIA.md#pantallas-pequeñas-lcd-de-texto-y-oled).** Diseña lo que muestran y grábalo. | **[Tu panel en Node-RED](GUIA.md#tu-panel-en-node-red).** Conviértelo en un tablero web. |
+
+Y además: [cámara por Wi-Fi](GUIA.md#cámara-por-wi-fi), [fotos en la microSD](GUIA.md#fotos-en-la-microsd) y [ayuda para saber qué placa tienes](GUIA.md#no-sé-qué-placa-con-cámara-tengo).
+
 También trae animaciones, temas, íconos, fuentes con tildes, plugins y [conexión con Claude](https://github.com/Curi6054/panelglint-comunidad). Está en español, inglés, portugués y francés.
 
 > [!NOTE]

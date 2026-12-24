@@ -279,7 +279,7 @@ Todo eso también funciona en **Play** y con **En vivo**. En la placa necesitas 
 
 ### Panel en el PC, para placas sin pantalla
 
-Si tu placa no tiene pantalla, el panel se ve en el computador. Los datos llegan por el cable USB, sin internet. Desde la versión 0.12.0.
+Si tu placa no tiene pantalla, el panel se ve en el computador. Los datos llegan por el cable USB o por Wi-Fi, sin internet. Desde la versión 0.12.0.
 
 ![Un panel en el computador con los datos de la placa](imagenes/guia/panel_pc.png)
 
@@ -299,6 +299,23 @@ La velocidad del panel debe ser la misma que usa tu programa.
 Lo que mueves en el panel le llega a la placa igual, por ejemplo `motor:1`. En **Qué escribir en la placa** hay ejemplos para copiar en Arduino, C y MicroPython.
 
 Si la placa manda un dato que no está en tu panel, aparece un botón para crearlo. Si se suelta el cable, el panel se vuelve a conectar solo.
+
+**Sin cable, por Wi-Fi** (desde la 0.13.0, en programas nuevos en C y C++). Con el cable puesto, abre **Configurar Wi-Fi** y escribe tu red. Después elige **Wi-Fi** en vez de **Cable USB**. Tus programas de versiones anteriores siguen funcionando por cable.
+
+### Tu panel en Node-RED
+
+Node-RED es un programa gratis para armar tableros web y unir aparatos. PanelGlint convierte tu panel en un tablero de Node-RED. Desde la versión 0.13.0.
+
+![El panel convertido en un tablero de Node-RED](imagenes/guia/node-red.png)
+
+1. Abre tu panel y presiona **Node-RED**.
+2. Presiona **Copiar el código**.
+3. En Node-RED instala `@flowfuse/node-red-dashboard`, importa el código y presiona **Instanciar** (en inglés, *Deploy*).
+4. Para ver los datos en vivo, activa **Compartir los datos con el Node-RED de este PC**. La placa sigue conectada a PanelGlint, y lo que tocas en el tablero le llega.
+
+También puedes ver y editar el tablero sin salir de PanelGlint. Queda parecido, no idéntico, porque Node-RED acomoda los objetos en una cuadrícula.
+
+**El código lleva una clave de tu PC.** Si se lo pasas a alguien, usa después **Cambiar la clave**.
 
 Con una placa que sí tiene pantalla, ábrelo desde **Herramientas → Panel en el PC**.
 
@@ -418,6 +435,63 @@ El diseño se exporta solo cada vez que compilas.
 
 ![Fragmentos](imagenes/guia/fragmentos.png)
 
+### Sensores y módulos
+
+Marca las piezas que tienes y PanelGlint hace el resto: elige pines que no chocan en tu placa, te muestra cómo conectar cada cable y arma un programa que las usa todas a la vez. Desde la versión 0.13.0.
+
+![Cómo se conecta cada cable](imagenes/guia/sensores-conectar.png)
+
+1. Entra a **Programa → Sensores y módulos**.
+2. Toca tus piezas, o empieza con un proyecto listo: **alarma de movimiento**, **estación de temperatura** o **servo con joystick**.
+3. Conecta los cables siguiendo el dibujo y la tabla, **con el USB desconectado**.
+4. Presiona **Crear el programa**, grábalo en la placa y abre **Panel en el PC** para ver los valores y mover los mandos.
+
+![El panel con los valores de los sensores](imagenes/guia/sensores-panel.png)
+
+Funciona en Arduino, Python (MicroPython) y C con ESP-IDF, según tu placa, sin instalar bibliotecas. Incluye sensores de movimiento, temperatura, luz, obstáculos y distancia, joystick, relés, servo y más.
+
+Si agregas o quitas piezas, revisa otra vez la tabla: los pines pueden cambiar.
+
+> [!WARNING]
+> Usa solo baja tensión. No conectes los relés a la red eléctrica de tu casa. Los motores necesitan un controlador y su propia fuente: nunca los conectes directo a la placa.
+
+**Probado con piezas reales** en una ESP32 DevKit: temperatura y humedad DHT11 (HW-481), luz (HW-072), obstáculos (HW-201) y movimiento (HC-SR501). Las demás se probaron en simulación.
+
+### Pantallas pequeñas: LCD de texto y OLED
+
+Para las pantallas que se conectan con cables a la placa. Desde la versión 0.13.0.
+
+| OLED de 0,96" | LCD de 16 × 2 |
+|---|---|
+| ![OLED real con el diseño](imagenes/guia/oled-real.jpg) | ![LCD real con el diseño](imagenes/guia/lcd-real.jpg) |
+
+1. Con una placa sin pantalla, presiona la pestaña **Pantallas pequeñas** y elige **LCD de texto** u **OLED**.
+2. Elige tu modelo. En las LCD el número suele venir impreso atrás: 1602 son 16 letras en 2 filas. Las OLED se miden de esquina a esquina.
+3. Escribe o dibuja lo que quieres ver. Entre llaves van los datos que cambian, como `{temperatura}`.
+4. Conecta los cables que te muestra, con el USB desconectado.
+5. Presiona **Crear el programa** y grábalo.
+
+- **¿La LCD muestra cuadros o nada?** Gira con un destornillador el potenciómetro azul de atrás: es el contraste.
+- **¿Se ve muy débil?** Esas pantallas están hechas para 5 V. Con una placa de 3,3 V, como la ESP32, usa un conversor de nivel. El dibujo de la app lo muestra.
+
+Están probadas en piezas reales la OLED de 0,96" (SSD1306, por I2C) y la LCD 1602 con adaptador I2C. Los demás modelos se probaron en simulación.
+
+### Simulador: prueba tu circuito sin quemar nada
+
+Desde la versión 0.13.0.
+
+| En 2D | En 3D |
+|---|---|
+| ![Simulador en 2D](imagenes/guia/simulador-2d.jpg) | ![Simulador en 3D](imagenes/guia/simulador-3d.jpg) |
+
+1. Entra a **Programa → Simulador**. PanelGlint arma el circuito con las piezas y pantallas pequeñas de tu proyecto, o puedes empezar con un ejemplo.
+2. Presiona **Simular** y usa el joystick, los botones y los sensores: verás moverse el servo, encender los LED y cambiar la pantalla.
+3. El revisor te avisa si algo dañaría una pieza y cómo arreglarlo.
+
+Corre programas en MicroPython para ESP32 y Raspberry Pi Pico, y programas de Arduino para el UNO y el Nano. Si tu programa está en otro lenguaje, prueba el circuito con uno equivalente en MicroPython.
+
+No simula Wi-Fi, Bluetooth, cámara, microSD ni las pantallas táctiles. Es una ayuda, no una garantía: revisa los cables antes de enchufar.
+
 ### Monitor y gráfico
 
 1. Conecta la placa y presiona **Monitor**.
@@ -473,7 +547,7 @@ Las funciones que escribes en C no corren en vivo.
 1. En el inicio elige **Usar la ESP32-CAM** y presiona **Abrir la cámara**.
 2. Conecta la placa al PC. La ESP32-CAM necesita su base USB; otras, como la Freenove ESP32-WROVER, traen el USB en la misma placa.
 3. La primera vez, presiona **Cargar firmware de cámara**. Reemplaza el programa que tenga.
-4. Presiona **Conectar la cámara**. El video viaja por el cable, sin Wi-Fi ni internet.
+4. Presiona **Conectar la cámara**. El video viaja por el cable, sin internet. También puede ir [por Wi-Fi](#cámara-por-wi-fi).
 
 | Botón | Qué hace |
 |---|---|
@@ -493,6 +567,20 @@ Las funciones que escribes en C no corren en vivo.
 
 No dejes el flash al máximo mucho rato, porque se calienta.
 
+### Cámara por Wi-Fi
+
+Desde la versión 0.13.0. La placa puede quedar en un cargador de celular, lejos del computador.
+
+1. Conéctala una vez con el cable, abre la sección **Wi-Fi** del panel derecho y escribe tu red y su clave. Las placas ESP32 usan redes de 2,4 GHz.
+2. En la barra, cambia **USB** por **Wi-Fi** y presiona **Conectar la cámara**.
+3. Ahora puedes desenchufarla del computador y ponerla en un cargador.
+
+Solo puede entrar el computador con que la configuraste. El video no va cifrado: úsalo en tu propia red. Si vuelves a cargar el firmware de cámara, hay que escribir el Wi-Fi otra vez.
+
+### Fotos en la microSD
+
+Desde la versión 0.13.0, si tu placa trae ranura. En **Tarjeta microSD** puedes guardar una foto, verlas, bajarlas y borrarlas. Con **Guardar fotos sola** toma una cada cierto tiempo aunque el computador esté apagado. PanelGlint nunca formatea la tarjeta.
+
 ### No sé qué placa con cámara tengo
 
 No importa: carga el mismo firmware de cámara y PanelGlint la busca.
@@ -505,9 +593,13 @@ Si ninguna contesta, puede ser el cable plano, la cámara, o una placa con otros
 
 Está probado en una Freenove ESP32-WROVER v3.0. Las demás usan los pines que publica el fabricante y falta probarlas.
 
-**¿Y si la placa no tiene cámara?** En **Programa → Placa → Identificar la placa** ves el chip, la memoria y otros datos. El modelo exacto no viene guardado en la placa: dos marcas pueden usar el mismo chip con los pines conectados de otra forma. Mira el nombre impreso en la placa y búscalo en el catálogo.
+**¿Y si la placa no tiene cámara?** Presiona **No sé qué placa tengo** (desde la versión 0.13.0):
 
-**Lo que viene:** PanelGlint juntará esas pistas (el chip, la memoria, el adaptador USB y la cámara que contesta), te sugerirá qué placa es y tú confirmas.
+1. Conecta la placa por USB y presiona **Leer la placa**. No borra nada: solo se reinicia.
+2. PanelGlint junta las pistas que entrega: el adaptador USB, el chip y la memoria. Si quieres, también prueba qué cámara contesta; eso sí reemplaza el programa que tiene.
+3. Te sugiere qué placas calzan y por qué. Compara con el nombre impreso y presiona **Usar esta placa**.
+
+Es una sugerencia, porque el modelo exacto no viene guardado en la placa: dos marcas pueden usar el mismo chip con los pines conectados de otra forma.
 
 ---
 
