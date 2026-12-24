@@ -29,7 +29,7 @@
 
 ### Pruébalo antes de enchufar: simulador en 2D y 3D
 
-| En 2D: mueves el joystick y el servo gira | En 3D: el mismo circuito, con piezas de verdad |
+| En 2D: mueves el joystick y el servo gira | En 3D: giras la mesa y te acercas a cada pieza |
 |---|---|
 | [![Simulador 2D de PanelGlint: el joystick mueve el servo](imagenes/simulador-2d.webp)](GUIA.md#simulador-prueba-tu-circuito-sin-quemar-nada) | [![Simulador 3D de PanelGlint con la ESP32, sensores, relés, joystick y servo](imagenes/simulador-3d.webp)](GUIA.md#simulador-prueba-tu-circuito-sin-quemar-nada) |
 
