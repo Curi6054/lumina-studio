@@ -11,7 +11,7 @@
 
 # PanelGlint
 
-**Programa gratis para Windows que sirve para diseñar pantallas táctiles, programar la placa y grabarla, todo en el mismo lugar.** Hecho por Curi, en Chile.
+**Programa gratis para Windows para diseñar pantallas, programar placas, conectar sensores y simular circuitos en 2D y 3D, todo en el mismo lugar.** Hecho por Curi, en Chile.
 
 ¿Nunca has usado una placa? Parte por [qué es una ESP32](QUE_ES_UNA_ESP32.md): está explicado desde cero.
 
@@ -35,28 +35,43 @@
 
 Corre tu programa, tocas los sensores y ves qué pasa. Si algo está mal conectado, te avisa y se quema ahí, no en tu mesa. Sirve con MicroPython para ESP32 y Raspberry Pi Pico, y con Arduino para el UNO y el Nano. No necesitas tener las piezas.
 
-### Nuevo en la 0.14.0
+### 🎓 ¿Nunca has usado una placa? Aprende con las lecciones
 
-- **Simulador 3D con piezas de verdad.** 63 modelos propios de placas, sensores, relés, motores y pantallas, con luces y partes que se mueven.
-- **Compilar un proyecto nuevo es más rápido.** Aprovecha lo que ya compilaste en otros proyectos.
-- **Tu trabajo, más protegido.** Pregunta antes de pisar cambios y ofrece copias si un proyecto se daña.
-- **Cámara por Wi-Fi más fluida, en prueba.** Elige entre fluidez y calidad.
+[![Lección de PanelGlint en 3D: la app muestra dónde va el cable](imagenes/guia/leccion-3d.jpg)](GUIA.md#lecciones-aprende-desde-cero)
 
-### Lo que llegó con la 0.13.0
+Cinco circuitos paso a paso, desde encender un LED hasta una alarma de movimiento. **Revisar** mira tu circuito y te dice qué falta. No necesitas comprar nada para empezar.
+
+### Nuevo en la 0.15.0
 
 | | |
 |---|---|
-| [![Panel con los datos de sensores reales](imagenes/guia/sensores-panel.png)](GUIA.md#sensores-y-módulos) | [![Simulador en 3D](imagenes/guia/simulador-3d.jpg)](GUIA.md#simulador-prueba-tu-circuito-sin-quemar-nada) |
-| **[Sensores y módulos](GUIA.md#sensores-y-módulos).** Marcas tus piezas y PanelGlint elige los pines, muestra los cables y arma el programa. | **[Simulador en 2D y 3D](GUIA.md#simulador-prueba-tu-circuito-sin-quemar-nada).** Prueba el circuito antes de conectar nada. |
-| [![Pantalla OLED real](imagenes/guia/oled-real.jpg)](GUIA.md#pantallas-pequeñas-lcd-de-texto-y-oled) | [![Tablero en Node-RED](imagenes/guia/node-red.png)](GUIA.md#tu-panel-en-node-red) |
-| **[Pantallas LCD y OLED](GUIA.md#pantallas-pequeñas-lcd-de-texto-y-oled).** Diseña lo que muestran y grábalo. | **[Tu panel en Node-RED](GUIA.md#tu-panel-en-node-red).** Conviértelo en un tablero web. |
+| [![Botón «¿Por qué no funciona?»](imagenes/guia/por-que-no-funciona.jpg)](GUIA.md#por-qué-no-funciona) | [![Alarma de movimiento en 3D](imagenes/guia/leccion-alarma.jpg)](GUIA.md#lecciones-aprende-desde-cero) |
+| **[«¿Por qué no funciona?»](GUIA.md#por-qué-no-funciona).** Te dice qué revisar primero y te lo muestra en el circuito. | **[Cinco lecciones](GUIA.md#lecciones-aprende-desde-cero).** Desde un LED hasta una alarma. |
+| [![Compartir un proyecto](imagenes/guia/compartir.jpg)](GUIA.md#compartir-un-proyecto) | [![Importar de Wokwi](imagenes/guia/importar-wokwi.jpg)](GUIA.md#importar-de-wokwi) |
+| **[Comparte tu proyecto](GUIA.md#compartir-un-proyecto).** Todo en un archivo. Busca las claves y las quita antes de guardarlo. | **[Trae tus proyectos de Wokwi](GUIA.md#importar-de-wokwi).** Con sus piezas, cables y colores. |
 
-Y además: [cámara por Wi-Fi](GUIA.md#cámara-por-wi-fi), [fotos en la microSD](GUIA.md#fotos-en-la-microsd) y [ayuda para saber qué placa tienes](GUIA.md#no-sé-qué-placa-con-cámara-tengo).
+Además, los programas en C y C++ ya compilan en carpetas con tildes o eñes.
 
-También trae animaciones, temas, íconos, fuentes con tildes, plugins y [conexión con Claude](https://github.com/Curi6054/panelglint-comunidad). Está en español, inglés, portugués y francés.
+## Todo lo que trae
+
+🧪 = recién salido: todavía se está probando en computadores y placas reales. Si algo falla, [cuéntalo en el foro](https://github.com/Curi6054/panelglint/discussions).
+
+| Para… | Qué hay |
+|---|---|
+| 🎨 **Diseñar** | 27 tipos de objetos para arrastrar, plantillas, temas y paletas, estilos listos, animaciones, íconos, tus imágenes y fuentes con tildes, y acciones sin escribir código. **Play** prueba la pantalla con LVGL real |
+| 💻 **Programar** | C, C++, Arduino y MicroPython con sus herramientas instaladas por la app. También PlatformIO, Rust y Go. Bibliotecas, fragmentos listos, monitor y gráfico en directo |
+| 🔌 **Conectar** | [Sensores y módulos](GUIA.md#sensores-y-módulos): eliges tus piezas y arma el programa. 9 modelos de LCD y 9 tamaños de OLED. Panel en el computador por cable o Wi-Fi 🧪 |
+| 🧪 **Simular** | En 2D y 3D, con 63 modelos propios y un revisor eléctrico que avisa antes de que algo se queme |
+| 🎓 **Aprender** | Cinco lecciones, «¿Por qué no funciona?», lista de conexiones para imprimir y [qué es una ESP32](QUE_ES_UNA_ESP32.md), explicado desde cero |
+| 📷 **Cámara** | Video por USB o Wi-Fi, fotos, grabación, mejora de imagen y fotos en la microSD. Control de fluidez 🧪 |
+| 🌐 **Tableros** | [Tu panel en Node-RED](GUIA.md#tu-panel-en-node-red), con código para copiar 🧪 |
+| 🤝 **Compartir** | Proyectos en un solo archivo 🧪, importar de Wokwi 🧪, plugins de la [comunidad](https://github.com/Curi6054/panelglint-comunidad) |
+| 🛟 **Cuidar tu trabajo** | Guardado automático, versiones anteriores, copia si un proyecto se daña, y respaldo y restauración de la placa |
+| 🤖 **Usar IA, si quieres** | [Conexión con Claude](https://github.com/Curi6054/panelglint-comunidad) para que diseñe y programe contigo |
+| 🧭 **Partir sin saber** | [Ayuda para saber qué placa tienes](GUIA.md#no-sé-qué-placa-con-cámara-tengo), 67 placas y pantallas, y la app en español, inglés, portugués y francés |
 
 > [!NOTE]
-> La placa probada a fondo es la Guition JC-ESP32P4-M3-DEV, la única con «En vivo» por ahora. Otras placas y lenguajes todavía se están probando: si algo falla, cuéntalo en la [comunidad](#comunidad).
+> La placa probada a fondo es la Guition JC-ESP32P4-M3-DEV, la única con «En vivo» por ahora. También se han probado en piezas reales una ESP32 DevKit con sensores, OLED y LCD, y una Freenove ESP32-WROVER con cámara. Otras placas y lenguajes todavía se están probando: si algo falla, cuéntalo en la [comunidad](#comunidad).
 
 ## Míralo funcionando
 

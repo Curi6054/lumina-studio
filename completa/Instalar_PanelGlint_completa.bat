@@ -20,10 +20,13 @@ $casa = if ($env:LUMINA_DESTINO) { $env:LUMINA_DESTINO } else {
 $tmp = Join-Path $casa '_descarga'
 
 function Huella($f) { (Get-FileHash -LiteralPath $f -Algorithm SHA256).Hash.ToLower() }
+# (a curl se le da solo el nombre, sin la carpeta: el que trae Windows no entiende todas las letras de una ruta.
+#  No puede llamarse «Curl»: en PowerShell 5.1 ese nombre ya es otro comando)
+function ConCurl($opciones, $url, $f) { Push-Location -LiteralPath (Split-Path -Parent $f); try { & curl.exe @opciones -o (Split-Path -Leaf $f) $url } finally { Pop-Location } }
 function Bajar($url, $f, $sha) {
   if ((Test-Path -LiteralPath $f) -and (Huella $f) -eq $sha) { return }
   for ($i = 1; $i -le 3; $i++) {
-    & curl.exe -fL --retry 3 -C - -# -o $f $url
+    ConCurl @('-fL', '--retry', '3', '-C', '-', '-#') $url $f
     if ((Test-Path -LiteralPath $f) -and (Huella $f) -eq $sha) { return }
     Remove-Item -LiteralPath $f -Force -ErrorAction SilentlyContinue
   }
@@ -48,7 +51,7 @@ try {
   if ((Test-Path -LiteralPath $exeAntes) -and -not (Test-Path -LiteralPath $exe)) { $exe = $exeAntes }
   if (Get-Process -Name 'PanelGlint', 'Lumina Studio' -ErrorAction SilentlyContinue) { throw 'PanelGlint está abierto. Ciérralo y vuelve a abrir este instalador.' }
   foreach ($d in $casa, $tmp, $prog, $inst, (Join-Path $inst 'actualizaciones'), (Join-Path $casa 'Proyectos'), (Join-Path $casa 'Documentacion')) { New-Item -ItemType Directory -Force -Path $d | Out-Null }
-  $lista = Join-Path $tmp 'ultima.json'; & curl.exe -fsSL --retry 3 -o $lista ($sitio + 'ultima.json')
+  $lista = Join-Path $tmp 'ultima.json'; ConCurl @('-fsSL', '--retry', '3') ($sitio + 'ultima.json') $lista
   if ($LASTEXITCODE -ne 0) { throw 'No se pudo conectar con GitHub. Revisa tu internet.' }
   $u = [IO.File]::ReadAllText($lista) | ConvertFrom-Json
   if ($completa -and -not $u.completa.version) { throw 'La versión completa no está disponible ahora. Usa la liviana e instala ESP-IDF desde la app.' }

@@ -1,5 +1,17 @@
 # Historial de versiones
 
+## 0.15.0 (24-12-2026)
+- **Lecciones en el simulador.** Cinco circuitos paso a paso para quien nunca ha usado una placa, desde encender un LED hasta una alarma de movimiento. «Revisar» mira tu circuito y te dice qué falta. No necesitas placa y tu proyecto no cambia.
+- **«¿Por qué no funciona?»** te dice qué revisar primero y te lo muestra en la mesa, en 2D y 3D. «Lista antes de enchufar» entrega tus conexiones pin por pin, para imprimir o copiar.
+- **Comparte un proyecto en un solo archivo** `.panelglint`, con diseño, circuito, imágenes, fuentes y programa. Antes de guardarlo se quitan claves y rutas de tu PC, y se muestra en qué línea hay algo que parece una clave.
+- **Abre proyectos de otras personas** con doble clic, desde Abrir… o arrastrándolos. Se revisan antes, quedan en una carpeta nueva y no se compila ni graba nada hasta que confirmes que leíste el programa.
+- **Importa circuitos de Wokwi** desde su `diagram.json` o el `.zip`, con un resumen de lo que se trajo y lo que no.
+- Los programas con ESP-IDF ahora compilan aunque su carpeta tenga tildes, ñ, paréntesis u otros signos.
+- Si una actualización no logra abrirse, PanelGlint vuelve solo a la versión anterior y te avisa. Protege desde la próxima actualización.
+- PlatformIO en ESP32: el botón «Plataforma» permite elegir la oficial o la comunitaria pioarduino.
+- Los instaladores funcionan mejor en carpetas con tildes o apóstrofos.
+- Corregido: soltar un archivo sobre la ventana ya no reemplaza el programa ni escribe su contenido dentro del código.
+
 ## 0.14.0 (24-12-2026)
 - **Simulador 3D con piezas de verdad.** Las placas, los sensores, los relés, los motores y las pantallas tienen modelos propios hechos en Blender, con sus chips, letras, luces y partes que se mueven. Además, mejor luz y reflejos.
 - **Primera compilación más rápida.** Un proyecto nuevo aprovecha lo que ya compilaste en otros con la misma configuración, y PanelGlint adelanta trabajo en segundo plano (se apaga en Herramientas). Se ve el avance real: «Compilando 430 de 1.050».

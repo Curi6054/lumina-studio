@@ -1,12 +1,12 @@
 {
-  "version": "0.14.0",
+  "version": "0.15.0",
   "fecha": "2026-12-24",
-  "notas": "- Simulador 3D con piezas de verdad. Las placas, los sensores, los relés, los motores y las pantallas tienen modelos propios hechos en Blender, con sus chips, letras, luces y partes que se mueven. Además, mejor luz y reflejos.\n- Primera compilación más rápida. Un proyecto nuevo aprovecha lo que ya compilaste en otros con la misma configuración, y PanelGlint adelanta trabajo en segundo plano (se apaga en Herramientas). Se ve el avance real: «Compilando 430 de 1.050».\n- Cámara por Wi-Fi más fluida. En cámaras que no comprimen la imagen, como la GC0308, la placa comprime un cuadro mientras envía el anterior. Control nuevo «Prioridad»: Equilibrada, Fluidez o Calidad. Hay que cargar el firmware de cámara 1.3.0 y volver a configurar el Wi-Fi. Es nuevo y todavía se está probando en placas reales: si algo falla, cuéntalo en el foro.\n- Tu trabajo, más protegido. «Sensores y módulos» ya no borra el panel que personalizaste, y Deshacer no quita tus piezas. Si otro programa cambió un archivo, como Arduino IDE o VS Code, PanelGlint pregunta antes de guardar encima. Si un proyecto está dañado, ofrece abrir la última copia buena. Antes de recuperar una versión, guarda lo que tienes ahora.\n- «Más tarde» cancela de verdad la actualización, y PanelGlint no se reinicia si está compilando o grabando. Al cerrar con una tarea en marcha, pregunta antes.\n- Después de crear un programa, una guía muestra el paso siguiente. Si no hay una placa conectada, explica qué revisar. Los errores quedan a la vista hasta que los cierres.\n- Si mueves o renombras la carpeta de un proyecto, vuelve a compilar sin errores.\n- Los proyectos nuevos ya no compilan los ejemplos de LVGL, y si falla la memoria de compilación (ccache) se compila sin ella.\n- El simulador avisa si tu programa de Arduino cambió después de compilarlo.\n- Las ventanas y los menús se manejan mejor con el teclado, un archivo de actualización incompleto se rechaza y hay más mensajes traducidos.",
+  "notas": "- Lecciones en el simulador. Cinco circuitos paso a paso para quien nunca ha usado una placa, desde encender un LED hasta una alarma de movimiento. «Revisar» mira tu circuito y te dice qué falta. No necesitas placa y tu proyecto no cambia.\n- «¿Por qué no funciona?» te dice qué revisar primero y te lo muestra en la mesa, en 2D y 3D. «Lista antes de enchufar» entrega tus conexiones pin por pin, para imprimir o copiar.\n- Comparte un proyecto en un solo archivo .panelglint, con diseño, circuito, imágenes, fuentes y programa. Antes de guardarlo se quitan claves y rutas de tu PC, y se muestra en qué línea hay algo que parece una clave.\n- Abre proyectos de otras personas con doble clic, desde Abrir… o arrastrándolos. Se revisan antes, quedan en una carpeta nueva y no se compila ni graba nada hasta que confirmes que leíste el programa.\n- Importa circuitos de Wokwi desde su diagram.json o el .zip, con un resumen de lo que se trajo y lo que no.\n- Los programas con ESP-IDF ahora compilan aunque su carpeta tenga tildes, ñ, paréntesis u otros signos.\n- Si una actualización no logra abrirse, PanelGlint vuelve solo a la versión anterior y te avisa. Protege desde la próxima actualización.\n- PlatformIO en ESP32: el botón «Plataforma» permite elegir la oficial o la comunitaria pioarduino.\n- Los instaladores funcionan mejor en carpetas con tildes o apóstrofos.\n- Corregido: soltar un archivo sobre la ventana ya no reemplaza el programa ni escribe su contenido dentro del código.",
   "app": {
-    "archivo": "actualizaciones/PanelGlint_0.14.0.actualizacion.gz",
-    "bytes": 16946869,
-    "sha256": "c35f0ff929320f1b2bcf0df1c82498a7b0346796f31ebf29d06a06afe1c260d8",
-    "sha256_gz": "0b00ee084bfb0e8fd30b0ca2882dd646e40d74ac6ee1b4c3c91c7796bedb690b"
+    "archivo": "actualizaciones/PanelGlint_0.15.0.actualizacion.gz",
+    "bytes": 17035426,
+    "sha256": "c1df3a53919ad8f274336241692f7755724d1dda703a9affa87f61a769d9239c",
+    "sha256_gz": "eda072e15dbfad6a06c91497c7aaf1f208ff8fffa95d16fca437141b4e0be5e3"
   },
   "base": {
     "sha256": "632e5749a807481a6ab8c784701bae6d2d68e7c80d5c4da056cfff8d62eefb6e",
@@ -26,14 +26,14 @@
   "documentos": [
     {
       "archivo": "Guia.txt",
-      "bytes": 9744,
-      "sha256": "a76268eed96e3d880bc2c88734d2dd41c2de3d21cee9de497b450f148fabc616",
+      "bytes": 9745,
+      "sha256": "b09baaa37406e6f079c1cdd76d6b98f3f13e9a60fc6f8018b9b9e25da195530c",
       "nombre": "LEEME - PanelGlint.txt"
     },
     {
       "archivo": "CHANGELOG.md",
-      "bytes": 28498,
-      "sha256": "3521e9f04d2d9cbbd5f573d6f13e6bc08f834f2d28eb6f417d1535e9f5b07123",
+      "bytes": 30060,
+      "sha256": "78f4ebbf5d65548fc34bb7a8ad26903d046bf92ed5611fcf98a1342da43cab73",
       "nombre": "Historial de versiones.md"
     }
   ],

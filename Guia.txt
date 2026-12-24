@@ -1,4 +1,4 @@
-PANELGLINT - GUÍA RÁPIDA (versión 0.9.3, 23-12-2026)
+PANELGLINT - GUÍA RÁPIDA (versión 0.15.0, 24-12-2026)
 =========================================================
 
 Programa propio para DISEÑAR, PROGRAMAR y GRABAR pantallas táctiles LVGL 9.3. Placa principal:

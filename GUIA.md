@@ -500,6 +500,31 @@ Algunas placas ESP32 muestran los pines ordenados por número, para encontrarlos
 
 No simula Wi-Fi, Bluetooth, cámara, microSD ni las pantallas táctiles. Es una ayuda, no una garantía: revisa los cables antes de enchufar.
 
+### Lecciones: aprende desde cero
+
+Desde la versión 0.15.0. Cinco circuitos cortos dentro del simulador. No necesitas una placa, y tu proyecto no se toca.
+
+| Las cinco lecciones | Un paso en 2D |
+|---|---|
+| ![Lista de lecciones](imagenes/guia/lecciones.jpg) | ![Un paso de la lección en 2D](imagenes/guia/leccion-2d.jpg) |
+
+1. En el inicio, presiona **¿Nunca has usado una placa?**, o entra a **Simulador → Lecciones**.
+2. Haz lo que dice cada paso. La mesa te muestra la pieza y dónde va el cable, en 2D o 3D.
+3. Presiona **Revisar**. Si algo está mal, te dice qué cambiar. También puedes usar **Saltar este paso**: lo deja armado.
+4. Al final, **Probar en tu placa** te da la lista de piezas, las conexiones y el programa.
+
+Puedes salir cuando quieras: el avance queda guardado. Las lecciones usan una ESP32 DevKit y Python (MicroPython).
+
+### ¿Por qué no funciona?
+
+En el simulador, presiona **¿Por qué no funciona?**. Te muestra una causa a la vez, empezando por lo que podría dañar una pieza: 5 V en un pin de 3,3 V, un LED sin resistencia, un cable que no coincide con el programa, un LED al revés o un error del código.
+
+![El cable y el programa no usan el mismo pin](imagenes/guia/por-que-no-funciona.jpg)
+
+**Lista antes de enchufar** te entrega todas las conexiones, pin por pin, para imprimirlas o copiarlas.
+
+![Lista antes de enchufar](imagenes/guia/lista-antes-de-enchufar.jpg)
+
 ### Monitor y gráfico
 
 1. Conecta la placa y presiona **Monitor**.
@@ -635,6 +660,30 @@ Si quieres cambiar algo, está en el menú **Archivo**:
 
 ![Código exportado](imagenes/guia/exportar.png)
 
+### Compartir un proyecto
+
+Desde la versión 0.15.0, en **Archivo → Compartir proyecto…**. Guarda el diseño, el circuito, las imágenes y el programa en un solo archivo `.panelglint`.
+
+![Compartir proyecto](imagenes/guia/compartir.jpg)
+
+Si algo de tu código parece una clave, te muestra la línea y la cambia solo en el archivo que vas a mandar. Reconoce las claves más comunes, no todas: revisa tu código antes de compartir.
+
+**Para abrir uno**, usa **Archivo → Abrir…**, haz doble clic en el archivo o arrástralo a la ventana. Queda en una carpeta nueva. PanelGlint no compila ni graba el programa hasta que confirmes que lo leíste: lo escribió otra persona.
+
+### Importar de Wokwi
+
+Desde la versión 0.15.0, en **Archivo → Importar de Wokwi…**.
+
+1. En Wokwi, descarga tu proyecto como `.zip`, o copia su `diagram.json`.
+2. Elígelo en PanelGlint. Verás qué se trajo y qué no antes de crear nada.
+3. Presiona **Crear el proyecto** y abre el **Simulador**.
+
+![Resumen de lo que se trajo de Wokwi](imagenes/guia/importar-wokwi.jpg)
+
+Trae la ESP32 y varias de su familia, Raspberry Pi Pico, Arduino UNO y Nano, y unas 18 piezas. Un programa de Arduino para ESP32 se puede grabar en la placa, pero todavía no se simula. Wokwi es un servicio independiente.
+
+### Actualizar y desinstalar
+
 **Actualizar.** Ve a **Ayuda → Buscar actualizaciones**. La app descarga la versión nueva y se reinicia sola. Tus proyectos no se tocan. Si tu versión es anterior a la 0.7.2, sigue [esta guía](ACTUALIZAR.md).
 
 **Desinstalar.** Copia antes tu carpeta `Proyectos` a otro lugar. Después cierra el programa y borra `Descargas\PanelGlint` y el ícono del escritorio. ESP-IDF queda aparte, en `C:\Espressif`.
@@ -666,6 +715,7 @@ Si quieres cambiar algo, está en el menú **Archivo**:
 | Problema | Qué hacer |
 |---|---|
 | El instalador dice que PanelGlint está abierto | Ciérralo y vuelve a abrir el instalador |
+| Compilar falla y tu carpeta tiene tildes, ñ o paréntesis | Actualiza a la 0.15.0 o más nueva |
 | «No se pudo conectar con GitHub» | Revisa tu internet. En algunas redes de trabajo o estudio está bloqueado |
 | El instalador completo terminó, pero falta ESP-IDF | Abre otra vez el mismo instalador, o usa **Programa → Instalar ESP-IDF** |
 | No aparece la placa | Prueba otro cable USB que sea de datos y otro puerto. Si sigue igual, instala el controlador de su adaptador, normalmente CH340 o CP210x |
