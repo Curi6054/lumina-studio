@@ -61,7 +61,7 @@ Además, los programas en C y C++ ya compilan en carpetas con tildes o eñes.
 | 🎨 **Diseñar** | 27 tipos de objetos para arrastrar, plantillas, temas y paletas, estilos listos, animaciones, íconos, tus imágenes y fuentes con tildes, y acciones sin escribir código. **Play** prueba la pantalla con LVGL real |
 | 💻 **Programar** | C, C++, Arduino y MicroPython con sus herramientas instaladas por la app. También PlatformIO, Rust y Go. Bibliotecas, fragmentos listos, monitor y gráfico en directo |
 | 🔌 **Conectar** | [Sensores y módulos](GUIA.md#sensores-y-módulos): eliges tus piezas y arma el programa. 9 modelos de LCD y 9 tamaños de OLED. Panel en el computador por cable o Wi-Fi 🧪 |
-| 🧪 **Simular** | En 2D y 3D, con 63 modelos propios y un revisor eléctrico que avisa antes de que algo se queme |
+| ⚡ **Simular** | En 2D y 3D, con 63 modelos propios y un revisor eléctrico que avisa antes de que algo se queme |
 | 🎓 **Aprender** | Cinco lecciones, «¿Por qué no funciona?», lista de conexiones para imprimir y [qué es una ESP32](QUE_ES_UNA_ESP32.md), explicado desde cero |
 | 📷 **Cámara** | Video por USB o Wi-Fi, fotos, grabación, mejora de imagen y fotos en la microSD. Control de fluidez 🧪 |
 | 🌐 **Tableros** | [Tu panel en Node-RED](GUIA.md#tu-panel-en-node-red), con código para copiar 🧪 |
