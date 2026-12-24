@@ -1,0 +1,9 @@
+- «No sé qué placa tengo». Conectas la placa y PanelGlint junta las pistas (adaptador USB, chip, memoria y cámara), te sugiere los modelos con su motivo y tú eliges. Leer la placa no borra nada.
+- Cámara y panel por Wi-Fi, sin cable. Configuras la red una vez con el cable puesto; solo tu computador puede entrar. En el panel, para programas nuevos en C y C++.
+- Fotos en la microSD de la placa: guardar, ver, bajar y borrar desde la pestaña Cámara, y una foto cada cierto tiempo aunque el computador esté apagado. Nunca formatea la tarjeta.
+- Pantallas pequeñas: LCD de texto y OLED. Eliges tu modelo, escribes o dibujas lo que quieres mostrar, ves el resultado al instante y PanelGlint te dice dónde va cada cable y crea el programa.
+- Sensores y módulos. Marcas las piezas que tienes (movimiento, temperatura, luz, obstáculos, joystick, relés, servo y más) y PanelGlint elige pines que no chocan, muestra las conexiones y arma un programa que las usa. Con tres proyectos listos.
+- Simulador en 2D y 3D. PanelGlint arma el circuito con las piezas y pantallas pequeñas de tu proyecto; tocas los sensores y ves moverse el servo, los relés y la pantalla. Avisa si algo dañaría una pieza. Corre MicroPython para ESP32 y Raspberry Pi Pico, y programas de Arduino para el UNO y el Nano.
+- Tu panel en Node-RED. Convierte el «Panel en el PC» en un tablero web de Node-RED: copia el código, comparte los datos en vivo dentro de tu computador, o míralo y edítalo sin salir de PanelGlint.
+- Si algo se daña mientras se graba la placa, PanelGlint lo graba de nuevo sin que tengas que hacer nada.
+- Si falla la lectura o el respaldo de una placa, ahora se reinicia sola en vez de quedar detenida.

@@ -1,12 +1,12 @@
 {
-  "version": "0.12.1",
+  "version": "0.13.0",
   "fecha": "2026-12-24",
-  "notas": "- Las placas sin pantalla parten con un programa que ya conversa con el panel en el PC. Crea el proyecto, graba y abre el panel: la temperatura de ejemplo se dibuja sola y el interruptor «motor» enciende el LED. Vale para C, C++, Arduino, MicroPython y PlatformIO.\n- En C y C++, panel_enviar(\"temperatura\", t) manda un dato y panel_leer(dato, valor) lee lo que se toca en el panel.\n- La cámara funciona en más placas. El programa de cámara prueba solo los pines de la ESP32-CAM, la Freenove ESP32-WROVER, la ESP-EYE y dos M5Stack Camera. Antes solo servía la ESP32-CAM. Probada en una Freenove ESP32-WROVER v3.0; si tienes otra, cuéntanos cómo te fue.\n- También acepta cámaras que no comprimen la imagen, como la GC0308. La placa la comprime con un compresor propio y manda siempre la imagen más nueva, para que haya menos retraso.\n- Mejorar imagen, en la pestaña Cámara: el computador quita el ruido del video, lo agranda al doble y le da nitidez, sin cargar a la placa. También sirve para «Foto» y «Grabar video». Se puede apagar.\n- PanelGlint recuerda los ajustes de cada cámara (espejo, tamaño, brillo y los demás) y los repone al conectar, aunque la placa se reinicie o se cargue de nuevo.\n- Conectar la cámara ya no reinicia la placa, así que puede usar la velocidad USB alta. Si llegan imágenes dañadas, baja sola a la siguiente velocidad.\n- En el panel en el PC, los gráficos esperan el primer dato de la placa en vez de partir en cero.",
+  "notas": "- «No sé qué placa tengo». Conectas la placa y PanelGlint junta las pistas (adaptador USB, chip, memoria y cámara), te sugiere los modelos con su motivo y tú eliges. Leer la placa no borra nada.\n- Cámara y panel por Wi-Fi, sin cable. Configuras la red una vez con el cable puesto; solo tu computador puede entrar. En el panel, para programas nuevos en C y C++.\n- Fotos en la microSD de la placa: guardar, ver, bajar y borrar desde la pestaña Cámara, y una foto cada cierto tiempo aunque el computador esté apagado. Nunca formatea la tarjeta.\n- Pantallas pequeñas: LCD de texto y OLED. Eliges tu modelo, escribes o dibujas lo que quieres mostrar, ves el resultado al instante y PanelGlint te dice dónde va cada cable y crea el programa.\n- Sensores y módulos. Marcas las piezas que tienes (movimiento, temperatura, luz, obstáculos, joystick, relés, servo y más) y PanelGlint elige pines que no chocan, muestra las conexiones y arma un programa que las usa. Con tres proyectos listos.\n- Simulador en 2D y 3D. PanelGlint arma el circuito con las piezas y pantallas pequeñas de tu proyecto; tocas los sensores y ves moverse el servo, los relés y la pantalla. Avisa si algo dañaría una pieza. Corre MicroPython para ESP32 y Raspberry Pi Pico, y programas de Arduino para el UNO y el Nano.\n- Tu panel en Node-RED. Convierte el «Panel en el PC» en un tablero web de Node-RED: copia el código, comparte los datos en vivo dentro de tu computador, o míralo y edítalo sin salir de PanelGlint.\n- Si algo se daña mientras se graba la placa, PanelGlint lo graba de nuevo sin que tengas que hacer nada.\n- Si falla la lectura o el respaldo de una placa, ahora se reinicia sola en vez de quedar detenida.",
   "app": {
-    "archivo": "actualizaciones/PanelGlint_0.12.1.actualizacion.gz",
-    "bytes": 13942922,
-    "sha256": "3f6628edeaa5f7360e586f08a1371f9677b8787e55b5578dc5df113f1ab1c7e1",
-    "sha256_gz": "d1d87919c6e2712f52640d7db89a7c7ddf7f8d6ef7a0bd9d1e8088d7352f80a7"
+    "archivo": "actualizaciones/PanelGlint_0.13.0.actualizacion.gz",
+    "bytes": 15248131,
+    "sha256": "108c237ecda72a73e0fca183a3c65658e01d42cd3d1cd4260143165757138b3c",
+    "sha256_gz": "011a69196738f3ed4ac7ead26d54fa9aedab9fa12d41512a391d0f89d3b6fd9c"
   },
   "base": {
     "sha256": "632e5749a807481a6ab8c784701bae6d2d68e7c80d5c4da056cfff8d62eefb6e",
@@ -32,8 +32,8 @@
     },
     {
       "archivo": "CHANGELOG.md",
-      "bytes": 24699,
-      "sha256": "e3f8ed072f2650fafc82b0d9f3e63f5389781a4f3b990a2c4415649f89ab042d",
+      "bytes": 26464,
+      "sha256": "97e4f58fc2cf57aef97a098cc390e102ba1b13dc191945f77b38cc8d04eda644",
       "nombre": "Historial de versiones.md"
     }
   ],
