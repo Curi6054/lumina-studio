@@ -28,6 +28,8 @@ Programa gratis para Windows que sirve para **diseñar** pantallas táctiles con
 
 Cada cambio que haces en el PC aparece en la placa por el cable USB, sin compilar: [verlo funcionando](https://youtu.be/CP1JpSF5cAY) (36 segundos). La placa del video es la Guition JC-ESP32P4-M3-DEV, la única con «En vivo» por ahora.
 
+**[¿Qué es una ESP32?](QUE_ES_UNA_ESP32.md):** si partes de cero, aquí está explicado qué es, sus modelos y en qué se diferencia de Arduino y Raspberry Pi.
+
 **[Guía paso a paso](GUIA.md):** cómo instalarlo, para qué sirve cada herramienta y cómo usarla.
 
 **[Comunidad](#comunidad):** informa un problema, propón una idea o da tu opinión.
