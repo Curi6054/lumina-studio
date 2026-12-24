@@ -378,6 +378,8 @@ La primera vez que entras, la carpeta del código se crea sola junto a tu proyec
 | **Placa** | Identifica, respalda, restaura o borra la placa |
 | **ESP-IDF** | Instala las herramientas para ESP32 y muestra si están listas |
 
+**¿Demora la primera vez?** En C y C++ se compila también todo ESP-IDF, y puede tardar varios minutos. Desde la versión 0.14.0, PanelGlint adelanta ese trabajo mientras escribes, y un proyecto nuevo aprovecha lo que ya compilaste en otros parecidos. Se apaga en **Herramientas**.
+
 Si hay un error, aparece en rojo en **Salida**. Haz clic en él y te lleva a la línea.
 
 > **Grabar reemplaza el programa que tenga la placa.** Si quieres conservarlo, haz antes un respaldo con el botón **Placa**.
@@ -490,6 +492,12 @@ Desde la versión 0.13.0.
 
 Corre programas en MicroPython para ESP32 y Raspberry Pi Pico, y programas de Arduino para el UNO y el Nano. Si tu programa está en otro lenguaje, prueba el circuito con uno equivalente en MicroPython.
 
+En 3D, desde la versión 0.14.0, cada placa y cada pieza tiene su propio modelo: arrastra para girar la mesa y usa la rueda para acercarte.
+
+![Placa ESP32, sensores, joystick, relés y servo del simulador 3D](imagenes/guia/piezas-3d.jpg)
+
+Algunas placas ESP32 muestran los pines ordenados por número, para encontrarlos más fácil. Antes de cablear, guíate por las letras de tu placa.
+
 No simula Wi-Fi, Bluetooth, cámara, microSD ni las pantallas táctiles. Es una ayuda, no una garantía: revisa los cables antes de enchufar.
 
 ### Monitor y gráfico
@@ -578,6 +586,8 @@ Desde la versión 0.13.0. La placa puede quedar en un cargador de celular, lejos
 1. Conéctala una vez con el cable, abre la sección **Wi-Fi** del panel derecho y escribe tu red y su clave. Las placas ESP32 usan redes de 2,4 GHz.
 2. En la barra, cambia **USB** por **Wi-Fi** y presiona **Conectar la cámara**.
 3. Ahora puedes desenchufarla del computador y ponerla en un cargador.
+
+**¿Se ve a saltos?** Desde la versión 0.14.0, en las cámaras que no comprimen la imagen, elige la **Prioridad**: **Equilibrada**, **Fluidez** (más cuadros, menos detalle) o **Calidad**. Necesita el firmware de cámara 1.3.0, que es nuevo y todavía se está probando en placas reales: cuéntanos en el [foro](https://github.com/Curi6054/panelglint/discussions) cómo te fue.
 
 Solo puede entrar el computador con que la configuraste. El video no va cifrado: úsalo en tu propia red. Si vuelves a cargar el firmware de cámara, hay que escribir el Wi-Fi otra vez.
 

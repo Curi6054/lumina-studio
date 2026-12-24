@@ -27,7 +27,16 @@
 | <a href="GUIA.md#panel-en-el-pc-para-placas-sin-pantalla"><img src="imagenes/pagina/tarjeta-panel.webp" alt="¿Sin pantalla? Mira los datos de la placa en el computador y mándale órdenes por USB" width="100%"></a> | <a href="GUIA.md#2-conocer-el-programa"><img src="imagenes/pagina/tarjeta-placas.webp" alt="67 placas y pantallas: ESP32, Arduino, Raspberry Pi, Pico, STM32, Teensy y micro:bit" width="100%"></a> |
 | <a href="GUIA.md#9-cámara-esp32-cam"><img src="imagenes/pagina/tarjeta-camara.png" alt="Cámara por USB: video en directo, fotos y grabación con ESP32-CAM, Freenove WROVER, ESP-EYE y M5Stack Camera" width="100%"></a> | <a href="GUIA.md#8-ver-el-diseño-en-la-placa-en-vivo"><img src="imagenes/pagina/tarjeta-vivo.webp" alt="Cambios en vivo: edita en el PC y míralo al instante en una placa ESP32-P4 real" width="100%"></a> |
 
-### Nuevo en la 0.13.0
+### Nuevo en la 0.14.0
+
+[![Un circuito con siete piezas en el simulador 3D de PanelGlint](imagenes/guia/simulador-3d.jpg)](GUIA.md#simulador-prueba-tu-circuito-sin-quemar-nada)
+
+- **Simulador 3D con piezas de verdad.** 63 modelos propios de placas, sensores, relés, motores y pantallas, con luces y partes que se mueven.
+- **Compilar un proyecto nuevo es más rápido.** Aprovecha lo que ya compilaste en otros proyectos.
+- **Tu trabajo, más protegido.** Pregunta antes de pisar cambios y ofrece copias si un proyecto se daña.
+- **Cámara por Wi-Fi más fluida, en prueba.** Elige entre fluidez y calidad.
+
+### Lo que llegó con la 0.13.0
 
 | | |
 |---|---|

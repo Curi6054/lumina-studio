@@ -1,5 +1,17 @@
 # Historial de versiones
 
+## 0.14.0 (24-12-2026)
+- **Simulador 3D con piezas de verdad.** Las placas, los sensores, los relés, los motores y las pantallas tienen modelos propios hechos en Blender, con sus chips, letras, luces y partes que se mueven. Además, mejor luz y reflejos.
+- **Primera compilación más rápida.** Un proyecto nuevo aprovecha lo que ya compilaste en otros con la misma configuración, y PanelGlint adelanta trabajo en segundo plano (se apaga en Herramientas). Se ve el avance real: «Compilando 430 de 1.050».
+- **Cámara por Wi-Fi más fluida.** En cámaras que no comprimen la imagen, como la GC0308, la placa comprime un cuadro mientras envía el anterior. Control nuevo «Prioridad»: Equilibrada, Fluidez o Calidad. Hay que cargar el firmware de cámara 1.3.0 y volver a configurar el Wi-Fi. Es nuevo y todavía se está probando en placas reales: si algo falla, cuéntalo en el foro.
+- **Tu trabajo, más protegido.** «Sensores y módulos» ya no borra el panel que personalizaste, y Deshacer no quita tus piezas. Si otro programa cambió un archivo, como Arduino IDE o VS Code, PanelGlint pregunta antes de guardar encima. Si un proyecto está dañado, ofrece abrir la última copia buena. Antes de recuperar una versión, guarda lo que tienes ahora.
+- «Más tarde» cancela de verdad la actualización, y PanelGlint no se reinicia si está compilando o grabando. Al cerrar con una tarea en marcha, pregunta antes.
+- Después de crear un programa, una guía muestra el paso siguiente. Si no hay una placa conectada, explica qué revisar. Los errores quedan a la vista hasta que los cierres.
+- Si mueves o renombras la carpeta de un proyecto, vuelve a compilar sin errores.
+- Los proyectos nuevos ya no compilan los ejemplos de LVGL, y si falla la memoria de compilación (ccache) se compila sin ella.
+- El simulador avisa si tu programa de Arduino cambió después de compilarlo.
+- Las ventanas y los menús se manejan mejor con el teclado, un archivo de actualización incompleto se rechaza y hay más mensajes traducidos.
+
 ## 0.13.0 (24-12-2026)
 - **«No sé qué placa tengo».** Conectas la placa y PanelGlint junta las pistas (adaptador USB, chip, memoria y cámara), te sugiere los modelos con su motivo y tú eliges. Leer la placa no borra nada.
 - **Cámara y panel por Wi-Fi, sin cable.** Configuras la red una vez con el cable puesto; solo tu computador puede entrar. En el panel, para programas nuevos en C y C++.

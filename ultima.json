@@ -1,12 +1,12 @@
 {
-  "version": "0.13.0",
+  "version": "0.14.0",
   "fecha": "2026-12-24",
-  "notas": "- «No sé qué placa tengo». Conectas la placa y PanelGlint junta las pistas (adaptador USB, chip, memoria y cámara), te sugiere los modelos con su motivo y tú eliges. Leer la placa no borra nada.\n- Cámara y panel por Wi-Fi, sin cable. Configuras la red una vez con el cable puesto; solo tu computador puede entrar. En el panel, para programas nuevos en C y C++.\n- Fotos en la microSD de la placa: guardar, ver, bajar y borrar desde la pestaña Cámara, y una foto cada cierto tiempo aunque el computador esté apagado. Nunca formatea la tarjeta.\n- Pantallas pequeñas: LCD de texto y OLED. Eliges tu modelo, escribes o dibujas lo que quieres mostrar, ves el resultado al instante y PanelGlint te dice dónde va cada cable y crea el programa.\n- Sensores y módulos. Marcas las piezas que tienes (movimiento, temperatura, luz, obstáculos, joystick, relés, servo y más) y PanelGlint elige pines que no chocan, muestra las conexiones y arma un programa que las usa. Con tres proyectos listos.\n- Simulador en 2D y 3D. PanelGlint arma el circuito con las piezas y pantallas pequeñas de tu proyecto; tocas los sensores y ves moverse el servo, los relés y la pantalla. Avisa si algo dañaría una pieza. Corre MicroPython para ESP32 y Raspberry Pi Pico, y programas de Arduino para el UNO y el Nano.\n- Tu panel en Node-RED. Convierte el «Panel en el PC» en un tablero web de Node-RED: copia el código, comparte los datos en vivo dentro de tu computador, o míralo y edítalo sin salir de PanelGlint.\n- Si algo se daña mientras se graba la placa, PanelGlint lo graba de nuevo sin que tengas que hacer nada.\n- Si falla la lectura o el respaldo de una placa, ahora se reinicia sola en vez de quedar detenida.",
+  "notas": "- Simulador 3D con piezas de verdad. Las placas, los sensores, los relés, los motores y las pantallas tienen modelos propios hechos en Blender, con sus chips, letras, luces y partes que se mueven. Además, mejor luz y reflejos.\n- Primera compilación más rápida. Un proyecto nuevo aprovecha lo que ya compilaste en otros con la misma configuración, y PanelGlint adelanta trabajo en segundo plano (se apaga en Herramientas). Se ve el avance real: «Compilando 430 de 1.050».\n- Cámara por Wi-Fi más fluida. En cámaras que no comprimen la imagen, como la GC0308, la placa comprime un cuadro mientras envía el anterior. Control nuevo «Prioridad»: Equilibrada, Fluidez o Calidad. Hay que cargar el firmware de cámara 1.3.0 y volver a configurar el Wi-Fi. Es nuevo y todavía se está probando en placas reales: si algo falla, cuéntalo en el foro.\n- Tu trabajo, más protegido. «Sensores y módulos» ya no borra el panel que personalizaste, y Deshacer no quita tus piezas. Si otro programa cambió un archivo, como Arduino IDE o VS Code, PanelGlint pregunta antes de guardar encima. Si un proyecto está dañado, ofrece abrir la última copia buena. Antes de recuperar una versión, guarda lo que tienes ahora.\n- «Más tarde» cancela de verdad la actualización, y PanelGlint no se reinicia si está compilando o grabando. Al cerrar con una tarea en marcha, pregunta antes.\n- Después de crear un programa, una guía muestra el paso siguiente. Si no hay una placa conectada, explica qué revisar. Los errores quedan a la vista hasta que los cierres.\n- Si mueves o renombras la carpeta de un proyecto, vuelve a compilar sin errores.\n- Los proyectos nuevos ya no compilan los ejemplos de LVGL, y si falla la memoria de compilación (ccache) se compila sin ella.\n- El simulador avisa si tu programa de Arduino cambió después de compilarlo.\n- Las ventanas y los menús se manejan mejor con el teclado, un archivo de actualización incompleto se rechaza y hay más mensajes traducidos.",
   "app": {
-    "archivo": "actualizaciones/PanelGlint_0.13.0.actualizacion.gz",
-    "bytes": 15248131,
-    "sha256": "108c237ecda72a73e0fca183a3c65658e01d42cd3d1cd4260143165757138b3c",
-    "sha256_gz": "011a69196738f3ed4ac7ead26d54fa9aedab9fa12d41512a391d0f89d3b6fd9c"
+    "archivo": "actualizaciones/PanelGlint_0.14.0.actualizacion.gz",
+    "bytes": 16946869,
+    "sha256": "c35f0ff929320f1b2bcf0df1c82498a7b0346796f31ebf29d06a06afe1c260d8",
+    "sha256_gz": "0b00ee084bfb0e8fd30b0ca2882dd646e40d74ac6ee1b4c3c91c7796bedb690b"
   },
   "base": {
     "sha256": "632e5749a807481a6ab8c784701bae6d2d68e7c80d5c4da056cfff8d62eefb6e",
@@ -32,8 +32,8 @@
     },
     {
       "archivo": "CHANGELOG.md",
-      "bytes": 26464,
-      "sha256": "97e4f58fc2cf57aef97a098cc390e102ba1b13dc191945f77b38cc8d04eda644",
+      "bytes": 28498,
+      "sha256": "3521e9f04d2d9cbbd5f573d6f13e6bc08f834f2d28eb6f417d1535e9f5b07123",
       "nombre": "Historial de versiones.md"
     }
   ],
