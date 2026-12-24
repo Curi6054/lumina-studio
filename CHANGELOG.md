@@ -1,5 +1,9 @@
 # Historial de versiones
 
+## 0.9.3 (23-12-2026)
+- **Cuatro placas Guition nuevas:** JC4880P443 (4,3"), JC1060P470 (7"), JC8012P4A1 (10,1") y ESP32-4848S040 (4"). PanelGlint prepara la pantalla, el táctil y la luz de fondo.
+- En el catálogo dicen **«Falta probarla»**: compilan, pero todavía nadie las ha probado en la placa real. Si tienes una, cuéntanos en el foro cómo te fue.
+
 ## 0.9.2 (23-12-2026)
 - **Cargar en la placa es más seguro:** si la placa no entra en modo de carga, el programa la reinicia y lo intenta de nuevo, hasta tres veces. Sirve para el visor, para «Grabar» y para identificar, respaldar o borrar la placa.
 - **Placas Waveshare ESP32-P4 de 4,3", 5" y 7" (7B) y ESP32-S3 4.3C:** ahora se usa la versión de LVGL que pide cada una.

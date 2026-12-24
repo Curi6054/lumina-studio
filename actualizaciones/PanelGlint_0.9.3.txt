@@ -1,0 +1,2 @@
+- Cuatro placas Guition nuevas: JC4880P443 (4,3"), JC1060P470 (7"), JC8012P4A1 (10,1") y ESP32-4848S040 (4"). PanelGlint prepara la pantalla, el táctil y la luz de fondo.
+- En el catálogo dicen «Falta probarla»: compilan, pero todavía nadie las ha probado en la placa real. Si tienes una, cuéntanos en el foro cómo te fue.

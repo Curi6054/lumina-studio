@@ -55,11 +55,24 @@ En **Ayuda → Buscar actualizaciones**. Desde la 0.7.2 la app descarga la versi
 
 - **Diseño:** botones, gráficos, medidores, animaciones, temas, íconos y fuentes con tildes, con vista previa dibujada por LVGL 9.3.
 - **Programa:** C, C++, Arduino, Python (MicroPython), Rust, Go (TinyGo) y PlatformIO; compilar, grabar y monitor serie con gráfico.
-- **62 placas y pantallas:** ESP32, ESP8266, Arduino, Raspberry Pi, Pico, STM32, Teensy y micro:bit.
+- **66 placas y pantallas:** ESP32, ESP8266, Arduino, Raspberry Pi, Pico, STM32, Teensy y micro:bit.
 - **ESP32-CAM:** video en vivo por USB, fotos y grabación.
 - **Idiomas:** español, inglés, portugués y francés.
 
 La placa probada a fondo es la Guition JC-ESP32P4-M3-DEV. Otras placas y lenguajes todavía se están probando: si algo falla, cuéntalo en la [comunidad](#comunidad).
+
+### ¿Tienes una de estas placas? Ayuda a probarlas
+
+La versión 0.9.3 agrega cuatro placas Guition. Compilan sin errores, pero todavía nadie las ha probado en la placa real:
+
+| Placa | Pantalla | Chip |
+|---|---|---|
+| JC4880P443 | 4,3", 480 × 800 | ESP32-P4 |
+| JC1060P470 | 7", 1024 × 600 | ESP32-P4 |
+| JC8012P4A1 (panel V2) | 10,1", 800 × 1280 | ESP32-P4 |
+| ESP32-4848S040 | 4", 480 × 480 | ESP32-S3 |
+
+Si tienes una, cuéntanos en el [foro](https://github.com/Curi6054/panelglint/discussions) si se ve la imagen y si responde el táctil. Antes, [respalda lo que tenga](GUIA.md#respaldar-una-placa): grabar un programa lo reemplaza.
 
 Más ayuda en la [guía paso a paso](GUIA.md) y en el [historial de versiones](CHANGELOG.md).
 

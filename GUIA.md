@@ -78,7 +78,7 @@ Al abrirlo aparece la pantalla de inicio. Se usa en tres pasos.
    - **Diseñar pantalla:** armas lo que se verá en una pantalla táctil.
    - **Programar código:** escribes el programa de una placa, con o sin pantalla.
    - **Usar la ESP32-CAM:** ves la cámara en directo por USB.
-2. **Placa o pantalla:** presiona **Cambiar** y elige la tuya entre 62.
+2. **Placa o pantalla:** presiona **Cambiar** y elige la tuya entre 66.
 3. **Empezar con:** elige una plantilla, o el lenguaje si vas a programar.
 
 A la derecha quedan tus **proyectos recientes**. El idioma se cambia arriba, al centro, o en el menú **Idioma**: español, inglés, portugués o francés.
@@ -90,6 +90,7 @@ A la derecha quedan tus **proyectos recientes**. El idioma se cambia arriba, al 
 Busca por nombre, fabricante o resolución. Cada placa tiene una etiqueta:
 
 - **Probada:** compilada y probada en la placa real.
+- **Falta probarla:** compila, pero todavía nadie la ha probado en la placa real. Si tienes una, cuéntanos en el [foro](https://github.com/Curi6054/panelglint/discussions) cómo te fue.
 - **Paquete oficial:** la pantalla y el táctil los configura el paquete del fabricante, que se descarga al compilar.
 - **Comunidad:** el paquete lo mantiene la comunidad.
 

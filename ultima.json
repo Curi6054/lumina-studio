@@ -1,12 +1,12 @@
 {
-  "version": "0.9.2",
-  "fecha": "2026-12-23",
-  "notas": "- Cargar en la placa es más seguro: si la placa no entra en modo de carga, el programa la reinicia y lo intenta de nuevo, hasta tres veces. Sirve para el visor, para «Grabar» y para identificar, respaldar o borrar la placa.\n- Placas Waveshare ESP32-P4 de 4,3\", 5\" y 7\" (7B) y ESP32-S3 4.3C: ahora se usa la versión de LVGL que pide cada una.\n- Corregido: en algunas placas Waveshare tu código podía dibujar sin esperar su turno. Los programas que ya creaste se corrigen solos al compilar.\n- Los paquetes de placa quedan en la serie revisada, para que un cambio del fabricante no rompa tu programa.\n- Corregido el nombre del instalador en un mensaje.",
+  "version": "0.9.3",
+  "fecha": "2026-12-24",
+  "notas": "- Cuatro placas Guition nuevas: JC4880P443 (4,3\"), JC1060P470 (7\"), JC8012P4A1 (10,1\") y ESP32-4848S040 (4\"). PanelGlint prepara la pantalla, el táctil y la luz de fondo.\n- En el catálogo dicen «Falta probarla»: compilan, pero todavía nadie las ha probado en la placa real. Si tienes una, cuéntanos en el foro cómo te fue.",
   "app": {
-    "archivo": "actualizaciones/PanelGlint_0.9.2.actualizacion.gz",
-    "bytes": 13864398,
-    "sha256": "d12863ee912582af5a284eb8af0e58c24c0282e2ac7b97237dc5a937d0b43ddc",
-    "sha256_gz": "7bc323922184a11ff9589023b966a9f89691f94dbe171b6f15e53122e5f680da"
+    "archivo": "actualizaciones/PanelGlint_0.9.3.actualizacion.gz",
+    "bytes": 13882969,
+    "sha256": "8388baac27f1160e9a59f9b31286f6949ed3fe11b35987c0b0ecc6c6ec47d7c8",
+    "sha256_gz": "8c46f68e8a5675488e36a243929de9ccc26ae2739a5899d2aecc121565b34b23"
   },
   "base": {
     "sha256": "632e5749a807481a6ab8c784701bae6d2d68e7c80d5c4da056cfff8d62eefb6e",
@@ -26,14 +26,14 @@
   "documentos": [
     {
       "archivo": "Guia.txt",
-      "bytes": 9561,
-      "sha256": "6b10641adf09c9267b5c87a89a05bb843e20247e9965a4939330e790c87f88ac",
+      "bytes": 9744,
+      "sha256": "a76268eed96e3d880bc2c88734d2dd41c2de3d21cee9de497b450f148fabc616",
       "nombre": "LEEME - PanelGlint.txt"
     },
     {
       "archivo": "CHANGELOG.md",
-      "bytes": 20310,
-      "sha256": "1402df56be0b3a9d4b1f1cd526b1c979e2d417f0ef542eb48c4bee6f357ba89b",
+      "bytes": 20671,
+      "sha256": "ad03ca8469d56f917a08cc850a14b2b0f768e68dd47f47a056d5de10e40c9611",
       "nombre": "Historial de versiones.md"
     }
   ],
