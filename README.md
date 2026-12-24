@@ -8,6 +8,14 @@ Programa gratis para Windows que sirve para **diseñar** pantallas táctiles con
 
 [![Crea tu plugin o herramienta y compártelo: entrar a la comunidad](imagenes/comunidad.png)](https://github.com/Curi6054/panelglint-comunidad)
 
+## Lo nuevo
+
+- **¿Tu placa no tiene pantalla?** Diseña un panel y míralo en el computador, con los datos que manda la placa por USB. También puedes mandarle órdenes. [Cómo se hace](GUIA.md#panel-en-el-pc-para-placas-sin-pantalla)
+- **Cámara en más placas:** ESP32-CAM, Freenove ESP32-WROVER, ESP-EYE y M5Stack Camera. PanelGlint busca sola cuál tienes, y el computador limpia y agranda la imagen. [Ver los pasos](GUIA.md#9-cámara-esp32-cam)
+- **La pantalla se actualiza sola** con los datos de tu programa, gráficos incluidos.
+
+![Panel en el PC con los datos de una placa](imagenes/guia/panel_pc.png)
+
 ## Video
 
 [![Ver el video de PanelGlint en YouTube](imagenes/video-panelglint.jpg)](https://youtu.be/xMyPIOxsbZk)
