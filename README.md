@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="imagenes/pagina/portada.png" alt="PanelGlint: diseña la pantalla y programa la placa, todo en un lugar. Gratis para Windows y en español." width="100%">
+  <img src="imagenes/pagina/portada.webp" alt="PanelGlint: diseña la pantalla y programa la placa, todo en un lugar. Gratis para Windows y en español." width="100%">
 </p>
 
 <p align="center">
@@ -23,9 +23,9 @@
 
 | | |
 |---|---|
-| <a href="GUIA.md#3-tu-primera-pantalla"><img src="imagenes/pagina/tarjeta-diseno.png" alt="Diseña sin escribir código: arrastra botones, medidores y gráficos" width="100%"></a> | <a href="GUIA.md#4-tu-primer-programa"><img src="imagenes/pagina/tarjeta-programa.png" alt="Programa y graba en C, Arduino, Python y más" width="100%"></a> |
-| <a href="GUIA.md#panel-en-el-pc-para-placas-sin-pantalla"><img src="imagenes/pagina/tarjeta-panel.png" alt="¿Sin pantalla? Mira los datos de la placa en el computador y mándale órdenes por USB" width="100%"></a> | <a href="GUIA.md#2-conocer-el-programa"><img src="imagenes/pagina/tarjeta-placas.png" alt="67 placas y pantallas: ESP32, Arduino, Raspberry Pi, Pico, STM32, Teensy y micro:bit" width="100%"></a> |
-| <a href="GUIA.md#9-cámara-esp32-cam"><img src="imagenes/pagina/tarjeta-camara.png" alt="Cámara por USB: video en directo, fotos y grabación con ESP32-CAM, Freenove WROVER, ESP-EYE y M5Stack Camera" width="100%"></a> | <a href="GUIA.md#8-ver-el-diseño-en-la-placa-en-vivo"><img src="imagenes/pagina/tarjeta-vivo.png" alt="Cambios en vivo: edita en el PC y míralo al instante en una placa ESP32-P4 real" width="100%"></a> |
+| <a href="GUIA.md#3-tu-primera-pantalla"><img src="imagenes/pagina/tarjeta-diseno.webp" alt="Diseña sin escribir código: arrastra botones, medidores y gráficos" width="100%"></a> | <a href="GUIA.md#4-tu-primer-programa"><img src="imagenes/pagina/tarjeta-programa.webp" alt="Programa y graba en C, Arduino, Python y más" width="100%"></a> |
+| <a href="GUIA.md#panel-en-el-pc-para-placas-sin-pantalla"><img src="imagenes/pagina/tarjeta-panel.webp" alt="¿Sin pantalla? Mira los datos de la placa en el computador y mándale órdenes por USB" width="100%"></a> | <a href="GUIA.md#2-conocer-el-programa"><img src="imagenes/pagina/tarjeta-placas.webp" alt="67 placas y pantallas: ESP32, Arduino, Raspberry Pi, Pico, STM32, Teensy y micro:bit" width="100%"></a> |
+| <a href="GUIA.md#9-cámara-esp32-cam"><img src="imagenes/pagina/tarjeta-camara.png" alt="Cámara por USB: video en directo, fotos y grabación con ESP32-CAM, Freenove WROVER, ESP-EYE y M5Stack Camera" width="100%"></a> | <a href="GUIA.md#8-ver-el-diseño-en-la-placa-en-vivo"><img src="imagenes/pagina/tarjeta-vivo.webp" alt="Cambios en vivo: edita en el PC y míralo al instante en una placa ESP32-P4 real" width="100%"></a> |
 
 También trae animaciones, temas, íconos, fuentes con tildes, plugins y [conexión con Claude](https://github.com/Curi6054/panelglint-comunidad). Está en español, inglés, portugués y francés.
 
