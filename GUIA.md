@@ -499,7 +499,7 @@ No importa: carga el mismo firmware de cámara y PanelGlint la busca.
 2. Cuando la cámara contesta, se queda con esos pines.
 3. Al conectar, en el panel derecho, sección **Conexión**, aparece «Cámara encontrada» con la cámara y la placa.
 
-Si ninguna contesta, puede ser el cable plano, la cámara, o una placa con otros pines. En ese caso, cuéntalo en el [foro](https://github.com/Curi6054/panelglint-comunidad/discussions) con una foto de la placa por los dos lados.
+Si ninguna contesta, puede ser el cable plano, la cámara, o una placa con otros pines. En ese caso, cuéntalo en el [foro](https://github.com/Curi6054/panelglint/discussions) con una foto de la placa por los dos lados.
 
 Está probado en una Freenove ESP32-WROVER v3.0. Las demás usan los pines que publica el fabricante y falta probarlas.
 
