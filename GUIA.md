@@ -4,7 +4,7 @@ Esta guía explica cómo instalar PanelGlint, para qué sirve cada herramienta y
 
 **¿Nunca has usado una placa?** Parte por [qué es una ESP32](QUE_ES_UNA_ESP32.md).
 
-**¿Prefieres verlo?** Aquí está el [video explicativo](https://youtu.be/xMyPIOxsbZk), de 5 minutos, con todas las funciones.
+**¿Prefieres verlo?** Aquí está el [video de toda la app](https://youtu.be/4xSwswV3ZC0), de 5 minutos, dividido en capítulos.
 
 **¿Tienes poco tiempo?** Haz la [instalación](#1-instalar), después [tu primera pantalla](#3-tu-primera-pantalla) y, si tienes una placa, [tu primer programa](#4-tu-primer-programa).
 

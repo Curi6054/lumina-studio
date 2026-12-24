@@ -5,7 +5,7 @@
 <p align="center">
   <a href="#descargar"><img src="imagenes/pagina/boton-descargar.png" alt="Descargar gratis" height="46"></a>&nbsp;
   <a href="GUIA.md"><img src="imagenes/pagina/boton-guia.png" alt="Guía paso a paso" height="46"></a>&nbsp;
-  <a href="https://youtu.be/xMyPIOxsbZk"><img src="imagenes/pagina/boton-video.png" alt="Ver el video" height="46"></a>&nbsp;
+  <a href="https://youtu.be/4xSwswV3ZC0"><img src="imagenes/pagina/boton-video.png" alt="Ver el video" height="46"></a>&nbsp;
   <a href="https://github.com/Curi6054/panelglint/discussions"><img src="imagenes/pagina/boton-foro.png" alt="Entrar al foro" height="46"></a>
 </p>
 
@@ -45,13 +45,13 @@ También trae animaciones, temas, íconos, fuentes con tildes, plugins y [conexi
 
 ## Míralo funcionando
 
-[![Sensores en una ESP32 sin escribir código: video de las novedades de la 0.13.0](imagenes/video-sensores.jpg)](https://youtu.be/3dQlnJDPt08)
+[![Ver el video: toda la app en 5 minutos](imagenes/video-toda-la-app.jpg)](https://youtu.be/4xSwswV3ZC0)
 
-**Lo nuevo de la 0.13.0, en 52 segundos.**
+**Toda la app, en 5 minutos.** Desde elegir la placa hasta ver los sensores funcionando.
 
-| Todas las funciones, en 5 minutos | En una placa real, en 36 segundos |
+| Lo nuevo de la 0.13.0, en 52 segundos | En una placa real, en 36 segundos |
 |---|---|
-| [![Ver el video de PanelGlint en YouTube](imagenes/video-panelglint.jpg)](https://youtu.be/xMyPIOxsbZk) | [![PanelGlint en vivo en una placa ESP32-P4](imagenes/placa-real.jpg)](https://youtu.be/CP1JpSF5cAY) |
+| [![Sensores en una ESP32 sin escribir código: video de las novedades de la 0.13.0](imagenes/video-sensores.jpg)](https://youtu.be/3dQlnJDPt08) | [![PanelGlint en vivo en una placa ESP32-P4](imagenes/placa-real.jpg)](https://youtu.be/CP1JpSF5cAY) |
 
 ## Descargar
 
