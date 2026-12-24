@@ -45,6 +45,10 @@ También trae animaciones, temas, íconos, fuentes con tildes, plugins y [conexi
 
 ## Míralo funcionando
 
+[![Sensores en una ESP32 sin escribir código: video de las novedades de la 0.13.0](imagenes/video-sensores.jpg)](https://youtu.be/3dQlnJDPt08)
+
+**Lo nuevo de la 0.13.0, en 52 segundos.**
+
 | Todas las funciones, en 5 minutos | En una placa real, en 36 segundos |
 |---|---|
 | [![Ver el video de PanelGlint en YouTube](imagenes/video-panelglint.jpg)](https://youtu.be/xMyPIOxsbZk) | [![PanelGlint en vivo en una placa ESP32-P4](imagenes/placa-real.jpg)](https://youtu.be/CP1JpSF5cAY) |
