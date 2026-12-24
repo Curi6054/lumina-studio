@@ -571,6 +571,10 @@ No dejes el flash al máximo mucho rato, porque se calienta.
 
 Desde la versión 0.13.0. La placa puede quedar en un cargador de celular, lejos del computador.
 
+| La placa en un cargador | El video en el computador |
+|---|---|
+| ![La placa con cámara en un cargador de celular](imagenes/guia/camara-cargador.jpg) | ![La cámara en directo por Wi-Fi](imagenes/guia/camara-wifi.png) |
+
 1. Conéctala una vez con el cable, abre la sección **Wi-Fi** del panel derecho y escribe tu red y su clave. Las placas ESP32 usan redes de 2,4 GHz.
 2. En la barra, cambia **USB** por **Wi-Fi** y presiona **Conectar la cámara**.
 3. Ahora puedes desenchufarla del computador y ponerla en un cargador.
