@@ -1,12 +1,12 @@
 {
-  "version": "0.9.3",
+  "version": "0.10.0",
   "fecha": "2026-12-24",
-  "notas": "- Cuatro placas Guition nuevas: JC4880P443 (4,3\"), JC1060P470 (7\"), JC8012P4A1 (10,1\") y ESP32-4848S040 (4\"). PanelGlint prepara la pantalla, el táctil y la luz de fondo.\n- En el catálogo dicen «Falta probarla»: compilan, pero todavía nadie las ha probado en la placa real. Si tienes una, cuéntanos en el foro cómo te fue.",
+  "notas": "- Datos: la pantalla se actualiza sola. En la pestaña nueva «Datos» creas un valor con nombre, como «temperatura», y lo enlazas a un texto, una barra, un medidor, un arco, un deslizador, un interruptor, una casilla o un LED. En tu programa basta una línea: ui_set_temperatura(23.5f);.\n- No hace falta bloquear la pantalla, y se puede cambiar un dato desde cualquier tarea.\n- Si alguien mueve en la placa un deslizador, un arco, un interruptor o una casilla con un dato, los demás objetos enlazados cambian también, y tu programa lee el valor con ui_get_…().\n- Con «Probar» ves el cambio en el editor y en la placa con «En vivo», sin escribir código.\n- Los textos con decimales eligen cuántos mostrar y si usan coma o punto.\n- Corregido: la pantalla podía quedar negra después de grabar. La placa no se reiniciaba sola; ahora el programa parte apenas termina de grabarse.",
   "app": {
-    "archivo": "actualizaciones/PanelGlint_0.9.3.actualizacion.gz",
-    "bytes": 13882969,
-    "sha256": "8388baac27f1160e9a59f9b31286f6949ed3fe11b35987c0b0ecc6c6ec47d7c8",
-    "sha256_gz": "8c46f68e8a5675488e36a243929de9ccc26ae2739a5899d2aecc121565b34b23"
+    "archivo": "actualizaciones/PanelGlint_0.10.0.actualizacion.gz",
+    "bytes": 13887721,
+    "sha256": "2e6a26442ab39423e015ca7f9993ae8543ae6ac9373b082a111e02da523fbc1a",
+    "sha256_gz": "119a9d4d6c7c8812a97210beca4f6290d88f1e1d886b1a775d2a14242e658a2c"
   },
   "base": {
     "sha256": "632e5749a807481a6ab8c784701bae6d2d68e7c80d5c4da056cfff8d62eefb6e",
@@ -32,8 +32,8 @@
     },
     {
       "archivo": "CHANGELOG.md",
-      "bytes": 20671,
-      "sha256": "ad03ca8469d56f917a08cc850a14b2b0f768e68dd47f47a056d5de10e40c9611",
+      "bytes": 21583,
+      "sha256": "06379be82a756683860d16b32a8eb24320e0ece28c17172a5e6ce8e95370810e",
       "nombre": "Historial de versiones.md"
     }
   ],

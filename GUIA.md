@@ -235,6 +235,34 @@ Aquí agregas, duplicas o borras pantallas. La casita marca la **pantalla inicia
 - **Colores del proyecto:** un color que usas en muchos objetos. Si lo cambias aquí, cambia en todos.
 - **Temas:** cada color puede tener un valor distinto por tema, por ejemplo claro y oscuro.
 
+### Datos: la pantalla se actualiza sola
+
+Un **dato** es un valor con nombre, como «temperatura». Lo enlazas a uno o varios objetos y, cuando tu programa lo cambia, la pantalla se actualiza sola. Desde la versión 0.10.0.
+
+![Un dato enlazado a un medidor y a un texto](imagenes/guia/datos.png)
+
+1. Selecciona un objeto y, en el inspector, busca **Dato enlazado → Crear uno nuevo**.
+2. En la pestaña **Datos**, cámbiale el nombre y elige el tipo.
+3. Selecciona otros objetos y enlázalos al mismo dato. En los textos puedes agregar algo antes o después, como « °C».
+4. Mueve **Probar** para ver el cambio, también en la placa con **En vivo**.
+5. Copia la línea que aparece bajo el dato y pégala en tu programa:
+
+```c
+void app_bucle(void)          /* cada 100 ms */
+{
+    float t = leer_sensor();  /* tu función */
+    ui_set_temperatura(t);
+}
+```
+
+| Tipo de dato | Objetos que lo muestran |
+|---|---|
+| Número entero o con decimales | Etiqueta, barra, medidor con aguja, arco y deslizador |
+| Sí o no | Etiqueta, interruptor, casilla y LED |
+| Texto (hasta 63 letras; las que llevan tilde cuentan doble) | Etiqueta |
+
+No hace falta usar `lumina_bloquear()`. Si alguien mueve en la placa un deslizador, un arco, un interruptor o una casilla con un dato, los demás objetos cambian también, y tu programa lee el valor con `ui_get_temperatura()`. Eso no se ve en **Play** ni con **En vivo**: solo con el programa grabado.
+
 ### Inspector
 
 Tiene tres pestañas y siempre muestra el objeto seleccionado.
@@ -323,6 +351,8 @@ Hace falta solo para C y C++ en placas ESP32. La versión completa ya lo trae in
 ![Herramientas de compilación](imagenes/guia/herramientas.png)
 
 ### Cambiar la pantalla desde tu código
+
+La forma más simple son los [datos](#datos-la-pantalla-se-actualiza-sola): una línea por valor y sin bloquear la pantalla. Lo que sigue sirve para todo lo demás.
 
 En C, tu código va en `main/app.c`. Ya trae dos funciones:
 
