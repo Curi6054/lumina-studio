@@ -27,9 +27,15 @@
 | <a href="GUIA.md#panel-en-el-pc-para-placas-sin-pantalla"><img src="imagenes/pagina/tarjeta-panel.webp" alt="¿Sin pantalla? Mira los datos de la placa en el computador y mándale órdenes por USB" width="100%"></a> | <a href="GUIA.md#2-conocer-el-programa"><img src="imagenes/pagina/tarjeta-placas.webp" alt="67 placas y pantallas: ESP32, Arduino, Raspberry Pi, Pico, STM32, Teensy y micro:bit" width="100%"></a> |
 | <a href="GUIA.md#9-cámara-esp32-cam"><img src="imagenes/pagina/tarjeta-camara.png" alt="Cámara por USB: video en directo, fotos y grabación con ESP32-CAM, Freenove WROVER, ESP-EYE y M5Stack Camera" width="100%"></a> | <a href="GUIA.md#8-ver-el-diseño-en-la-placa-en-vivo"><img src="imagenes/pagina/tarjeta-vivo.webp" alt="Cambios en vivo: edita en el PC y míralo al instante en una placa ESP32-P4 real" width="100%"></a> |
 
-### Nuevo en la 0.14.0
+### Pruébalo antes de enchufar: simulador en 2D y 3D
 
-[![Un circuito con siete piezas en el simulador 3D de PanelGlint](imagenes/guia/simulador-3d.jpg)](GUIA.md#simulador-prueba-tu-circuito-sin-quemar-nada)
+| En 2D: mueves el joystick y el servo gira | En 3D: el mismo circuito, con piezas de verdad |
+|---|---|
+| [![Simulador 2D de PanelGlint: el joystick mueve el servo](imagenes/simulador-2d.webp)](GUIA.md#simulador-prueba-tu-circuito-sin-quemar-nada) | [![Simulador 3D de PanelGlint con la ESP32, sensores, relés, joystick y servo](imagenes/simulador-3d.webp)](GUIA.md#simulador-prueba-tu-circuito-sin-quemar-nada) |
+
+Corre tu programa, tocas los sensores y ves qué pasa. Si algo está mal conectado, te avisa y se quema ahí, no en tu mesa. Sirve con MicroPython para ESP32 y Raspberry Pi Pico, y con Arduino para el UNO y el Nano. No necesitas tener las piezas.
+
+### Nuevo en la 0.14.0
 
 - **Simulador 3D con piezas de verdad.** 63 modelos propios de placas, sensores, relés, motores y pantallas, con luces y partes que se mueven.
 - **Compilar un proyecto nuevo es más rápido.** Aprovecha lo que ya compilaste en otros proyectos.
