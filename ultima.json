@@ -1,12 +1,12 @@
 {
-  "version": "0.10.0",
+  "version": "0.12.0",
   "fecha": "2026-12-24",
-  "notas": "- Datos: la pantalla se actualiza sola. En la pestaña nueva «Datos» creas un valor con nombre, como «temperatura», y lo enlazas a un texto, una barra, un medidor, un arco, un deslizador, un interruptor, una casilla o un LED. En tu programa basta una línea: ui_set_temperatura(23.5f);.\n- No hace falta bloquear la pantalla, y se puede cambiar un dato desde cualquier tarea.\n- Si alguien mueve en la placa un deslizador, un arco, un interruptor o una casilla con un dato, los demás objetos enlazados cambian también, y tu programa lee el valor con ui_get_…().\n- Con «Probar» ves el cambio en el editor y en la placa con «En vivo», sin escribir código.\n- Los textos con decimales eligen cuántos mostrar y si usan coma o punto.\n- Corregido: la pantalla podía quedar negra después de grabar. La placa no se reiniciaba sola; ahora el programa parte apenas termina de grabarse.",
+  "notas": "- Panel en el PC, para placas sin pantalla. Diseñas un panel y lo ves en tu computador con los datos que manda la placa por USB. No usa internet.\n- La placa solo escribe temperatura:23.5. Sirve con Arduino, ESP-IDF, MicroPython o cualquier otro lenguaje, y «Qué escribir en la placa» trae ejemplos para copiar.\n- También funciona al revés: un botón o un deslizador del panel le manda su valor a la placa.\n- Si la placa manda un dato que no está en tu panel, PanelGlint te ofrece crearlo.\n- Si se suelta el cable, el panel se vuelve a conectar solo.\n\nAdemás, de la 0.11.0:\n- Gráficos que se dibujan solos. Enlaza un dato a cada serie y elige cada cuánto se agrega un punto.\n- Más objetos con datos: desplegable, rodillo, selector numérico y área de texto. Lo que la persona escribe o elige lo lee tu programa con ui_get_…().\n- Botones que cambian datos sin programar: en los eventos, la acción nueva «Cambiar un dato» pone un valor, suma, resta o alterna entre sí y no.\n- Play y «En vivo» responden: al tocar un objeto enlazado cambian también los demás. Para verlo en la placa hay que cargar el visor nuevo.\n- Claude puede crear y enlazar datos con la herramienta «PanelGlint para Claude».\n- Los gráficos tienen la opción «Marcar puntos»: apágala cuando haya muchos.\n- Corregido: el teclado no aparecía en la placa. En el código generado quedaba fuera de la pantalla.\n- Corregido: en la vista rápida, los textos usaban otra letra, y las barras y los deslizadores verticales se veían horizontales.",
   "app": {
-    "archivo": "actualizaciones/PanelGlint_0.10.0.actualizacion.gz",
-    "bytes": 13887721,
-    "sha256": "2e6a26442ab39423e015ca7f9993ae8543ae6ac9373b082a111e02da523fbc1a",
-    "sha256_gz": "119a9d4d6c7c8812a97210beca4f6290d88f1e1d886b1a775d2a14242e658a2c"
+    "archivo": "actualizaciones/PanelGlint_0.12.0.actualizacion.gz",
+    "bytes": 13917944,
+    "sha256": "71bcf41210ad58deae19ee5b4a179e5ef04ecf73b4f09638e30371f555ea81e4",
+    "sha256_gz": "5ac64d1ad0266a3d6ad6d7ddc4e5b718afd27364241576e649a265800a576160"
   },
   "base": {
     "sha256": "632e5749a807481a6ab8c784701bae6d2d68e7c80d5c4da056cfff8d62eefb6e",
@@ -32,8 +32,8 @@
     },
     {
       "archivo": "CHANGELOG.md",
-      "bytes": 21596,
-      "sha256": "2e0b9a4aed4d2b7bde7c6aa0b92befad4247369a6e6eeb177bd657ad84b105fb",
+      "bytes": 23188,
+      "sha256": "c4c9f61772c07d8235726ddf304d10447e6b6ec7380c932fc07323f3b9391781",
       "nombre": "Historial de versiones.md"
     }
   ],

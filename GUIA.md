@@ -257,11 +257,45 @@ void app_bucle(void)          /* cada 100 ms */
 
 | Tipo de dato | Objetos que lo muestran |
 |---|---|
-| Número entero o con decimales | Etiqueta, barra, medidor con aguja, arco y deslizador |
+| Número entero o con decimales | Etiqueta, barra, medidor con aguja, arco, deslizador, selector numérico y gráfico |
+| Número entero | También desplegable y rodillo: el número es la opción elegida, desde 0 |
 | Sí o no | Etiqueta, interruptor, casilla y LED |
-| Texto (hasta 63 letras; las que llevan tilde cuentan doble) | Etiqueta |
+| Texto (hasta 63 letras; las que llevan tilde cuentan doble) | Etiqueta y área de texto |
 
-No hace falta usar `lumina_bloquear()`. Si alguien mueve en la placa un deslizador, un arco, un interruptor o una casilla con un dato, los demás objetos cambian también, y tu programa lee el valor con `ui_get_temperatura()`. Eso no se ve en **Play** ni con **En vivo**: solo con el programa grabado.
+No hace falta usar `lumina_bloquear()`. Si alguien mueve un deslizador, elige una opción o escribe en un área de texto con un dato, los demás objetos cambian también. Tu programa lee el valor con `ui_get_temperatura()`. Para un texto, le pasas dónde guardarlo:
+
+```c
+char nombre[64];
+if (ui_get_operador(nombre, sizeof(nombre))) printf("%s\n", nombre);
+```
+
+Todo eso también funciona en **Play** y con **En vivo**. En la placa necesitas el visor 0.6.0: si tienes uno anterior, la app te avisa para que lo actualices.
+
+**Gráficos.** Selecciona el gráfico y, en **Dato enlazado**, elige un dato para cada serie. En **Cada (ms)** decides cada cuánto se agrega un punto. Con 60 puntos y 1000 ms, por ejemplo, muestra el último minuto. Si son muchos puntos, apaga **Marcar puntos** para ver solo la línea.
+
+**Botones que cambian un dato.** En **Eventos**, agrega la acción **Cambiar un dato**. Puede poner un valor, sumar o restar, o alternar entre sí y no. Así haces un botón «+10» o «Marcha / Paro» sin escribir código.
+
+### Panel en el PC, para placas sin pantalla
+
+Si tu placa no tiene pantalla, el panel se ve en el computador. Los datos llegan por el cable USB, sin internet. Desde la versión 0.12.0.
+
+![Un panel en el computador con los datos de la placa](imagenes/guia/panel_pc.png)
+
+1. Crea un proyecto y elige tu placa, por ejemplo «ESP32 DevKit».
+2. Presiona la pestaña **Panel en el PC**. Aparece un panel de ejemplo ya armado, que puedes cambiar como cualquier diseño.
+3. En tu programa, escribe por USB el nombre del dato, dos puntos y el valor. Puedes mandar varios en una línea:
+
+```
+temperatura:23.5,humedad:40
+```
+
+4. Presiona **Abrir panel** y elige el puerto. La velocidad debe ser la misma que usa tu programa.
+
+Lo que mueves en el panel le llega a la placa igual, por ejemplo `motor:1`. En **Qué escribir en la placa** hay ejemplos para copiar en Arduino, C y MicroPython.
+
+Si la placa manda un dato que no está en tu panel, aparece un botón para crearlo. Si se suelta el cable, el panel se vuelve a conectar solo.
+
+Con una placa que sí tiene pantalla, ábrelo desde **Herramientas → Panel en el PC**.
 
 ### Inspector
 

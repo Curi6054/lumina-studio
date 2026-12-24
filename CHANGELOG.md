@@ -1,5 +1,22 @@
 # Historial de versiones
 
+## 0.12.0 (23-12-2026)
+- **Panel en el PC, para placas sin pantalla.** Diseñas un panel y lo ves en tu computador con los datos que manda la placa por USB. No usa internet.
+- La placa solo escribe `temperatura:23.5`. Sirve con Arduino, ESP-IDF, MicroPython o cualquier otro lenguaje, y «Qué escribir en la placa» trae ejemplos para copiar.
+- También funciona al revés: un botón o un deslizador del panel le manda su valor a la placa.
+- Si la placa manda un dato que no está en tu panel, PanelGlint te ofrece crearlo.
+- Si se suelta el cable, el panel se vuelve a conectar solo.
+
+## 0.11.0 (23-12-2026)
+- **Gráficos que se dibujan solos.** Enlaza un dato a cada serie y elige cada cuánto se agrega un punto.
+- **Más objetos con datos:** desplegable, rodillo, selector numérico y área de texto. Lo que la persona escribe o elige lo lee tu programa con `ui_get_…()`.
+- **Botones que cambian datos sin programar:** en los eventos, la acción nueva «Cambiar un dato» pone un valor, suma, resta o alterna entre sí y no.
+- **Play y «En vivo» responden:** al tocar un objeto enlazado cambian también los demás. Para verlo en la placa hay que cargar el visor nuevo.
+- **Claude puede crear y enlazar datos** con la herramienta «PanelGlint para Claude».
+- Los gráficos tienen la opción «Marcar puntos»: apágala cuando haya muchos.
+- **Corregido: el teclado no aparecía en la placa.** En el código generado quedaba fuera de la pantalla.
+- **Corregido:** en la vista rápida, los textos usaban otra letra, y las barras y los deslizadores verticales se veían horizontales.
+
 ## 0.10.0 (23-12-2026)
 - **Datos: la pantalla se actualiza sola.** En la pestaña nueva «Datos» creas un valor con nombre, como «temperatura», y lo enlazas a un texto, una barra, un medidor, un arco, un deslizador, un interruptor, una casilla o un LED. En tu programa basta una línea: `ui_set_temperatura(23.5f);`.
 - No hace falta bloquear la pantalla, y se puede cambiar un dato desde cualquier tarea.

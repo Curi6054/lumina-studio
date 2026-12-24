@@ -54,7 +54,8 @@ En **Ayuda → Buscar actualizaciones**. Desde la 0.7.2 la app descarga la versi
 ## Qué hace
 
 - **Diseño:** botones, gráficos, medidores, animaciones, temas, íconos y fuentes con tildes, con vista previa dibujada por LVGL 9.3.
-- **Datos:** enlaza un valor de tu programa a un texto, una barra o un medidor, y la pantalla se actualiza sola.
+- **Datos:** enlaza un valor de tu programa a un texto, un medidor o un gráfico, y la pantalla se actualiza sola.
+- **Panel en el PC:** ¿tu placa no tiene pantalla? Mira sus datos y mándale órdenes desde el computador, por USB.
 - **Programa:** C, C++, Arduino, Python (MicroPython), Rust, Go (TinyGo) y PlatformIO; compilar, grabar y monitor serie con gráfico.
 - **66 placas y pantallas:** ESP32, ESP8266, Arduino, Raspberry Pi, Pico, STM32, Teensy y micro:bit.
 - **ESP32-CAM:** video en vivo por USB, fotos y grabación.
