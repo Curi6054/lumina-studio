@@ -57,8 +57,8 @@ En **Ayuda → Buscar actualizaciones**. Desde la 0.7.2 la app descarga la versi
 - **Datos:** enlaza un valor de tu programa a un texto, un medidor o un gráfico, y la pantalla se actualiza sola.
 - **Panel en el PC:** ¿tu placa no tiene pantalla? Mira sus datos y mándale órdenes desde el computador, por USB.
 - **Programa:** C, C++, Arduino, Python (MicroPython), Rust, Go (TinyGo) y PlatformIO; compilar, grabar y monitor serie con gráfico.
-- **66 placas y pantallas:** ESP32, ESP8266, Arduino, Raspberry Pi, Pico, STM32, Teensy y micro:bit.
-- **ESP32-CAM:** video en vivo por USB, fotos y grabación.
+- **67 placas y pantallas:** ESP32, ESP8266, Arduino, Raspberry Pi, Pico, STM32, Teensy y micro:bit.
+- **Cámara:** video en vivo por USB con la ESP32-CAM, la Freenove ESP32-WROVER y otras, con fotos, grabación y mejora de imagen en el PC.
 - **Idiomas:** español, inglés, portugués y francés.
 
 La placa probada a fondo es la Guition JC-ESP32P4-M3-DEV. Otras placas y lenguajes todavía se están probando: si algo falla, cuéntalo en la [comunidad](#comunidad).

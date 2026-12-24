@@ -283,13 +283,16 @@ Si tu placa no tiene pantalla, el panel se ve en el computador. Los datos llegan
 
 1. Crea un proyecto y elige tu placa, por ejemplo «ESP32 DevKit».
 2. Presiona la pestaña **Panel en el PC**. Aparece un panel de ejemplo ya armado, que puedes cambiar como cualquier diseño.
-3. En tu programa, escribe por USB el nombre del dato, dos puntos y el valor. Puedes mandar varios en una línea:
+3. En la pestaña **Programa**, presiona **Compilar y grabar**. El programa de ejemplo ya conversa con el panel (desde la 0.12.1).
+4. Vuelve a **Panel en el PC** y presiona **Abrir panel**. La temperatura inventada se dibuja sola, y el interruptor «motor» enciende el LED de la placa.
+
+Para mandar tus propios datos, escribe por USB el nombre del dato, dos puntos y el valor. Puedes mandar varios en una línea:
 
 ```
 temperatura:23.5,humedad:40
 ```
 
-4. Presiona **Abrir panel** y elige el puerto. La velocidad debe ser la misma que usa tu programa.
+La velocidad del panel debe ser la misma que usa tu programa.
 
 Lo que mueves en el panel le llega a la placa igual, por ejemplo `motor:1`. En **Qué escribir en la placa** hay ejemplos para copiar en Arduino, C y MicroPython.
 
@@ -466,7 +469,7 @@ Las funciones que escribes en C no corren en vivo.
 ![Pestaña Cámara](imagenes/guia/camara-inicio.png)
 
 1. En el inicio elige **Usar la ESP32-CAM** y presiona **Abrir la cámara**.
-2. Encaja la cámara en su base USB y conéctala al PC.
+2. Conecta la placa al PC. La ESP32-CAM necesita su base USB; otras, como la Freenove ESP32-WROVER, traen el USB en la misma placa.
 3. La primera vez, presiona **Cargar firmware de cámara**. Reemplaza el programa que tenga.
 4. Presiona **Conectar la cámara**. El video viaja por el cable, sin Wi-Fi ni internet.
 
@@ -476,11 +479,33 @@ Las funciones que escribes en C no corren en vivo.
 | **Foto en alta** | Toma una foto a 1600 × 1200 |
 | **Grabar video** | Graba hasta que presiones **Detener** |
 
+**Mejorar imagen.** El computador quita el ruido del video, lo agranda al doble y le da nitidez. La placa no trabaja más. Elige **Suave**, **Fuerte** o **Apagado**. Sirve para **Foto** y **Grabar video**, no para **Foto en alta**. No inventa detalles: limpia y afina lo que llega.
+
+**Los ajustes se recuerdan.** El espejo, el tamaño, el brillo y los demás vuelven solos cada vez que conectas la misma cámara.
+
 - **¿Se ve lento?** Baja el tamaño a 320 × 240 o sube la compresión.
+- **¿La imagen sale como en un espejo o de cabeza?** Marca **Espejo** o **Al revés**, en «Orientación».
+- **¿Va a menos de 10 cuadros por segundo?** Algunas cámaras, como la GC0308, no comprimen la imagen y lo hace la placa. Con poca luz también van más lento. En esas cámaras el tamaño máximo es 640 × 480.
 - **¿No entra en modo de carga?** Mantén presionado IO0, presiona RST y suelta IO0.
 - **¿No aparece la imagen?** Desconecta el USB, abre el seguro negro del conector, mete bien el cable plano y cierra el seguro.
 
 No dejes el flash al máximo mucho rato, porque se calienta.
+
+### No sé qué placa con cámara tengo
+
+No importa: carga el mismo firmware de cámara y PanelGlint la busca.
+
+1. El firmware prueba, uno por uno, los pines de cada placa que conoce: **ESP32-CAM (AI-Thinker)**, **Freenove ESP32-WROVER**, **ESP-EYE** y dos **M5Stack Camera**.
+2. Cuando la cámara contesta, se queda con esos pines.
+3. Al conectar, en el panel derecho, sección **Conexión**, aparece «Cámara encontrada» con la cámara y la placa.
+
+Si ninguna contesta, puede ser el cable plano, la cámara, o una placa con otros pines. En ese caso, cuéntalo en el [foro](https://github.com/Curi6054/panelglint-comunidad/discussions) con una foto de la placa por los dos lados.
+
+Está probado en una Freenove ESP32-WROVER v3.0. Las demás usan los pines que publica el fabricante y falta probarlas.
+
+**¿Y si la placa no tiene cámara?** En **Programa → Placa → Identificar la placa** ves el chip, la memoria y otros datos. El modelo exacto no viene guardado en la placa: dos marcas pueden usar el mismo chip con los pines conectados de otra forma. Mira el nombre impreso en la placa y búscalo en el catálogo.
+
+**Lo que viene:** PanelGlint juntará esas pistas (el chip, la memoria, el adaptador USB y la cámara que contesta), te sugerirá qué placa es y tú confirmas.
 
 ---
 

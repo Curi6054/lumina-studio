@@ -1,5 +1,15 @@
 # Historial de versiones
 
+## 0.12.1 (24-12-2026)
+- **Las placas sin pantalla parten con un programa que ya conversa con el panel en el PC.** Crea el proyecto, graba y abre el panel: la temperatura de ejemplo se dibuja sola y el interruptor «motor» enciende el LED. Vale para C, C++, Arduino, MicroPython y PlatformIO.
+- En C y C++, `panel_enviar("temperatura", t)` manda un dato y `panel_leer(dato, valor)` lee lo que se toca en el panel.
+- **La cámara funciona en más placas.** El programa de cámara prueba solo los pines de la ESP32-CAM, la Freenove ESP32-WROVER, la ESP-EYE y dos M5Stack Camera. Antes solo servía la ESP32-CAM. Probada en una Freenove ESP32-WROVER v3.0; si tienes otra, cuéntanos cómo te fue.
+- También acepta cámaras que no comprimen la imagen, como la GC0308. La placa la comprime con un compresor propio y manda siempre la imagen más nueva, para que haya menos retraso.
+- **Mejorar imagen**, en la pestaña Cámara: el computador quita el ruido del video, lo agranda al doble y le da nitidez, sin cargar a la placa. También sirve para «Foto» y «Grabar video». Se puede apagar.
+- PanelGlint recuerda los ajustes de cada cámara (espejo, tamaño, brillo y los demás) y los repone al conectar, aunque la placa se reinicie o se cargue de nuevo.
+- Conectar la cámara ya no reinicia la placa, así que puede usar la velocidad USB alta. Si llegan imágenes dañadas, baja sola a la siguiente velocidad.
+- En el panel en el PC, los gráficos esperan el primer dato de la placa en vez de partir en cero.
+
 ## 0.12.0 (23-12-2026)
 - **Panel en el PC, para placas sin pantalla.** Diseñas un panel y lo ves en tu computador con los datos que manda la placa por USB. No usa internet.
 - La placa solo escribe `temperatura:23.5`. Sirve con Arduino, ESP-IDF, MicroPython o cualquier otro lenguaje, y «Qué escribir en la placa» trae ejemplos para copiar.
