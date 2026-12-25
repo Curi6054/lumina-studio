@@ -490,7 +490,13 @@ Desde la versión 0.13.0.
 2. Presiona **Simular** y usa el joystick, los botones y los sensores: verás moverse el servo, encender los LED y cambiar la pantalla.
 3. El revisor te avisa si algo dañaría una pieza y cómo arreglarlo.
 
-Corre programas en MicroPython para ESP32 y Raspberry Pi Pico, y programas de Arduino para el UNO y el Nano. Si tu programa está en otro lenguaje, prueba el circuito con uno equivalente en MicroPython.
+Corre programas en MicroPython para ESP32 y Raspberry Pi Pico. Desde la versión 0.15.1 también corre los de Arduino para ESP32, UNO, Nano y Pico, sin compilarlos ni instalar nada: elige **Mi programa** y presiona **Simular**.
+
+![Un programa de Arduino en la ESP32 del simulador](imagenes/guia/arduino-esp32.jpg)
+
+Incluye las bibliotecas más usadas: DHT, Servo, LCD I2C, OLED de Adafruit, U8g2, EEPROM, Preferences y más. Si hay un error, te dice cuál es y en qué línea. Todavía no corre programas con tareas de FreeRTOS, sueño profundo o bibliotecas como TFT_eSPI, SD o Keypad: en esos casos te avisa. Que un programa funcione aquí no asegura que compile en la placa.
+
+Si tu programa está en otro lenguaje, prueba el circuito con uno equivalente en MicroPython.
 
 En 3D, desde la versión 0.14.0, cada placa y cada pieza tiene su propio modelo: arrastra para girar la mesa y usa la rueda para acercarte.
 
@@ -499,6 +505,21 @@ En 3D, desde la versión 0.14.0, cada placa y cada pieza tiene su propio modelo:
 Algunas placas ESP32 muestran los pines ordenados por número, para encontrarlos más fácil. Antes de cablear, guíate por las letras de tu placa.
 
 No simula Wi-Fi, Bluetooth, cámara, microSD ni las pantallas táctiles. Es una ayuda, no una garantía: revisa los cables antes de enchufar.
+
+### Protoboard y cables ordenados
+
+Desde la versión 0.15.1. La protoboard es la base con hoyos donde se enchufan las piezas sin soldar. Tus piezas llegan puestas en una, con la energía y la tierra marcadas, y los cables se acomodan solos.
+
+| En 2D | En 3D |
+|---|---|
+| ![Circuito en protoboard en 2D](imagenes/guia/protoboard-2d.jpg) | ![Circuito en protoboard en 3D](imagenes/guia/protoboard-3d.jpg) |
+
+- **Los 5 hoyos de cada columna están unidos por dentro.** Lo que enchufas en la misma columna queda conectado. Pasa el mouse por un hoyo y verás cuáles son.
+- **Las líneas largas son los rieles:** reparten la energía (+) y la tierra (GND).
+- **¿A dónde va este cable?** Pasa el mouse por un cable o una pieza y se ilumina el camino. Con la tecla **C** los recorres uno por uno.
+- **Ordenar** acomoda los cables, y **Ordenar en protoboard** también las piezas. Las conexiones no cambian y puedes deshacer con Ctrl + Z.
+
+![El camino de los cables de un sensor](imagenes/guia/cable-a-donde-va.jpg)
 
 ### Lecciones: aprende desde cero
 
@@ -521,7 +542,7 @@ En el simulador, presiona **¿Por qué no funciona?**. Te muestra una causa a la
 
 ![El cable y el programa no usan el mismo pin](imagenes/guia/por-que-no-funciona.jpg)
 
-**Lista antes de enchufar** te entrega todas las conexiones, pin por pin, para imprimirlas o copiarlas.
+**Lista antes de enchufar** te entrega todas las conexiones, con la fila y la columna de la protoboard, para imprimirlas o copiarlas.
 
 ![Lista antes de enchufar](imagenes/guia/lista-antes-de-enchufar.jpg)
 
@@ -670,17 +691,31 @@ Si algo de tu código parece una clave, te muestra la línea y la cambia solo en
 
 **Para abrir uno**, usa **Archivo → Abrir…**, haz doble clic en el archivo o arrástralo a la ventana. Queda en una carpeta nueva. PanelGlint no compila ni graba el programa hasta que confirmes que lo leíste: lo escribió otra persona.
 
-### Importar de Wokwi
+### Importar de otros programas
 
-Desde la versión 0.15.0, en **Archivo → Importar de Wokwi…**.
+Presiona **Importar…** en el inicio o en el menú **Archivo**, o arrastra el archivo a la ventana. PanelGlint reconoce de qué programa viene. Wokwi, desde la versión 0.15.0; los demás, desde la 0.15.1.
 
-1. En Wokwi, descarga tu proyecto como `.zip`, o copia su `diagram.json`.
-2. Elígelo en PanelGlint. Verás qué se trajo y qué no antes de crear nada.
-3. Presiona **Crear el proyecto** y abre el **Simulador**.
+| Programa | Qué archivo elegir | Qué llega |
+|---|---|---|
+| Wokwi | el `.zip` del proyecto, o su `diagram.json` | circuito y programa; con el `diagram.json` solo, el circuito |
+| Velxio | el `.vlx` | circuito y programa |
+| Fritzing | el `.fzz` | lo dibujado en la vista de protoboard, y el programa si lo guardaste ahí |
+| Tinkercad | el `.brd` y el `.ino`, juntos | piezas, conexiones y código, pero no el orden del dibujo |
+| Arduino IDE | el `.ino`, o la carpeta del programa | el programa |
+| MicroPython | el `.py` | el programa |
+| PlatformIO | el `platformio.ini`, o la carpeta del proyecto | el programa y su placa |
+| EEZ Studio | el `.eez-project` | las pantallas LVGL |
+| SquareLine Studio | el `.spj`, dentro de su carpeta | las pantallas LVGL, con sus imágenes y fuentes |
+
+1. Elige el archivo. Antes de crear nada, verás qué se trajo y qué no.
+2. Presiona **Crear el proyecto**.
+3. Abre el **Simulador** para ver el circuito.
 
 ![Resumen de lo que se trajo de Wokwi](imagenes/guia/importar-wokwi.jpg)
 
-Trae la ESP32 y varias de su familia, Raspberry Pi Pico, Arduino UNO y Nano, y unas 18 piezas. Un programa de Arduino para ESP32 se puede grabar en la placa, pero todavía no se simula. Wokwi es un servicio independiente.
+Con un programa suelto de Arduino o MicroPython, PanelGlint puede armar el circuito si entiende todos sus pines. Compáralo con el tuyo antes de conectar. No todas las piezas de esos programas existen aquí: las que faltan aparecen en la lista.
+
+Es una función nueva: si un archivo no llega bien, cuéntalo en el [foro](https://github.com/Curi6054/panelglint/discussions). Esos programas son independientes de PanelGlint, y sus nombres pertenecen a sus dueños.
 
 ### Actualizar y desinstalar
 

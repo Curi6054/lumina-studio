@@ -33,7 +33,15 @@
 |---|---|
 | [![Simulador 2D de PanelGlint: el joystick mueve el servo](imagenes/simulador-2d.webp)](GUIA.md#simulador-prueba-tu-circuito-sin-quemar-nada) | [![Simulador 3D de PanelGlint con la ESP32, sensores, relés, joystick y servo](imagenes/simulador-3d.webp)](GUIA.md#simulador-prueba-tu-circuito-sin-quemar-nada) |
 
-Corre tu programa, tocas los sensores y ves qué pasa. Si algo está mal conectado, te avisa y se quema ahí, no en tu mesa. Sirve con MicroPython para ESP32 y Raspberry Pi Pico, y con Arduino para el UNO y el Nano. No necesitas tener las piezas.
+Corre tu programa, tocas los sensores y ves qué pasa. Si algo está mal conectado, te avisa y se quema ahí, no en tu mesa. Corre programas de **Arduino** y **MicroPython** para ESP32 y Raspberry Pi Pico, y de Arduino para el UNO y el Nano, sin compilar ni instalar nada. No necesitas tener las piezas.
+
+### Del enredo al orden
+
+Las piezas llegan puestas en una protoboard y los cables se acomodan solos. Pasa el mouse por uno y te dice a dónde va.
+
+[![Los cables del simulador en 2D, antes y ahora](imagenes/guia/cables-2d.jpg)](GUIA.md#protoboard-y-cables-ordenados)
+
+[![Los cables del simulador en 3D, antes y ahora](imagenes/guia/cables-3d.jpg)](GUIA.md#protoboard-y-cables-ordenados)
 
 ### 🎓 ¿Nunca has usado una placa? Aprende con las lecciones
 
@@ -41,16 +49,16 @@ Corre tu programa, tocas los sensores y ves qué pasa. Si algo está mal conecta
 
 Cinco circuitos paso a paso, desde encender un LED hasta una alarma de movimiento. **Revisar** mira tu circuito y te dice qué falta. No necesitas comprar nada para empezar.
 
-### Nuevo en la 0.15.0
+### Nuevo en la 0.15.1
 
 | | |
 |---|---|
-| [![Botón «¿Por qué no funciona?»](imagenes/guia/por-que-no-funciona.jpg)](GUIA.md#por-qué-no-funciona) | [![Alarma de movimiento en 3D](imagenes/guia/leccion-alarma.jpg)](GUIA.md#lecciones-aprende-desde-cero) |
-| **[«¿Por qué no funciona?»](GUIA.md#por-qué-no-funciona).** Te dice qué revisar primero y te lo muestra en el circuito. | **[Cinco lecciones](GUIA.md#lecciones-aprende-desde-cero).** Desde un LED hasta una alarma. |
-| [![Compartir un proyecto](imagenes/guia/compartir.jpg)](GUIA.md#compartir-un-proyecto) | [![Importar de Wokwi](imagenes/guia/importar-wokwi.jpg)](GUIA.md#importar-de-wokwi) |
-| **[Comparte tu proyecto](GUIA.md#compartir-un-proyecto).** Todo en un archivo. Busca las claves y las quita antes de guardarlo. | **[Trae tus proyectos de Wokwi](GUIA.md#importar-de-wokwi).** Con sus piezas, cables y colores. |
+| [![Un programa de Arduino moviendo un servo y un relé en la ESP32 del simulador](imagenes/guia/arduino-esp32.jpg)](GUIA.md#simulador-prueba-tu-circuito-sin-quemar-nada) | [![Los programas desde los que se puede importar](imagenes/guia/importar.jpg)](GUIA.md#importar-de-otros-programas) |
+| **[Arduino en la ESP32](GUIA.md#simulador-prueba-tu-circuito-sin-quemar-nada)** 🧪 **.** Presionas Simular y corre. Los errores salen en palabras simples, con su línea. | **[Trae tus proyectos](GUIA.md#importar-de-otros-programas)** 🧪 **.** De Wokwi, Velxio, Fritzing, Tinkercad, Arduino, PlatformIO, EEZ Studio y SquareLine Studio. |
+| [![Al pasar el mouse, la app muestra a dónde va cada cable](imagenes/guia/cable-a-donde-va.jpg)](GUIA.md#protoboard-y-cables-ordenados) | [![Circuito en protoboard, en 3D](imagenes/guia/protoboard-3d.jpg)](GUIA.md#protoboard-y-cables-ordenados) |
+| **[¿A dónde va este cable?](GUIA.md#protoboard-y-cables-ordenados)** Pasa el mouse y se ilumina el camino completo. | **[Aprende a usar la protoboard](GUIA.md#protoboard-y-cables-ordenados).** En 2D, en 3D y desde la primera lección. |
 
-Además, los programas en C y C++ ya compilan en carpetas con tildes o eñes.
+También puedes [compartir un proyecto en un solo archivo](GUIA.md#compartir-un-proyecto) y preguntar [«¿Por qué no funciona?»](GUIA.md#por-qué-no-funciona) cuando algo falla.
 
 ## Todo lo que trae
 
@@ -61,11 +69,11 @@ Además, los programas en C y C++ ya compilan en carpetas con tildes o eñes.
 | 🎨 **Diseñar** | 27 tipos de objetos para arrastrar, plantillas, temas y paletas, estilos listos, animaciones, íconos, tus imágenes y fuentes con tildes, y acciones sin escribir código. **Play** prueba la pantalla con LVGL real |
 | 💻 **Programar** | C, C++, Arduino y MicroPython con sus herramientas instaladas por la app. También PlatformIO, Rust y Go. Bibliotecas, fragmentos listos, monitor y gráfico en directo |
 | 🔌 **Conectar** | [Sensores y módulos](GUIA.md#sensores-y-módulos): eliges tus piezas y arma el programa. 9 modelos de LCD y 9 tamaños de OLED. Panel en el computador por cable o Wi-Fi 🧪 |
-| ⚡ **Simular** | En 2D y 3D, con 63 modelos propios y un revisor eléctrico que avisa antes de que algo se queme |
+| ⚡ **Simular** | Arduino y MicroPython en 2D y 3D, con protoboard, cables que se ordenan solos, 63 modelos propios y un revisor eléctrico que avisa antes de que algo se queme |
 | 🎓 **Aprender** | Cinco lecciones, «¿Por qué no funciona?», lista de conexiones para imprimir y [qué es una ESP32](QUE_ES_UNA_ESP32.md), explicado desde cero |
 | 📷 **Cámara** | Video por USB o Wi-Fi, fotos, grabación, mejora de imagen y fotos en la microSD. Control de fluidez 🧪 |
 | 🌐 **Tableros** | [Tu panel en Node-RED](GUIA.md#tu-panel-en-node-red), con código para copiar 🧪 |
-| 🤝 **Compartir** | Proyectos en un solo archivo 🧪, importar de Wokwi 🧪, plugins de la [comunidad](https://github.com/Curi6054/panelglint-comunidad) |
+| 🤝 **Compartir** | Proyectos en un solo archivo 🧪, [importar de otros 9 programas](GUIA.md#importar-de-otros-programas) 🧪, plugins de la [comunidad](https://github.com/Curi6054/panelglint-comunidad) |
 | 🛟 **Cuidar tu trabajo** | Guardado automático, versiones anteriores, copia si un proyecto se daña, y respaldo y restauración de la placa |
 | 🤖 **Usar IA, si quieres** | [Conexión con Claude](https://github.com/Curi6054/panelglint-comunidad) para que diseñe y programe contigo |
 | 🧭 **Partir sin saber** | [Ayuda para saber qué placa tienes](GUIA.md#no-sé-qué-placa-con-cámara-tengo), 67 placas y pantallas, y la app en español, inglés, portugués y francés |

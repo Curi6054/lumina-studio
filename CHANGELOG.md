@@ -1,5 +1,15 @@
 # Historial de versiones
 
+## 0.15.1 (25-12-2026)
+- **El simulador corre programas de Arduino para ESP32**, UNO, Nano y Pico, sin compilarlos ni instalar nada. Incluye versiones propias de las bibliotecas más usadas: DHT, Servo, LCD I2C, OLED de Adafruit, U8g2 y más. Los errores se explican en palabras simples, con su línea. El Wi-Fi no se conecta de verdad en la simulación, y te lo avisa.
+- **Cables ordenados, en 2D y 3D.** Los cables van por carriles y rodean las piezas. Pasa el mouse por un cable, un hoyo o una pieza y te dice a dónde va; con la tecla C los recorres.
+- **Tus piezas llegan puestas en una protoboard**, con 3,3 V, 5 V y GND rotulados. Pasa el mouse por un hoyo y verás cuáles están unidos. Los botones «Ordenar» y «Ordenar en protoboard» mantienen las mismas conexiones, y puedes deshacer.
+- La lección 1 enseña a usar la protoboard, y la lista antes de enchufar dice fila y columna.
+- **«Importar…» reconoce solo proyectos de otros programas:** Wokwi, Velxio, Fritzing, Tinkercad, Arduino, MicroPython, PlatformIO, EEZ Studio y SquareLine Studio. Muestra qué se trae y qué no.
+- Los circuitos de Velxio, Fritzing y Tinkercad llegan al simulador. Con un programa suelto puede armar el circuito a partir de sus pines, si los entiende todos.
+- Las pantallas LVGL de EEZ Studio y SquareLine Studio llegan con sus objetos, estilos, imágenes, fuentes y eventos simples.
+- Al diseñar, una pantalla que cambia sola a otra se queda quieta para poder editarla.
+
 ## 0.15.0 (24-12-2026)
 - **Lecciones en el simulador.** Cinco circuitos paso a paso para quien nunca ha usado una placa, desde encender un LED hasta una alarma de movimiento. «Revisar» mira tu circuito y te dice qué falta. No necesitas placa y tu proyecto no cambia.
 - **«¿Por qué no funciona?»** te dice qué revisar primero y te lo muestra en la mesa, en 2D y 3D. «Lista antes de enchufar» entrega tus conexiones pin por pin, para imprimir o copiar.

@@ -1,12 +1,12 @@
 {
-  "version": "0.15.0",
-  "fecha": "2026-12-24",
-  "notas": "- Lecciones en el simulador. Cinco circuitos paso a paso para quien nunca ha usado una placa, desde encender un LED hasta una alarma de movimiento. «Revisar» mira tu circuito y te dice qué falta. No necesitas placa y tu proyecto no cambia.\n- «¿Por qué no funciona?» te dice qué revisar primero y te lo muestra en la mesa, en 2D y 3D. «Lista antes de enchufar» entrega tus conexiones pin por pin, para imprimir o copiar.\n- Comparte un proyecto en un solo archivo .panelglint, con diseño, circuito, imágenes, fuentes y programa. Antes de guardarlo se quitan claves y rutas de tu PC, y se muestra en qué línea hay algo que parece una clave.\n- Abre proyectos de otras personas con doble clic, desde Abrir… o arrastrándolos. Se revisan antes, quedan en una carpeta nueva y no se compila ni graba nada hasta que confirmes que leíste el programa.\n- Importa circuitos de Wokwi desde su diagram.json o el .zip, con un resumen de lo que se trajo y lo que no.\n- Los programas con ESP-IDF ahora compilan aunque su carpeta tenga tildes, ñ, paréntesis u otros signos.\n- Si una actualización no logra abrirse, PanelGlint vuelve solo a la versión anterior y te avisa. Protege desde la próxima actualización.\n- PlatformIO en ESP32: el botón «Plataforma» permite elegir la oficial o la comunitaria pioarduino.\n- Los instaladores funcionan mejor en carpetas con tildes o apóstrofos.\n- Corregido: soltar un archivo sobre la ventana ya no reemplaza el programa ni escribe su contenido dentro del código.",
+  "version": "0.15.1",
+  "fecha": "2026-12-25",
+  "notas": "- El simulador corre programas de Arduino para ESP32, UNO, Nano y Pico, sin compilarlos ni instalar nada. Incluye versiones propias de las bibliotecas más usadas: DHT, Servo, LCD I2C, OLED de Adafruit, U8g2 y más. Los errores se explican en palabras simples, con su línea. El Wi-Fi no se conecta de verdad en la simulación, y te lo avisa.\n- Cables ordenados, en 2D y 3D. Los cables van por carriles y rodean las piezas. Pasa el mouse por un cable, un hoyo o una pieza y te dice a dónde va; con la tecla C los recorres.\n- Tus piezas llegan puestas en una protoboard, con 3,3 V, 5 V y GND rotulados. Pasa el mouse por un hoyo y verás cuáles están unidos. Los botones «Ordenar» y «Ordenar en protoboard» mantienen las mismas conexiones, y puedes deshacer.\n- La lección 1 enseña a usar la protoboard, y la lista antes de enchufar dice fila y columna.\n- «Importar…» reconoce solo proyectos de otros programas: Wokwi, Velxio, Fritzing, Tinkercad, Arduino, MicroPython, PlatformIO, EEZ Studio y SquareLine Studio. Muestra qué se trae y qué no.\n- Los circuitos de Velxio, Fritzing y Tinkercad llegan al simulador. Con un programa suelto puede armar el circuito a partir de sus pines, si los entiende todos.\n- Las pantallas LVGL de EEZ Studio y SquareLine Studio llegan con sus objetos, estilos, imágenes, fuentes y eventos simples.\n- Al diseñar, una pantalla que cambia sola a otra se queda quieta para poder editarla.",
   "app": {
-    "archivo": "actualizaciones/PanelGlint_0.15.0.actualizacion.gz",
-    "bytes": 17035426,
-    "sha256": "c1df3a53919ad8f274336241692f7755724d1dda703a9affa87f61a769d9239c",
-    "sha256_gz": "eda072e15dbfad6a06c91497c7aaf1f208ff8fffa95d16fca437141b4e0be5e3"
+    "archivo": "actualizaciones/PanelGlint_0.15.1.actualizacion.gz",
+    "bytes": 17218616,
+    "sha256": "95e30968d133fc6a3ff041d0a0acd4f4a5943b8339260534f30391aab1bd3fe4",
+    "sha256_gz": "0d501b60ba25faa09dd57df35fa17a9645b8f5a256b74f703599295f1942bd43"
   },
   "base": {
     "sha256": "632e5749a807481a6ab8c784701bae6d2d68e7c80d5c4da056cfff8d62eefb6e",
@@ -32,8 +32,8 @@
     },
     {
       "archivo": "CHANGELOG.md",
-      "bytes": 30060,
-      "sha256": "78f4ebbf5d65548fc34bb7a8ad26903d046bf92ed5611fcf98a1342da43cab73",
+      "bytes": 31533,
+      "sha256": "1dfc4be956bdcc4f2ef9cef093186a4e359168714f18d288e17a10170ae706d9",
       "nombre": "Historial de versiones.md"
     }
   ],
