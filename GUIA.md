@@ -484,17 +484,23 @@ Desde la versión 0.13.0.
 
 | En 2D | En 3D |
 |---|---|
-| ![Simulador en 2D](imagenes/guia/simulador-2d.jpg) | ![Simulador en 3D](imagenes/guia/simulador-3d.jpg) |
+| ![Simulador en 2D](imagenes/guia/luces-2d.jpg) | ![Simulador en 3D](imagenes/guia/luces-3d.jpg) |
+
+**La forma más rápida:** en el inicio, presiona **Simular un circuito**. Entras directo, sin crear un proyecto. Tu circuito queda guardado en tu computador, y con **Guardar como proyecto** lo conviertes en uno. Desde la versión 0.16.0.
+
+![El botón Simular un circuito en el inicio](imagenes/guia/inicio.jpg)
+
+Con el circuito de un proyecto:
 
 1. Entra a **Programa → Simulador**. PanelGlint arma el circuito con las piezas y pantallas pequeñas de tu proyecto, o puedes empezar con un ejemplo.
 2. Presiona **Simular** y usa el joystick, los botones y los sensores: verás moverse el servo, encender los LED y cambiar la pantalla.
 3. El revisor te avisa si algo dañaría una pieza y cómo arreglarlo.
 
-Corre programas en MicroPython para ESP32 y Raspberry Pi Pico. Desde la versión 0.15.1 también corre los de Arduino para ESP32, UNO, Nano y Pico, sin compilarlos ni instalar nada: elige **Mi programa** y presiona **Simular**.
+Corre programas en MicroPython para ESP32 y Raspberry Pi Pico. Desde la versión 0.15.1 también corre los de Arduino, y desde la 0.16.0 en 66 de sus 71 placas, sin compilarlos ni instalar nada: elige **Mi programa** y presiona **Simular**.
 
 ![Un programa de Arduino en la ESP32 del simulador](imagenes/guia/arduino-esp32.jpg)
 
-Incluye las bibliotecas más usadas: DHT, Servo, LCD I2C, OLED de Adafruit, U8g2, EEPROM, Preferences y más. Si hay un error, te dice cuál es y en qué línea. Todavía no corre programas con tareas de FreeRTOS, sueño profundo o bibliotecas como TFT_eSPI, SD o Keypad: en esos casos te avisa. Que un programa funcione aquí no asegura que compile en la placa.
+Incluye versiones propias de más de 60 bibliotecas: DHT, Servo, LCD I2C, OLED y TFT de Adafruit, NeoPixel, FastLED, Keypad, AccelStepper, BME280, MPU6050, RTClib, MFRC522, U8g2 y más. Si hay un error, te dice cuál es y en qué línea. Todavía no corre programas con tareas de FreeRTOS, sueño profundo o bibliotecas como TFT_eSPI o SD: en esos casos te avisa. Que un programa funcione aquí no asegura que compile en la placa.
 
 Si tu programa está en otro lenguaje, prueba el circuito con uno equivalente en MicroPython.
 
@@ -502,9 +508,13 @@ En 3D, desde la versión 0.14.0, cada placa y cada pieza tiene su propio modelo:
 
 ![Placa ESP32, sensores, joystick, relés y servo del simulador 3D](imagenes/guia/piezas-3d.jpg)
 
-Algunas placas ESP32 muestran los pines ordenados por número, para encontrarlos más fácil. Antes de cablear, guíate por las letras de tu placa.
+#### Placas y piezas
 
-No simula Wi-Fi, Bluetooth, cámara, microSD ni las pantallas táctiles. Es una ayuda, no una garantía: revisa los cables antes de enchufar.
+Desde la versión 0.16.0 hay [71 placas y 157 piezas](CATALOGO.md). Escribe en el buscador lo que necesitas: «temperatura», «luz», «motor»… Las más usadas están primero. Si el simulador todavía no lee los datos de una pieza, su ficha lo dice.
+
+![Las piezas del simulador](imagenes/guia/catalogo-piezas.jpg)
+
+No simula Wi-Fi, Bluetooth, radios, sonido, cámara, microSD ni el táctil de las pantallas. Es una ayuda, no una garantía: revisa los cables antes de enchufar.
 
 ### Protoboard y cables ordenados
 
