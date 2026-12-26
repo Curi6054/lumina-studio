@@ -496,11 +496,11 @@ Con el circuito de un proyecto:
 2. Presiona **Simular** y usa el joystick, los botones y los sensores: verás moverse el servo, encender los LED y cambiar la pantalla.
 3. El revisor te avisa si algo dañaría una pieza y cómo arreglarlo.
 
-Corre programas en MicroPython para ESP32 y Raspberry Pi Pico. Desde la versión 0.15.1 también corre los de Arduino, y desde la 0.16.0 en 66 de sus 71 placas, sin compilarlos ni instalar nada: elige **Mi programa** y presiona **Simular**.
+Corre programas en MicroPython para ESP32 y Raspberry Pi Pico. Desde la versión 0.15.1 también corre los de Arduino, y desde la 0.17.0 sus 71 placas corren programas, sin compilarlos ni instalar nada: elige **Mi programa** y presiona **Simular**.
 
 ![Un programa de Arduino en la ESP32 del simulador](imagenes/guia/arduino-esp32.jpg)
 
-Incluye versiones propias de más de 60 bibliotecas: DHT, Servo, LCD I2C, OLED y TFT de Adafruit, NeoPixel, FastLED, Keypad, AccelStepper, BME280, MPU6050, RTClib, MFRC522, U8g2 y más. Si hay un error, te dice cuál es y en qué línea. Todavía no corre programas con tareas de FreeRTOS, sueño profundo o bibliotecas como TFT_eSPI o SD: en esos casos te avisa. Que un programa funcione aquí no asegura que compile en la placa.
+Incluye versiones propias de más de 60 bibliotecas: DHT, Servo, LCD I2C, OLED y TFT de Adafruit, NeoPixel, FastLED, Keypad, AccelStepper, BME280, MPU6050, RTClib, MFRC522, U8g2 y más. Si hay un error, te dice cuál es y en qué línea. Todavía no corre programas con tareas de FreeRTOS, sueño profundo o bibliotecas como SD: en esos casos te avisa. Que un programa funcione aquí no asegura que compile en la placa.
 
 Si tu programa está en otro lenguaje, prueba el circuito con uno equivalente en MicroPython.
 
@@ -508,13 +508,36 @@ En 3D, desde la versión 0.14.0, cada placa y cada pieza tiene su propio modelo:
 
 ![Placa ESP32, sensores, joystick, relés y servo del simulador 3D](imagenes/guia/piezas-3d.jpg)
 
+#### Las pantallas se encienden
+
+🧪 En prueba, desde la versión 0.17.0. Presiona **Simular** y se enciende la pantalla de la placa, en 2D y en 3D.
+
+| Tu diseño en 3D | Las demás pantallas |
+|---|---|
+| ![Placa con su pantalla encendida en 3D](imagenes/guia/pantalla-encendida-3d.jpg) | ![Pantallas redondas, de números, matrices y tinta electrónica](imagenes/guia/pantallas-encendidas.jpg) |
+
+- **Tócala con el mouse.** Los botones y deslizadores de tu diseño responden.
+- **Une los datos:** si tu programa imprime `grados:23.5`, cambia el dato «grados» de tu diseño. Cuando mueves un control, el programa recibe una línea igual.
+- **Dibuja desde el programa** con TFT_eSPI, M5Unified o la biblioteca de la Arduino GIGA. Si en la placa de verdad esa biblioteca no sirve, te avisa.
+- **Edítala:** «Editar la pantalla» te lleva al diseño, y «Volver al simulador» te trae de vuelta. En las de números, matrices, colores y tinta, haz clic en la pieza, escribe lo que debe mostrar y presiona **Crear el programa**.
+- **micro:bit y UNO R4:** dibuja con clics las luces de la placa. Los botones de la micro:bit también se aprietan.
+
+En la placa de verdad, tu diseño lo muestra el programa en C, C++ o Arduino que crea PanelGlint. Un programa en Python o MicroPython lo enciende solo en el simulador.
+
+#### micro:bit y Raspberry Pi
+
+🧪 En prueba: funcionan en el simulador, pero todavía no las hemos probado con las placas en la mano. Si tienes una, [cuéntanos cómo te fue](https://github.com/Curi6054/panelglint/discussions).
+
+- **micro:bit v2:** MicroPython con su módulo `microbit`, o Arduino.
+- **Raspberry Pi:** Python con `gpiozero`, `RPi.GPIO`, `smbus`, `spidev` y `RPLCD`. El archivo LEEME de tu programa explica cómo pasarlo a la Raspberry.
+
 #### Placas y piezas
 
 Desde la versión 0.16.0 hay [71 placas y 157 piezas](CATALOGO.md). Escribe en el buscador lo que necesitas: «temperatura», «luz», «motor»… Las más usadas están primero. Si el simulador todavía no lee los datos de una pieza, su ficha lo dice.
 
 ![Las piezas del simulador](imagenes/guia/catalogo-piezas.jpg)
 
-No simula Wi-Fi, Bluetooth, radios, sonido, cámara, microSD ni el táctil de las pantallas. Es una ayuda, no una garantía: revisa los cables antes de enchufar.
+No simula Wi-Fi, Bluetooth, radios, sonido, cámara, microSD; en las pantallas sueltas en colores, tampoco el toque. Es una ayuda, no una garantía: revisa los cables antes de enchufar.
 
 ### Protoboard y cables ordenados
 

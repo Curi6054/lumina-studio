@@ -27,13 +27,21 @@
 | <a href="GUIA.md#panel-en-el-pc-para-placas-sin-pantalla"><img src="imagenes/pagina/tarjeta-panel.webp" alt="¿Sin pantalla? Mira los datos de la placa en el computador y mándale órdenes por USB" width="100%"></a> | <a href="GUIA.md#2-conocer-el-programa"><img src="imagenes/pagina/tarjeta-placas.webp" alt="67 placas y pantallas: ESP32, Arduino, Raspberry Pi, Pico, STM32, Teensy y micro:bit" width="100%"></a> |
 | <a href="GUIA.md#9-cámara-esp32-cam"><img src="imagenes/pagina/tarjeta-camara.png" alt="Cámara por USB: video en directo, fotos y grabación con ESP32-CAM, Freenove WROVER, ESP-EYE y M5Stack Camera" width="100%"></a> | <a href="GUIA.md#8-ver-el-diseño-en-la-placa-en-vivo"><img src="imagenes/pagina/tarjeta-vivo.webp" alt="Cambios en vivo: edita en el PC y míralo al instante en una placa ESP32-P4 real" width="100%"></a> |
 
+### Las pantallas se encienden en el simulador 🧪
+
+| Tu diseño, funcionando en 3D | Y todas las demás pantallas |
+|---|---|
+| [![Una placa ESP32-P4 en 3D con su pantalla encendida, un medidor y un deslizador](imagenes/guia/pantalla-encendida-3d.jpg)](GUIA.md#las-pantallas-se-encienden) | [![Pantallas redondas, con toque, de números, matrices de luces y tinta electrónica encendidas en el simulador](imagenes/guia/pantallas-encendidas.jpg)](GUIA.md#las-pantallas-se-encienden) |
+
+Presionas **Simular** y la pantalla de la placa muestra tu diseño, en 2D y en 3D. La tocas con el mouse, recibe los datos del programa y le manda los que cambias. Funciona en las 37 placas con pantalla, y **las 71 placas corren programas**, incluidas la micro:bit, la Raspberry Pi y la Arduino GIGA.
+
 ### 71 placas y 157 piezas para simular, en 2D y 3D
 
 [![Las 157 piezas del simulador de PanelGlint](imagenes/guia/catalogo-piezas.jpg)](CATALOGO.md)
 
 [![Las 71 placas del simulador de PanelGlint](imagenes/guia/catalogo-placas.jpg)](CATALOGO.md#placas)
 
-Sensores, luces, pantallas en colores, motores, teclados, relés, baterías, chips y mucho más, cada uno con su propio modelo 3D. **138 piezas funcionan en la simulación**; las demás se conectan y la app te lo dice. [Mira la lista completa](CATALOGO.md).
+Sensores, luces, pantallas en colores, motores, teclados, relés, baterías, chips y mucho más, cada uno con su propio modelo 3D. **139 piezas funcionan en la simulación**; las demás se conectan y la app te lo dice. [Mira la lista completa](CATALOGO.md).
 
 ### Pruébalo antes de enchufar
 
@@ -41,7 +49,7 @@ Sensores, luces, pantallas en colores, motores, teclados, relés, baterías, chi
 |---|---|
 | [![Anillo de luces y sensor de temperatura en el simulador 2D](imagenes/guia/luces-2d.jpg)](GUIA.md#simulador-prueba-tu-circuito-sin-quemar-nada) | [![El mismo circuito en 3D](imagenes/guia/luces-3d.jpg)](GUIA.md#simulador-prueba-tu-circuito-sin-quemar-nada) |
 
-Corre tu programa, tocas los sensores y ves qué pasa. Si algo está mal conectado, te avisa y se quema ahí, no en tu mesa. Corre programas de **Arduino** y **MicroPython** sin compilar ni instalar nada. Entra directo desde el inicio, con **Simular un circuito**. No necesitas tener las piezas.
+Corre tu programa, tocas los sensores y ves qué pasa. Si algo está mal conectado, te avisa y se quema ahí, no en tu mesa. Corre programas de **Arduino**, **MicroPython** y **Python** sin compilar ni instalar nada. Entra directo desde el inicio, con **Simular un circuito**. No necesitas tener las piezas.
 
 ### Del enredo al orden
 
@@ -77,7 +85,7 @@ También puedes [compartir un proyecto en un solo archivo](GUIA.md#compartir-un-
 | 🎨 **Diseñar** | 27 tipos de objetos para arrastrar, plantillas, temas y paletas, estilos listos, animaciones, íconos, tus imágenes y fuentes con tildes, y acciones sin escribir código. **Play** prueba la pantalla con LVGL real |
 | 💻 **Programar** | C, C++, Arduino y MicroPython con sus herramientas instaladas por la app. También PlatformIO, Rust y Go. Bibliotecas, fragmentos listos, monitor y gráfico en directo |
 | 🔌 **Conectar** | [Sensores y módulos](GUIA.md#sensores-y-módulos): eliges tus piezas y arma el programa. 9 modelos de LCD y 9 tamaños de OLED. Panel en el computador por cable o Wi-Fi 🧪 |
-| ⚡ **Simular** | Arduino y MicroPython en 2D y 3D, con [71 placas y 157 piezas](CATALOGO.md) 🧪, protoboard, cables que se ordenan solos y un revisor eléctrico que avisa antes de que algo se queme |
+| ⚡ **Simular** | Pantallas que se encienden, Arduino, MicroPython y Python en 2D y 3D, con [71 placas y 157 piezas](CATALOGO.md) 🧪, protoboard, cables que se ordenan solos y un revisor eléctrico que avisa antes de que algo se queme |
 | 🎓 **Aprender** | Cinco lecciones, «¿Por qué no funciona?», lista de conexiones para imprimir y [qué es una ESP32](QUE_ES_UNA_ESP32.md), explicado desde cero |
 | 📷 **Cámara** | Video por USB o Wi-Fi, fotos, grabación, mejora de imagen y fotos en la microSD. Control de fluidez 🧪 |
 | 🌐 **Tableros** | [Tu panel en Node-RED](GUIA.md#tu-panel-en-node-red), con código para copiar 🧪 |
