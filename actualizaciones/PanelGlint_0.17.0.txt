@@ -1,8 +1,0 @@
-- Las pantallas se encienden en el simulador. Al simular, tu diseño corre en el vidrio de la placa, en 2D y en 3D: lo tocas con el mouse, muestra los datos que imprime el programa y le manda los que cambias. Funciona en las 37 placas con pantalla.
-- Las 71 placas corren programas en el simulador. Se suman la micro:bit v2 (MicroPython con su módulo microbit, y Arduino), la Raspberry Pi (Python con gpiozero, RPi.GPIO, smbus y RPLCD) y la Arduino GIGA.
-- Programas que dibujan en la pantalla de la placa: TFT_eSPI, M5Unified, UIFlow y la biblioteca de la GIGA, con toque. Si en la placa de verdad esa biblioteca no sirve, te avisa.
-- Las luces de la micro:bit y de la UNO R4 se encienden, y las dibujas haciendo clic. Los botones de la placa también se aprietan.
-- Tinta electrónica de 2,9" con GxEPD2: demora en cambiar, como la real, y queda dibujada.
-- Edita las pantallas desde el simulador. «Editar la pantalla» te lleva a tu diseño, LCD u OLED, y vuelves con un botón. En las de números, matrices, pantallas en colores y tinta, escribes un texto y se crea el programa con los pines donde está conectada.
-- Programa la micro:bit en MicroPython y Arduino, y la Raspberry Pi en Python. 🧪 Falta probarlo con las placas en la mano.
-- En una placa ESP32, las pantallas por SPI y la tinta funcionan en los pines que pongas en SPI.begin( ).

@@ -6,7 +6,7 @@ Esta guía es para quienes ya tienen el programa instalado con su nombre anterio
 
 | | |
 |---|---|
-| ✅ **Descarga solo esto** | **[Lumina_Studio_0.17.0.actualizacion](https://github.com/Curi6054/panelglint/raw/main/actualizaciones/Lumina_Studio_0.17.0.actualizacion)** (79 MB) |
+| ✅ **Descarga solo esto** | **[Lumina_Studio_0.17.1.actualizacion](https://github.com/Curi6054/panelglint/raw/main/actualizaciones/Lumina_Studio_0.17.1.actualizacion)** (79 MB) |
 | ❌ No hace falta | El instalador liviano ni el completo |
 | ❌ No hace falta | Volver a instalar ESP-IDF |
 | ❌ No hace falta | Desinstalar el programa ni mover tus proyectos |
@@ -28,7 +28,7 @@ Lumina_Studio
 ├── Programa
 └── Instalador
     └── actualizaciones
-        └── Lumina_Studio_0.17.0.actualizacion
+        └── Lumina_Studio_0.17.1.actualizacion
 ```
 
 **4. Abre el programa.** Te pregunta si quieres buscar actualizaciones: presiona **Buscar**.
@@ -45,7 +45,7 @@ Listo. Desde ahora las próximas versiones se descargan solas en **Ayuda → Bus
 
 **No aparece la ventana del paso 4.** Abre un proyecto y entra a **Ayuda → Buscar actualizaciones**.
 
-**Dice «Todo al día».** El archivo no está en la carpeta correcta o cambió de nombre. Debe llamarse exactamente `Lumina_Studio_0.17.0.actualizacion`. Si lo descargaste dos veces, Windows le agrega `(1)`: quítaselo.
+**Dice «Todo al día».** El archivo no está en la carpeta correcta o cambió de nombre. Debe llamarse exactamente `Lumina_Studio_0.17.1.actualizacion`. Si lo descargaste dos veces, Windows le agrega `(1)`: quítaselo.
 
 **El programa se cerró y no volvió a abrir.** Espera un minuto y ábrelo desde el ícono. Si sigue en la versión antigua (puede pasar en la 0.5.0 y anteriores), cámbiala a mano:
 

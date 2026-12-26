@@ -1,0 +1,4 @@
+- «Guardar como proyecto» se lleva también tu programa. Lo que probaste en el simulador queda listo para mandarlo a la placa, en MicroPython, Arduino o Python. Antes aparecía el programa de ejemplo y había que copiarlo a mano.
+- En 3D, al soltar un control deslizante ya no se devuelve a cero.
+- En 3D, la tinta electrónica de 2,9" muestra lo que dibuja tu programa.
+- En ventanas angostas, los botones de «Programa» pasan a otra línea en vez de quedar cortados.

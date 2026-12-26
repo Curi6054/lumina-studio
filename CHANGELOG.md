@@ -1,5 +1,11 @@
 # Historial de versiones
 
+## 0.17.1 (26-12-2026)
+- **«Guardar como proyecto» se lleva también tu programa.** Lo que probaste en el simulador queda listo para mandarlo a la placa, en MicroPython, Arduino o Python. Antes aparecía el programa de ejemplo y había que copiarlo a mano.
+- En 3D, al soltar un control deslizante ya no se devuelve a cero.
+- En 3D, la tinta electrónica de 2,9" muestra lo que dibuja tu programa.
+- En ventanas angostas, los botones de «Programa» pasan a otra línea en vez de quedar cortados.
+
 ## 0.17.0 (25-12-2026)
 - **Las pantallas se encienden en el simulador.** Al simular, tu diseño corre en el vidrio de la placa, en 2D y en 3D: lo tocas con el mouse, muestra los datos que imprime el programa y le manda los que cambias. Funciona en las 37 placas con pantalla.
 - **Las 71 placas corren programas en el simulador.** Se suman la micro:bit v2 (MicroPython con su módulo `microbit`, y Arduino), la Raspberry Pi (Python con gpiozero, RPi.GPIO, smbus y RPLCD) y la Arduino GIGA.

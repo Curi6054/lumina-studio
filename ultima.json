@@ -1,12 +1,12 @@
 {
-  "version": "0.17.0",
+  "version": "0.17.1",
   "fecha": "2026-12-26",
-  "notas": "- Las pantallas se encienden en el simulador. Al simular, tu diseño corre en el vidrio de la placa, en 2D y en 3D: lo tocas con el mouse, muestra los datos que imprime el programa y le manda los que cambias. Funciona en las 37 placas con pantalla.\n- Las 71 placas corren programas en el simulador. Se suman la micro:bit v2 (MicroPython con su módulo microbit, y Arduino), la Raspberry Pi (Python con gpiozero, RPi.GPIO, smbus y RPLCD) y la Arduino GIGA.\n- Programas que dibujan en la pantalla de la placa: TFT_eSPI, M5Unified, UIFlow y la biblioteca de la GIGA, con toque. Si en la placa de verdad esa biblioteca no sirve, te avisa.\n- Las luces de la micro:bit y de la UNO R4 se encienden, y las dibujas haciendo clic. Los botones de la placa también se aprietan.\n- Tinta electrónica de 2,9\" con GxEPD2: demora en cambiar, como la real, y queda dibujada.\n- Edita las pantallas desde el simulador. «Editar la pantalla» te lleva a tu diseño, LCD u OLED, y vuelves con un botón. En las de números, matrices, pantallas en colores y tinta, escribes un texto y se crea el programa con los pines donde está conectada.\n- Programa la micro:bit en MicroPython y Arduino, y la Raspberry Pi en Python. 🧪 Falta probarlo con las placas en la mano.\n- En una placa ESP32, las pantallas por SPI y la tinta funcionan en los pines que pongas en SPI.begin( ).",
+  "notas": "- «Guardar como proyecto» se lleva también tu programa. Lo que probaste en el simulador queda listo para mandarlo a la placa, en MicroPython, Arduino o Python. Antes aparecía el programa de ejemplo y había que copiarlo a mano.\n- En 3D, al soltar un control deslizante ya no se devuelve a cero.\n- En 3D, la tinta electrónica de 2,9\" muestra lo que dibuja tu programa.\n- En ventanas angostas, los botones de «Programa» pasan a otra línea en vez de quedar cortados.",
   "app": {
-    "archivo": "actualizaciones/PanelGlint_0.17.0.actualizacion.gz",
-    "bytes": 27558097,
-    "sha256": "250fd4f1e56313d6c78ce9e42290d6127c30a5194e83ada66540e28ae0f4df6d",
-    "sha256_gz": "3a4786fccc4f75efd3707fba8c46e8e7bdd1bbd671a9e5640c7388bdfb3eb2a9"
+    "archivo": "actualizaciones/PanelGlint_0.17.1.actualizacion.gz",
+    "bytes": 27558553,
+    "sha256": "bbc5ac356bd94ccf69ff6aaa5d95c7beb687eb7398355cb587b814e746f4538a",
+    "sha256_gz": "5969592405ea7badabedf3bd9c4c6eee1d9be5f1cbe3792137321bbdf409fc9c"
   },
   "base": {
     "sha256": "632e5749a807481a6ab8c784701bae6d2d68e7c80d5c4da056cfff8d62eefb6e",
@@ -32,8 +32,8 @@
     },
     {
       "archivo": "CHANGELOG.md",
-      "bytes": 34297,
-      "sha256": "19723ef8341ab35f1e79c938845ef78a4b6e2c28c9cc9dbd6c9888ff8a7bc95f",
+      "bytes": 34797,
+      "sha256": "496da25c7b82fe205bfd84292536d79ba7e064e1489600dddfefe482a3aeba14",
       "nombre": "Historial de versiones.md"
     }
   ],
