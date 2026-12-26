@@ -486,6 +486,8 @@ Desde la versión 0.13.0.
 |---|---|
 | ![Simulador en 2D](imagenes/guia/luces-2d.jpg) | ![Simulador en 3D](imagenes/guia/luces-3d.jpg) |
 
+**¿Prefieres verlo?** Aquí está el [video del simulador](https://youtu.be/xS50xuVkCek), de 2 minutos y medio.
+
 **La forma más rápida:** en el inicio, presiona **Simular un circuito**. Entras directo, sin crear un proyecto. Tu circuito queda guardado en tu computador, y con **Guardar como proyecto** lo conviertes en uno. Desde la versión 0.16.0; desde la 0.17.1, tu programa también se va con el proyecto, listo para la placa.
 
 ![El botón Simular un circuito en el inicio](imagenes/guia/inicio.jpg)

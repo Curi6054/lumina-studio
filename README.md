@@ -103,6 +103,10 @@ También puedes [compartir un proyecto en un solo archivo](GUIA.md#compartir-un-
 
 **Toda la app, en 5 minutos.** Desde elegir la placa hasta ver los sensores funcionando.
 
+[![Esta placa no es real: arma, programa y prueba circuitos en el simulador](imagenes/video-simulador.jpg)](https://youtu.be/xS50xuVkCek)
+
+**El simulador, en 2 minutos y medio.** Armar un circuito, programarlo y probarlo sin comprar ni una pieza.
+
 | Lo nuevo de la 0.13.0, en 52 segundos | En una placa real, en 36 segundos |
 |---|---|
 | [![Sensores en una ESP32 sin escribir código: video de las novedades de la 0.13.0](imagenes/video-sensores.jpg)](https://youtu.be/3dQlnJDPt08) | [![PanelGlint en vivo en una placa ESP32-P4](imagenes/placa-real.jpg)](https://youtu.be/CP1JpSF5cAY) |
